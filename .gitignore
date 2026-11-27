@@ -1,0 +1,12 @@
+# Dependencies (used only for local QA tooling, not part of the site)
+node_modules/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Local build/test artifacts
+/shots/
