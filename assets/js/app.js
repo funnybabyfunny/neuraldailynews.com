@@ -135,26 +135,34 @@
     "frontier-ai-safety-audits-begin-under-landmark-accord": "assets/img/photos/capitol-front.jpg",
     "next-gen-ai-accelerator-4x-efficiency-datacenter-power": "assets/img/photos/wafer.jpg",
     "humanoid-robots-million-warehouse-hours-milestone": "assets/img/photos/ocado-bots.jpg",
-    "open-weights-model-matches-closed-frontier-reasoning": "assets/img/photos/servers-dell.jpg",
+    "open-weights-model-matches-closed-frontier-reasoning": "assets/img/photos/frontier-wide.jpg",
     "driverless-fleets-expand-twenty-cities-safety-report": "assets/img/photos/waymo.jpg",
     "gigawatt-ai-campuses-utilities-grid-race": "assets/img/photos/pylon.jpg",
     "deepfake-watermark-rules-global-voice-ai-threshold": "assets/img/photos/cern-data.jpg"
   };
+  // Category photo pools (all bright, real Commons photos). A slug hash picks one,
+  // so neighbouring cards in "More from" rails don't repeat the same image.
   var CAT_PHOTO = {
-    "ai-models": "assets/img/photos/frontier.jpg",
-    "ai-policy": "assets/img/photos/capitol-front.jpg",
-    "ai-hardware": "assets/img/photos/wafer.jpg",
-    "robotics": "assets/img/photos/ocado-bots.jpg",
-    "machine-learning": "assets/img/photos/cern-data.jpg",
-    "ai-business": "assets/img/photos/servers-dell.jpg",
-    "ai-tools": "assets/img/photos/servers-dell.jpg"
+    "ai-models": ["assets/img/photos/frontier.jpg", "assets/img/photos/cern-data.jpg", "assets/img/photos/wafer.jpg", "assets/img/photos/frontier-wide.jpg"],
+    "ai-policy": ["assets/img/photos/capitol-front.jpg", "assets/img/photos/capitol.jpg"],
+    "ai-hardware": ["assets/img/photos/wafer.jpg", "assets/img/photos/frontier.jpg", "assets/img/photos/pylon.jpg"],
+    "robotics": ["assets/img/photos/ocado-bots.jpg", "assets/img/photos/argo.jpg", "assets/img/photos/waymo.jpg"],
+    "machine-learning": ["assets/img/photos/cern-data.jpg", "assets/img/photos/frontier.jpg", "assets/img/photos/wafer.jpg"],
+    "ai-business": ["assets/img/photos/frontier-wide.jpg", "assets/img/photos/pylon.jpg", "assets/img/photos/cern-data.jpg"],
+    "ai-tools": ["assets/img/photos/cern-data.jpg", "assets/img/photos/wafer.jpg", "assets/img/photos/frontier.jpg"]
   };
-  function photoFor(a) {
-    return (a && a.imageUrl) || (a && SLUG_PHOTO[a.slug]) || (a && CAT_PHOTO[a.category]) || "assets/img/photos/frontier.jpg";
+  function slugHash(s) { var h = 0; s = String(s || ""); for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return h; }
+  function photoFor(a, avoid) {
+    if (a && a.imageUrl) return a.imageUrl;
+    if (a && SLUG_PHOTO[a.slug]) return SLUG_PHOTO[a.slug];
+    var pool = (a && CAT_PHOTO[a.category]) || CAT_PHOTO["ai-models"];
+    var start = slugHash(a && a.slug) % pool.length;
+    if (avoid) for (var i = 0; i < pool.length; i++) { var p = pool[(start + i) % pool.length]; if (!avoid[p]) return p; }
+    return pool[start];
   }
   function phMedia(a, opts) {
     opts = opts || {};
-    var src = photoFor(a);
+    var src = opts.src || photoFor(a);
     var lazy = opts.eager ? "" : ' loading="lazy"';
     var w = opts.w || 800, h = opts.h || 500;
     return '<img class="ph-img" src="' + esc(src) + '" alt="' + esc(a.imageAlt || a.title || "") +
@@ -171,7 +179,7 @@
     return bits.join('<span class="dot-sep"></span>');
   }
 
-  function card(a, variant) {
+  function card(a, variant, src) {
     variant = variant || "";
     var c = catByKey(a.category);
     var badge = a.breaking ? '<span class="card__badge card__badge--live">Breaking</span>' : "";
@@ -179,7 +187,7 @@
     return '' +
       '<article class="card ' + variant + '" style="--accent:' + c.color + '">' +
         '<a class="card__media" href="' + articleUrl(a) + '" aria-label="' + esc(a.title) + '">' +
-          phMedia(a) + badge +
+          phMedia(a, { src: src }) + badge +
         '</a>' +
         '<div class="card__body">' +
           '<a class="card__cat" href="' + catUrl(a.category) + '">' + esc(c.label) + '</a>' +
@@ -666,6 +674,15 @@
     }).join("");
   }
 
+  // Optional a.sources: [{ name, url }] — the posts/documents the story is based on.
+  function sourcesHtml(list) {
+    list = (list || []).filter(function (x) { return x && x.name && /^https?:\/\//.test(x.url || ""); });
+    if (!list.length) return "";
+    return '<h2>Sources</h2><ul class="sources">' + list.map(function (x) {
+      return '<li><a href="' + esc(x.url) + '" rel="noopener nofollow" target="_blank">' + esc(x.name) + '</a></li>';
+    }).join("") + '</ul>';
+  }
+
   function initials(name) {
     return String(name || "ND").split(/\s+/).map(function (w) { return w.charAt(0); }).join("").slice(0, 2).toUpperCase();
   }
@@ -711,7 +728,7 @@
         shareRow(shareUrl, a.title) +
         '<figure class="figure"><div class="figure__media">' + phMedia(a) + '</div>' +
           '<figcaption><b>' + esc(a.imageCaption || a.title) + '</b> <span class="figure__credit">' + esc(a.imageCredit || "Neural Daily") + '</span></figcaption></figure>' +
-        '<div class="prose">' + renderBody(a.body) + '</div>' +
+        '<div class="prose">' + renderBody(a.body) + sourcesHtml(a.sources) + '</div>' +
         (a.tags && a.tags.length ? '<div class="article__tags">' + a.tags.map(function (t) { return '<a class="tag" href="search.html?q=' + encodeURIComponent(t) + '">' + esc(t) + '</a>'; }).join("") + '</div>' : "") +
         '<div class="article-foot-share"><span>Share this story</span>' + shareInline(shareUrl, a.title) + '</div>' +
         authorBox(a) +
@@ -723,7 +740,7 @@
     var rel = related(a, 4);
     var relHtml = rel.length ? '<section class="section section--alt" style="margin-top:20px"><div class="wrap">' +
       sectionHead("More from " + c.label, { href: catUrl(a.category), label: "See all" }, c.color) +
-      '<div class="grid grid--4">' + rel.map(function (x) { return card(x, "no-dek"); }).join("") + '</div></div></section>' : "";
+      '<div class="grid grid--4">' + (function () { var used = {}; used[photoFor(a)] = true; return rel.map(function (x) { var src = photoFor(x, used); used[src] = true; return card(x, "no-dek", src); }); })().join("") + '</div></div></section>' : "";
 
     root.innerHTML = '<div class="read-progress" data-progress></div>' + main + relHtml;
     wireReadingProgress();

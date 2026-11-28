@@ -43,22 +43,27 @@ const SLUG_PHOTO = {
   "frontier-ai-safety-audits-begin-under-landmark-accord": "assets/img/photos/capitol-front.jpg",
   "next-gen-ai-accelerator-4x-efficiency-datacenter-power": "assets/img/photos/wafer.jpg",
   "humanoid-robots-million-warehouse-hours-milestone": "assets/img/photos/ocado-bots.jpg",
-  "open-weights-model-matches-closed-frontier-reasoning": "assets/img/photos/servers-dell.jpg",
+  "open-weights-model-matches-closed-frontier-reasoning": "assets/img/photos/frontier-wide.jpg",
   "driverless-fleets-expand-twenty-cities-safety-report": "assets/img/photos/waymo.jpg",
   "gigawatt-ai-campuses-utilities-grid-race": "assets/img/photos/pylon.jpg",
   "deepfake-watermark-rules-global-voice-ai-threshold": "assets/img/photos/cern-data.jpg"
 };
+// Keep in sync with assets/js/app.js (pools + slug hash).
 const CAT_PHOTO = {
-  "ai-models": "assets/img/photos/frontier.jpg",
-  "ai-policy": "assets/img/photos/capitol-front.jpg",
-  "ai-hardware": "assets/img/photos/wafer.jpg",
-  "robotics": "assets/img/photos/ocado-bots.jpg",
-  "machine-learning": "assets/img/photos/cern-data.jpg",
-  "ai-business": "assets/img/photos/servers-dell.jpg",
-  "ai-tools": "assets/img/photos/servers-dell.jpg"
+  "ai-models": ["assets/img/photos/frontier.jpg", "assets/img/photos/cern-data.jpg", "assets/img/photos/wafer.jpg", "assets/img/photos/frontier-wide.jpg"],
+  "ai-policy": ["assets/img/photos/capitol-front.jpg", "assets/img/photos/capitol.jpg"],
+  "ai-hardware": ["assets/img/photos/wafer.jpg", "assets/img/photos/frontier.jpg", "assets/img/photos/pylon.jpg"],
+  "robotics": ["assets/img/photos/ocado-bots.jpg", "assets/img/photos/argo.jpg", "assets/img/photos/waymo.jpg"],
+  "machine-learning": ["assets/img/photos/cern-data.jpg", "assets/img/photos/frontier.jpg", "assets/img/photos/wafer.jpg"],
+  "ai-business": ["assets/img/photos/frontier-wide.jpg", "assets/img/photos/pylon.jpg", "assets/img/photos/cern-data.jpg"],
+  "ai-tools": ["assets/img/photos/cern-data.jpg", "assets/img/photos/wafer.jpg", "assets/img/photos/frontier.jpg"]
 };
+function slugHash(s) { let h = 0; s = String(s || ""); for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return h; }
 function photoFor(a) {
-  return (a && a.imageUrl) || SLUG_PHOTO[a.slug] || CAT_PHOTO[a.category] || "assets/img/photos/frontier.jpg";
+  if (a && a.imageUrl) return a.imageUrl;
+  if (a && SLUG_PHOTO[a.slug]) return SLUG_PHOTO[a.slug];
+  const pool = CAT_PHOTO[a && a.category] || CAT_PHOTO["ai-models"];
+  return pool[slugHash(a && a.slug) % pool.length];
 }
 function articleImage(a) { return abs(photoFor(a)); }
 const FONT_LINKS =
@@ -149,6 +154,7 @@ ${FONT_LINKS}  <link rel="stylesheet" href="assets/css/styles.css">
         <p style="font-size:1.2rem;font-style:italic;color:#343850">${esc(a.dek)}</p>
         <p style="color:#5d6480;font-family:sans-serif;font-size:.9rem">By ${esc(a.author)}, ${esc(a.authorTitle || "Neural Daily News")} — ${esc(a.location || "")}</p>
 ${leadParas}
+${(a.sources || []).filter((x) => x && x.name && /^https?:\/\//.test(x.url || "")).map((x) => `        <p>Source: <a href="${esc(x.url)}" rel="nofollow">${esc(x.name)}</a></p>`).join("\n")}
         <p><a href="index.html">Enable JavaScript to read the full story on Neural Daily News.</a></p>
       </article>
     </noscript>
