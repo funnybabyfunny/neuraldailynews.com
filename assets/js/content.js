@@ -205,6 +205,186 @@
           "text": "Google's Chromebooks and classroom tools are deeply embedded in US schools, so a move by the largest districts to alternative search engines such as Bing or DuckDuckGo, which let administrators disable AI answers, would be a notable setback for Google in education. A Google spokesperson told Fortune the company shares the goal of helping students learn and is piloting Gemini features meant to help students work through problems without skipping to the answers."
         }
       ]
+    },
+    /* ---- published 2026-11-28T03:52:40Z ---- */
+    {
+      "slug": "openai-countersues-apple-trade-secrets-ai-device-suppliers",
+      "title": "OpenAI countersues Apple, alleging trade secret theft and pressure on hardware suppliers",
+      "dek": "OpenAI's counterclaims say Apple rehired an engineer who accessed its device roadmap and pressured suppliers building OpenAI hardware. Apple calls it a distraction.",
+      "category": "ai-business",
+      "subcat": "Legal",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN JOSE",
+      "dateISO": "2026-11-28T03:52:40Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "Apple",
+        "trade secrets",
+        "AI hardware",
+        "io Products",
+        "lawsuit"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "First Squawk on X: FT reports OpenAI countersues Apple",
+          "url": "https://x.com/FirstSquawk/status/2126520317216804890"
+        },
+        {
+          "name": "Reuters: OpenAI countersues Apple for stealing trade secrets",
+          "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+        },
+        {
+          "name": "AppleInsider: OpenAI counter-sues Apple over trade secret theft",
+          "url": "https://appleinsider.com/articles/26/11/27/openai-counter-sues-apple-over-trade-secret-theft"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI has filed counterclaims against Apple in federal court in California, accusing the iPhone maker of misappropriating OpenAI trade secrets and of pressuring hardware suppliers not to work on OpenAI's planned consumer devices, according to reports by the Financial Times, Reuters and AppleInsider. The filing was made on Friday, November 27, in the case Apple brought against OpenAI in July."
+        },
+        {
+          "type": "h2",
+          "text": "What OpenAI alleges"
+        },
+        {
+          "type": "p",
+          "text": "The core of the counterclaim concerns an engineer who, according to OpenAI, moved from Apple to OpenAI, stayed for about six months and then returned to Apple. During that time, OpenAI says, the employee gained access to information about a new device and to OpenAI's roadmap for future hardware products. AppleInsider, citing the filing, said the material included images, engineering information, supplier details, manufacturing data and finish standards."
+        },
+        {
+          "type": "p",
+          "text": "\"Given the timing, it now appears that stealing those documents may have been his reason for joining OpenAI in the first place,\" OpenAI said in the filing, as quoted by Reuters."
+        },
+        {
+          "type": "p",
+          "text": "The second strand is competitive. OpenAI argues that its AI-enabled personal devices threaten to \"outcompete Apple on what Apple views as its own turf,\" and that Apple has been \"coercing and threatening\" suppliers that work for both companies in an effort to slow OpenAI's hardware programme."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI also attacks Apple's employment practices, saying the company encourages staff to work on personal Apple devices and accounts and then keeps access to those accounts after people leave. The filing likens working at Apple to the Eagles song \"Hotel California\", according to AppleInsider. Reuters reported that OpenAI said about 400 employees have left Apple for OpenAI so far."
+        },
+        {
+          "type": "h2",
+          "text": "Apple's response"
+        },
+        {
+          "type": "p",
+          "text": "Apple denied using the rehired employee to obtain OpenAI's confidential information and denied trying to suppress competition in AI devices, Reuters reported. In a statement shared with AppleInsider, an Apple spokesperson said: \"OpenAI's counterclaims are a transparent attempt to distract from the substance of Apple's lawsuit, in which OpenAI has already been ordered to stop using Apple's confidential information.\""
+        },
+        {
+          "type": "h2",
+          "text": "Background"
+        },
+        {
+          "type": "p",
+          "text": "Apple sued OpenAI and two former employees, Tang Tan and Chang Liu, in July 2026, alleging they took confidential hardware information to OpenAI. Tan, a 24-year Apple veteran who led product design for iPhone and Apple Watch, was part of the group behind io Products, the AI device startup OpenAI acquired in 2025. OpenAI and the employees deny the claims and have argued that Apple's case relied on monitoring Liu's personal messages after he left the company."
+        },
+        {
+          "type": "p",
+          "text": "In October, OpenAI committed not to use the Apple information at the centre of the lawsuit after the judge said the court was \"highly likely\" to grant Apple's requested injunction, AppleInsider reported. The court later granted Apple further discovery requests covering devices, messaging apps and AI tool usage by the former employees."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "The countersuit turns a one-sided trade secrets case into a broader fight over talent and supply chains as OpenAI moves into consumer hardware. A trial is scheduled to begin on July 19, 2027, according to AppleInsider."
+        }
+      ]
+    },
+    /* ---- published 2026-11-28T03:52:40Z ---- */
+    {
+      "slug": "japan-ai-law-revision-penalties-incident-reporting-inspections",
+      "title": "Japan drafts AI law revision with penalties, incident reporting and inspections for frontier AI firms",
+      "dek": "Japan's draft amendment would oblige advanced AI providers such as OpenAI and Anthropic to guard against cyberattacks, report incidents and obey government orders.",
+      "category": "ai-policy",
+      "subcat": "Regulation",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "TOKYO",
+      "dateISO": "2026-11-28T03:52:40Z",
+      "readMins": 2,
+      "tags": [
+        "Japan",
+        "AI Promotion Act",
+        "AI regulation",
+        "OpenAI",
+        "Anthropic",
+        "cybersecurity"
+      ],
+      "imageUrl": "assets/img/news/japan-ai-law-revision-penalties-incident-reporting-inspections.jpg",
+      "imageAlt": "The Japanese Prime Minister's Office building in Tokyo",
+      "imageCaption": "File photo: The Prime Minister's Office (Kantei) in Tokyo.",
+      "imageCredit": "AMANO Jun-ichi via Wikimedia Commons (CC BY 3.0)",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Japan Times on X: Japan aiming to revise its AI law with penalties",
+          "url": "https://x.com/japantimes/status/2126521165166305332"
+        },
+        {
+          "name": "The Japan Times / Jiji: Japan to revise AI law to introduce penalties",
+          "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/"
+        },
+        {
+          "name": "Nikkei Asia: AI firms with poor safeguards face inspections under Japan draft law",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-firms-with-poor-safeguards-face-inspections-under-japan-draft-law"
+        },
+        {
+          "name": "Nikkei (Japanese): AI developers to face incident reporting duty and penalties",
+          "url": "https://www.nikkei.com/article/DGXZQOUA278X70X21C26A1000000/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Japan's government has outlined a draft bill that would give the state new powers over advanced artificial intelligence providers, including the ability to issue binding orders and to penalise companies that do not comply, The Japan Times reported on Saturday, citing Jiji Press. The outline was put together by the government's AI strategy panel and was seen on Friday."
+        },
+        {
+          "type": "h2",
+          "text": "What the draft would require"
+        },
+        {
+          "type": "p",
+          "text": "According to the reports, providers of advanced AI services would be obliged to take measures to prevent their systems being used in cyberattacks. The Japan Times said the provision appears to have companies such as OpenAI, maker of ChatGPT, and Anthropic, developer of Claude, in mind. Nikkei Asia reported that foreign developers including OpenAI and Anthropic would be subject to the new requirements."
+        },
+        {
+          "type": "p",
+          "text": "AI operators would also have to report serious AI-related incidents to the government. The draft would let the government make recommendations and issue orders to operators, and punish businesses that ignore those orders. Nikkei Asia reported that companies with inadequate safety measures could face on-site inspections."
+        },
+        {
+          "type": "p",
+          "text": "Japanese-language reports describe the penalties as limited to failures to report or to follow government orders, rather than applying directly to developing or using AI. Nikkei reported that the obligations would apply to high-performance AI."
+        },
+        {
+          "type": "h2",
+          "text": "Why Japan is tightening its approach"
+        },
+        {
+          "type": "p",
+          "text": "Japan's current AI law, enacted in May 2025, was designed mainly to promote the use of the technology. It already lets the government investigate AI service providers and give guidance, but its authority under the law has been regarded as weak, The Japan Times reported. The push for stronger powers follows a rise in cyberattacks that exploit rapidly improving AI models."
+        },
+        {
+          "type": "p",
+          "text": "The shift moves Japan, which had favoured a light-touch, pro-innovation stance, somewhat closer to jurisdictions that impose binding duties on frontier model developers, while stopping short of the broad risk-based obligations of the European Union's AI Act."
+        },
+        {
+          "type": "h2",
+          "text": "Next steps"
+        },
+        {
+          "type": "p",
+          "text": "The government aims to finalise the bill quickly based on the outline and submit it to parliament, according to The Japan Times. Details such as which models count as advanced and the size of penalties have not been published in the reports so far."
+        }
+      ]
     }
   ];
 })();
