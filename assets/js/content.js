@@ -762,6 +762,99 @@
           "text": "Amazon has not publicly broken out its construction pipeline in gigawatt terms. Investors will look for more detail on capital spending and capacity plans in the company's next quarterly results, as well as in updates from Google, Microsoft and Meta, which are racing to add AI computing power at a similar pace."
         }
       ]
+    },
+    /* ---- published 2026-11-28T17:30:24Z ---- */
+    {
+      "slug": "nvidia-chips-chinese-owned-partners-ricloud-aivres-cbs-investigation",
+      "title": "Nvidia sells top AI chips to Chinese-owned California partners RiCloud AI and Aivres, CBS News finds",
+      "dek": "A CBS News investigation found two California firms with Chinese parents hold privileged Nvidia partner status, raising new questions about AI chip export controls.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SANTA CLARA",
+      "dateISO": "2026-11-28T17:30:24Z",
+      "readMins": 2,
+      "tags": [
+        "Nvidia",
+        "Export controls",
+        "China",
+        "RiCloud AI",
+        "Aivres",
+        "Inspur",
+        "Blackwell"
+      ],
+      "imageUrl": "assets/img/news/nvidia-chips-chinese-owned-partners-ricloud-aivres-cbs-investigation.jpg",
+      "imageAlt": "Nvidia headquarters building in Santa Clara, California",
+      "imageCaption": "File photo: Nvidia headquarters in Santa Clara, California.",
+      "imageCredit": "Coolcaesar via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "CBS News on X: investigation into Nvidia sales to Chinese-owned US firms",
+          "url": "https://x.com/CBSNews/status/2126728715056873594"
+        },
+        {
+          "name": "CBS News: 2 California companies buying Nvidia's most advanced chips are Chinese-owned",
+          "url": "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
+        },
+        {
+          "name": "Investing.com: Nvidia chips reach Chinese-owned US firms despite export curbs, CBS reports",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-chips-reach-chineseowned-us-firms-despite-export-curbs-cbs-reports-5051925"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Nvidia is selling its most advanced AI chips to at least two California companies that are controlled by Chinese parent firms, according to a CBS News investigation that has added to scrutiny of how well US export controls keep cutting-edge hardware away from China."
+        },
+        {
+          "type": "p",
+          "text": "The report, built on corporate filings, court records and ownership data examined for CBS News by the Washington-based nonprofit C4ADS, identifies RiCloud AI of San Jose and Aivres as two of Nvidia's privileged US partners. The US government has not accused either company of wrongdoing."
+        },
+        {
+          "type": "h2",
+          "text": "RiCloud AI and its Shenzhen parent"
+        },
+        {
+          "type": "p",
+          "text": "RiCloud AI appears on Nvidia's list of \"preferred\" cloud partners, a status that gives it priority access to high-end chips, software and technical support, CBS reported. Nvidia books those sales as US revenue. But RiCloud's parent, Yuxing InfoTech Investment Holdings, is headquartered in Shenzhen and listed in Hong Kong, and its chief executive holds a degree from a Chinese military-run college, according to records cited by the network."
+        },
+        {
+          "type": "p",
+          "text": "CBS said RiCloud gained partner status within about 10 weeks of being incorporated in late 2025. Nvidia did not respond to questions about what background checks it carried out. Among RiCloud's clients is a former Taiwanese whisky importer that signed a $120 million deal to lease 300 Nvidia B300 servers this year."
+        },
+        {
+          "type": "h2",
+          "text": "Aivres, formerly Inspur"
+        },
+        {
+          "type": "p",
+          "text": "The second company, Aivres, is listed as an \"elite\" Nvidia compute partner, the top tier. It was previously called Inspur, the name of its Chinese parent, and changed its name after Inspur group companies in China were added to a US trade blacklist in March 2023. Aivres itself is not on the list. CBS cited a New York Times analysis that Aivres exported at least $5.6 billion of technology to Southeast Asia between April 2024 and February 2026, around $3 billion of it in servers containing Blackwell chips, some of which reached Malaysian firms serving Chinese customers."
+        },
+        {
+          "type": "p",
+          "text": "One of those firms, Singapore-based Megaspeed, was blacklisted by Washington this week. It denies wrongdoing. Aivres did not respond to CBS's requests for comment."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Nvidia may sell lower-powered chips to China without a licence, but its most capable accelerators are under strict export controls. CBS also noted that Nvidia changed how it reports regional sales, moving from billing location to customer headquarters, a shift its filings say means the end customer and shipping location may differ from the reported region."
+        },
+        {
+          "type": "p",
+          "text": "Senator Chris Coons, a Delaware Democrat, is poised to examine whether companies are circumventing the chip bans, CBS reported. \"It is a wake-up call for accountability,\" Mishel Kondi, a senior analyst at C4ADS, told the network."
+        },
+        {
+          "type": "p",
+          "text": "Nvidia has not publicly addressed the specific findings. Further congressional scrutiny and any Commerce Department action on partner vetting will be the next things to watch."
+        }
+      ]
     }
   ];
 })();
