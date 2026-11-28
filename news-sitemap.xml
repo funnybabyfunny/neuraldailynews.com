@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url><loc>https://neuraldailynews.com/</loc></url>
+  <url>
+    <loc>https://neuraldailynews.com/liquid-ai-d1-3-ultra-ties-first-artificial-analysis-decision-index.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Neural Daily News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T01:34:15Z</news:publication_date>
+      <news:title>Liquid AI&#39;s d1.3-ultra ties for first on Artificial Analysis Decision Index at lower cost</news:title>
+    </news:news>
+  </url>
 </urlset>

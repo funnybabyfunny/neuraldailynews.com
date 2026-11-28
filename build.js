@@ -173,6 +173,26 @@ ARTICLES.forEach((a) => {
   fs.writeFileSync(path.join(ROOT, a.slug + ".html"), articleHtml(a));
   written++;
 });
+
+// Drop generated article pages that are no longer in the article store, so
+// retired (including fictional placeholder) URLs 404 instead of staying live.
+const KEEP_HTML = new Set([
+  "index.html", "about.html", "contact.html", "newsletters.html", "subscribe.html",
+  "standards.html", "staff.html", "privacy.html", "terms.html", "404.html",
+  "article.html", "search.html",
+  "ai-models.html", "machine-learning.html", "ai-business.html", "ai-policy.html",
+  "robotics.html", "ai-hardware.html", "ai-tools.html"
+]);
+const liveSlugs = new Set(ARTICLES.map((a) => a.slug + ".html"));
+let removed = 0;
+fs.readdirSync(ROOT).filter((f) => f.endsWith(".html")).forEach((f) => {
+  if (!KEEP_HTML.has(f) && !liveSlugs.has(f)) {
+    fs.unlinkSync(path.join(ROOT, f));
+    removed++;
+  }
+});
+if (removed) console.log("Removed " + removed + " retired article page(s)");
+
 console.log("Generated " + written + " article pages");
 
 // --- inject canonical + social tags into shell pages -------------------------
@@ -288,7 +308,7 @@ const feed = '<?xml version="1.0" encoding="UTF-8"?>\n' +
   "  <link>" + DOMAIN + "/</link>\n" +
   "  <description>" + esc(SITE.slogan) + "</description>\n" +
   "  <language>en</language>\n" +
-  "  <lastBuildDate>" + new Date(ARTICLES[0].dateISO).toUTCString() + "</lastBuildDate>\n" +
+  "  <lastBuildDate>" + new Date((ARTICLES[0] && ARTICLES[0].dateISO) || Date.now()).toUTCString() + "</lastBuildDate>\n" +
   feedItems + "\n" +
   "</channel></rss>\n";
 fs.writeFileSync(path.join(ROOT, "feed.xml"), feed);

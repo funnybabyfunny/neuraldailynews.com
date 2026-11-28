@@ -122,5 +122,5 @@ and `robots.txt`. Category URLs are keyword slugs (`/ai-models.html`, `/machine-
 
 ## 📄 Licence
 
-The code is yours to use for the Neural Daily News project. Replace the placeholder editorial
+The code is yours to use for the Neural Daily News project. Replace any sample editorial
 content, imagery and contact details before any public launch.

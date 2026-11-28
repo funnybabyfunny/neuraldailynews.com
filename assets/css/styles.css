@@ -838,6 +838,7 @@ ul { margin: 0; padding: 0; }
 .field .subscribe { display:inline-block; background:#fff; color:#111; font-size:13px; font-weight:650; padding:10px 16px; border-radius:2px; text-decoration:none; }
 .field .subscribe:hover { text-decoration:none; opacity:0.92; color:#111; }
 .field-lead { display:grid; grid-template-columns:1.35fr 0.95fr 0.85fr; grid-template-areas:"leadimg midimg rail" "leadcopy midcopy rail"; gap:16px 24px; align-items:start; }
+.field-lead--solo { grid-template-columns:1.6fr 1fr; grid-template-areas:"leadimg leadimg" "leadcopy leadcopy"; max-width:920px; }
 .field-lead .lead-photo { grid-area:leadimg; }
 .field-lead .mid-photo { grid-area:midimg; }
 .field-lead .lead-copy { grid-area:leadcopy; }

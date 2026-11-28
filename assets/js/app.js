@@ -348,7 +348,7 @@
       '<div class="footer-top"><div class="wrap"><div class="footer-grid">' +
         '<div class="footer-brand">' +
           '<span class="brand__word">Neural Daily</span>' +
-          '<p>' + esc(SITE.slogan) + ' ' + esc(SITE.name) + ' covers AI models, machine learning research, robotics, chips and policy from bureaus worldwide.</p>' +
+          '<p>' + esc(SITE.slogan) + ' ' + esc(SITE.name) + ' covers AI models, machine learning research, robotics, chips and policy.</p>' +
           socialLinks("footer-social") +
         '</div>' +
         '<div class="footer-col"><h4>Sections</h4><ul>' + colList(colA) + '</ul></div>' +
@@ -357,10 +357,7 @@
           '<li><a href="about.html">About</a></li>' +
           '<li><a href="standards.html">Editorial standards</a></li>' +
           '<li><a href="staff.html">News Desk</a></li>' +
-          '<li><a href="about.html#standards">Editorial Standards</a></li>' +
-          '<li><a href="contact.html">Contact</a></li>' +
-          '<li><a href="contact.html#careers">Careers</a></li>' +
-          '<li><a href="contact.html#press">Press</a></li></ul></div>' +
+          '<li><a href="contact.html">Contact</a></li></ul></div>' +
         '<div class="footer-col"><h4>Follow</h4><ul>' +
           '<li><a href="newsletters.html">Newsletters</a></li>' +
           '<li><a href="subscribe.html">Subscribe</a></li>' +
@@ -505,40 +502,56 @@
   /* ---- HOME -------------------------------------------------------------- */
   function mountHome(root) {
     var lead = ARTICLES.filter(function (a) { return a.featured; })[0] || ARTICLES[0];
-    var rest = ARTICLES.filter(function (a) { return a.slug !== lead.slug; });
+    var rest = lead ? ARTICLES.filter(function (a) { return a.slug !== lead.slug; }) : [];
     var mid = rest[0];
     var rail = rest.slice(1, 5);
     var latest = rest.slice(0, 3);
 
-    // Lead package lives in the crimson field (already in the header)
+    // Lead package lives in the crimson field (already in the header).
+    // With one story the mid column and rail are omitted; with none, the field stays a wordmark only.
     var fieldLead = document.getElementById("ndn-field-lead");
-    if (fieldLead && mid) {
+    if (fieldLead && lead) {
       var railHtml = rail.map(function (a, i) {
         return '<li><span class="n">' + (i + 1) + '</span><div>' +
           '<h3><a href="' + articleUrl(a) + '">' + esc(a.title) + '</a></h3>' +
           '<p class="byline">' + esc(a.author) + ' · ' + esc(catByKey(a.category).label) + '</p></div></li>';
       }).join("");
+      var midBlock = mid
+        ? ('<a class="mid-photo" href="' + articleUrl(mid) + '">' + phMedia(mid, { w: 800, h: 800 }) + '</a>' +
+           '<div class="mid-copy"><p class="kicker">' + esc(catByKey(mid.category).label) + '</p>' +
+             '<h2><a href="' + articleUrl(mid) + '">' + esc(mid.title) + '</a></h2>' +
+             '<p class="byline">' + esc(mid.author) + ' · ' + esc(fmtDate(mid.dateISO)) + '</p></div>')
+        : "";
+      var railBlock = rail.length ? '<aside class="rail"><p class="rail-title">Top headlines</p><ol>' + railHtml + '</ol></aside>' : "";
+      var solo = (!mid ? " field-lead--solo" : "");
       fieldLead.innerHTML =
-        '<div class="field-lead">' +
+        '<div class="field-lead' + solo + '">' +
           '<a class="lead-photo" href="' + articleUrl(lead) + '">' + phMedia(lead, { eager: true, w: 1200, h: 800 }) + '</a>' +
-          '<a class="mid-photo" href="' + articleUrl(mid) + '">' + phMedia(mid, { w: 800, h: 800 }) + '</a>' +
+          midBlock +
           '<div class="lead-copy"><p class="kicker">' + esc(catByKey(lead.category).label) + '</p>' +
             '<h1 class="lead-title"><a href="' + articleUrl(lead) + '">' + esc(lead.title) + '</a></h1>' +
             '<p class="byline">' + esc(lead.author) + ' · ' + esc(lead.location || "") + ' · ' + esc(fmtDate(lead.dateISO)) + '</p></div>' +
-          '<div class="mid-copy"><p class="kicker">' + esc(catByKey(mid.category).label) + '</p>' +
-            '<h2><a href="' + articleUrl(mid) + '">' + esc(mid.title) + '</a></h2>' +
-            '<p class="byline">' + esc(mid.author) + ' · ' + esc(fmtDate(mid.dateISO)) + '</p></div>' +
-          '<aside class="rail"><p class="rail-title">Top headlines</p><ol>' + railHtml + '</ol></aside>' +
+          railBlock +
         '</div>';
     }
 
     var html = "";
     html += '<h1 class="visually-hidden">' + esc(SITE.name) + ' — latest news, analysis and headlines</h1>';
 
-    html += '<section class="section"><div class="wrap">' +
-      sectionHead("Latest", { href: "ai-models.html", label: "All the latest" }) +
-      '<div class="grid grid--3">' + latest.map(function (a) { return card(a); }).join("") + '</div>' +
-      '</div></section>';
+    if (!ARTICLES.length) {
+      html += '<section class="section"><div class="wrap"><div class="empty-state">' +
+        '<h2>No stories yet</h2><p>The desk is open. Coverage begins as soon as the first story is filed.</p>' +
+        '</div></div></section>';
+      root.innerHTML = html;
+      return;
+    }
+
+    if (latest.length) {
+      html += '<section class="section"><div class="wrap">' +
+        sectionHead("Latest", { href: "ai-models.html", label: "All the latest" }) +
+        '<div class="grid grid--3">' + latest.map(function (a) { return card(a); }).join("") + '</div>' +
+        '</div></section>';
+    }
 
     var featCats = CATEGORIES;
     html += '<section class="section"><div class="wrap"><div class="feature-grid"><div>';
