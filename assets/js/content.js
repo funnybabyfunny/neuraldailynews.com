@@ -1031,6 +1031,111 @@
           "text": "Arbus asked complainants for more details, and TechCrunch reported that Schirano had taken up his offer to discuss the issue directly. Anthropic has not announced any changes to Claude in response."
         }
       ]
+    },
+    /* ---- published 2026-11-28T21:50:17Z ---- */
+    {
+      "slug": "trump-sec-paul-atkins-super-intelligence-term-mandatory",
+      "title": "Trump says SEC chair Paul Atkins will make 'super intelligence' term mandatory in place of AI",
+      "dek": "In a Truth Social post, Trump said the SEC will soon require 'super intelligence' (SI) instead of 'artificial intelligence', but no SEC rule has been announced.",
+      "category": "ai-policy",
+      "subcat": "Regulation",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-11-28T21:50:17Z",
+      "readMins": 3,
+      "tags": [
+        "Donald Trump",
+        "SEC",
+        "Paul Atkins",
+        "Super Intelligence",
+        "AI policy",
+        "Executive Order 14434",
+        "Fox News"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: Trump says SEC plans to mandate use of 'super intelligence' term",
+          "url": "https://x.com/business/status/2126789511577231488"
+        },
+        {
+          "name": "Bloomberg: Trump Says SEC Plans to Mandate Use of 'Super Intelligence' Term",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/trump-says-sec-plans-to-mandate-use-of-super-intelligence-term"
+        },
+        {
+          "name": "The Hill: Trump says SEC's Atkins will make the use of the term 'SI' mandatory",
+          "url": "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/"
+        },
+        {
+          "name": "SEC: Opening remarks at the Roundtable on Machine-Understandable Data in the Age of Super Intelligence",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-super-intelligence-110926"
+        },
+        {
+          "name": "National Law Review (Katten): SEC's 2027 examination priorities, AI and cyber risk",
+          "url": "https://natlawreview.com/article/secs-2027-examination-priorities-artificial-intelligence-and-cyber-risk"
+        },
+        {
+          "name": "CPA News: IRS, SEC and PCAOB adopt 'super intelligence' as official term for AI",
+          "url": "https://cpas.news/articles/irs-sec-and-pcaob-adopt-super-intelligence-as-official-term-for-ai"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "President Donald Trump said on Saturday, November 28, that the U.S. Securities and Exchange Commission will soon make the term \"super intelligence\" mandatory in place of \"artificial intelligence,\" escalating his push to rebrand the technology, Bloomberg and The Hill reported."
+        },
+        {
+          "type": "h2",
+          "text": "What Trump said"
+        },
+        {
+          "type": "p",
+          "text": "In a post on Truth Social, Trump criticised Fox News host Shannon Bream for using the term AI. According to The Hill, he wrote that it is \"Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language!\""
+        },
+        {
+          "type": "p",
+          "text": "Shortly before, Trump complained in another post that Fox News and The Wall Street Journal \"never use Super Intelligence (SI),\" The Hill reported, adding that it was \"a far more accurate name.\""
+        },
+        {
+          "type": "p",
+          "text": "Neither the SEC nor the White House had publicly detailed any rule or timeline. The Hill said it had asked both for clarification without an immediate response."
+        },
+        {
+          "type": "h2",
+          "text": "What already applies"
+        },
+        {
+          "type": "p",
+          "text": "The renaming began with an executive order Trump signed in September. According to a summary by CPA News, the order directs the executive branch to use \"Super Intelligence\" and \"SI\" in place of \"Artificial Intelligence\" and \"AI\" \"to the maximum extent permitted by law.\" Law firm Katten, writing in the National Law Review, noted that consistent with Executive Order 14434 the SEC now uses \"Super Intelligence\" or \"SI\" in its own materials, while the underlying legal standards have not changed."
+        },
+        {
+          "type": "p",
+          "text": "The SEC has already adopted the vocabulary in public events. Commissioner Mark Uyeda opened a November 9 roundtable titled \"Machine-Understandable Data in the Age of Super Intelligence,\" according to the agency's website. CPA News reported that officials at the IRS and the Public Company Accounting Oversight Board have also begun using \"SI\" at industry conferences."
+        },
+        {
+          "type": "h2",
+          "text": "Limits on a mandate"
+        },
+        {
+          "type": "p",
+          "text": "The existing order covers federal agencies' own communications and does not bind private companies or broadcasters. The Hill noted that the SEC regulates securities markets, not broadcasters such as Fox News, and that a requirement for regulated firms to use the term would likely need a formal rule change with public comment, which could be challenged in court. Broadcast oversight sits with the Federal Communications Commission, which cannot dictate speech protected by the First Amendment."
+        },
+        {
+          "type": "p",
+          "text": "For companies and investment advisers, the practical question is disclosure. The SEC's 2027 examination priorities, released in October, put a heightened focus on how firms use AI and whether their public statements about it are accurate, according to Katten. Those obligations apply regardless of which label is used."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "Any binding terminology requirement for SEC-regulated entities would have to appear as a proposed rule or formal guidance. Until then, the change remains limited to federal agencies' own usage, while the AI industry and the public continue to widely use the term AI."
+        }
+      ]
     }
   ];
 })();
