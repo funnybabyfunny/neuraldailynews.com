@@ -674,6 +674,94 @@
           "text": "Neither company has confirmed talks on a larger contract. Any material new agreement would likely be disclosed in SpaceX's regulatory filings, as the June deal was, and would show whether the new Texas and Arizona sites are being built with specific customers already lined up."
         }
       ]
+    },
+    /* ---- published 2026-11-28T17:09:28Z ---- */
+    {
+      "slug": "amazon-4-6-gigawatts-data-center-construction-outpacing-google",
+      "title": "Amazon started 4.6 GW of data center construction in a year, outpacing Google, The Information reports",
+      "dek": "Amazon began building data center projects with a potential 4.6 gigawatts of capacity over the past year, more than Google, according to The Information.",
+      "category": "ai-business",
+      "subcat": "Data centers",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-11-28T17:09:28Z",
+      "readMins": 2,
+      "tags": [
+        "Amazon",
+        "AWS",
+        "Google",
+        "Data centers",
+        "AI infrastructure",
+        "Cleanview"
+      ],
+      "imageUrl": "assets/img/news/amazon-4-6-gigawatts-data-center-construction-outpacing-google.jpg",
+      "imageAlt": "Large Amazon Web Services data center buildings with one under construction",
+      "imageCaption": "File photo: Part of an Amazon Web Services availability zone in the us-west-2 region, showing data centers with another under construction.",
+      "imageCredit": "Tedder via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Information on X: Amazon started construction on 4.6 GW of data center projects over the past year",
+          "url": "https://x.com/theinformation/status/2126722854959960417"
+        },
+        {
+          "name": "The Information: How Amazon Plays the Long, Expensive Data Center Game That Neoclouds Can't",
+          "url": "https://www.theinformation.com/newsletters/ai-infrastructure/amazon-plays-long-expensive-data-center-game-neoclouds"
+        },
+        {
+          "name": "Data Center Dynamics: Cleanview data on US data center construction in Q3 2026",
+          "url": "https://www.datacenterdynamics.com/en/news/cleanview-us-data-center-construction-slows-in-q3-2026-following-record-breaking-q2/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Amazon started construction over the past year on data center projects that together could reach about 4.6 gigawatts of capacity, putting it ahead of Google in new AI infrastructure building, The Information reported on Saturday."
+        },
+        {
+          "type": "p",
+          "text": "The figure was highlighted in a post on X by the publication, which said the pace of construction underlines \"the scale of its AI infrastructure ambitions.\" The report appeared in The Information's AI infrastructure newsletter under the headline \"How Amazon Plays the Long, Expensive Data Center Game That Neoclouds Can't\", framing Amazon's spending as a long-term bet that smaller GPU cloud providers, often called neoclouds, struggle to match."
+        },
+        {
+          "type": "h2",
+          "text": "What 4.6 gigawatts means"
+        },
+        {
+          "type": "p",
+          "text": "Capacity in the data center industry is now usually measured by the electricity a site can draw rather than by floor space. A 4.6-gigawatt pipeline is a potential figure: it describes what the projects could support once fully built and powered, not capacity already running. Most of that power is expected to serve AI training and inference workloads, which need far denser and hungrier server racks than traditional cloud computing."
+        },
+        {
+          "type": "p",
+          "text": "Amazon's cloud arm, Amazon Web Services, rents computing capacity to companies and AI developers, and competes directly with Google Cloud and Microsoft Azure for the same customers. Being first to secure land, power and buildings has become one of the main ways hyperscalers compete for large AI contracts."
+        },
+        {
+          "type": "h2",
+          "text": "A record year for US construction"
+        },
+        {
+          "type": "p",
+          "text": "The report lands in a year of unprecedented building across the United States. Data from research firm Cleanview, reported by Data Center Dynamics on November 18, showed 38 gigawatts of new US data center construction in 2026 so far, double the previous year's total."
+        },
+        {
+          "type": "p",
+          "text": "Building did slow in the third quarter, to 8.4 gigawatts from a record 11.2 gigawatts in the second quarter. But October alone saw 4.6 gigawatts of new construction, the highest monthly figure since June and nearly double the same month a year earlier, suggesting the fourth quarter could set a new record."
+        },
+        {
+          "type": "p",
+          "text": "Cleanview estimates that about 58 gigawatts of capacity is currently under construction in the US, and that the cost of new projects announced between January and October could exceed $1 trillion once completed."
+        },
+        {
+          "type": "h2",
+          "text": "What to watch"
+        },
+        {
+          "type": "p",
+          "text": "Amazon has not publicly broken out its construction pipeline in gigawatt terms. Investors will look for more detail on capital spending and capacity plans in the company's next quarterly results, as well as in updates from Google, Microsoft and Meta, which are racing to add AI computing power at a similar pace."
+        }
+      ]
     }
   ];
 })();
