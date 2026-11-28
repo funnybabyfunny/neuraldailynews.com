@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://neuraldailynews.com/sitemap.xml
-Sitemap: https://neuraldailynews.com/sitemap-news.xml
+Sitemap: https://neuraldailynews.com/news-sitemap.xml

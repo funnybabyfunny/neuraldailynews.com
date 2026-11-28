@@ -1,13 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" width="52" height="52">
-  <rect x="1" y="1" width="50" height="50" rx="10" fill="#0d1230"/>
-  <g stroke="#4a4f7a" stroke-width="2">
-    <line x1="16" y1="15" x2="16" y2="37"/>
-    <line x1="36" y1="15" x2="36" y2="37"/>
-    <line x1="16" y1="15" x2="36" y2="37"/>
-  </g>
-  <circle cx="16" cy="15" r="4.5" fill="#7c3aed"/>
-  <circle cx="16" cy="37" r="3.8" fill="#ffffff"/>
-  <circle cx="36" cy="15" r="3.8" fill="#ffffff"/>
-  <circle cx="36" cy="37" r="4.5" fill="#22d3ee"/>
-  <circle cx="26" cy="26" r="3.4" fill="#a78bfa"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#C41640"/>
+  <text x="32" y="46" text-anchor="middle" font-family="Inter Tight, Inter, Helvetica, sans-serif" font-weight="800" font-size="40" fill="#fff">N</text>
 </svg>

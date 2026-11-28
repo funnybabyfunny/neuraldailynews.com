@@ -1,74 +1,58 @@
-# Neural Daily News — *Artificial Intelligence · Daily*
+# Neural Daily News
 
-A complete, professional AI news-agency website for **neuraldailynews.com** — dedicated coverage
-of artificial intelligence and AI-adjacent technology, built in the style of leading international
-outlets. Fast, fully responsive, accessible, SEO-optimized and **self-contained** — no build step,
-no frameworks, no external dependencies. Open it in a browser or drop it on any static host.
+A static news site for **https://neuraldailynews.com**, built for GitHub Pages.
+The live design is the approved **Concept A** tech-magazine edition: a solid crimson
+field (`#C41640`), Inter Tight headlines, Inter body, real photographs, and no monogram tiles.
 
-> ⚠️ **Demonstration content.** All articles, bylines, quotations and imagery are *fictional
-> placeholder content* created to showcase the design. Replace them with your real newsroom's
-> reporting before launch.
+## Publish an article
 
-## ✨ What's included
+The article file format is stable. Do not rename these fields. The auto-publisher
+should append objects to `AYS.GENERATED_ARTICLES` in `assets/js/content.js`
+(seed stories in `assets/js/data.js` use the same shape). Then commit to `main`.
+The deploy workflow runs `node build.js`, which regenerates `<slug>.html`,
+`sitemap.xml`, `news-sitemap.xml`, `feed.xml` and `robots.txt`.
 
-- **Homepage** — breaking-news ticker, hero lead, secondary stories, category blocks,
-  "Most Read" rail, trending AI topics, editors' picks and a newsletter sign-up.
-- **7 specialist desks** — AI Models, Research (machine learning), Industry, Policy & Safety,
-  Robotics, Hardware, Tools & Apps (each with lead story, sub-topics and a sidebar).
-- **Article pages** — breadcrumb, kicker, byline with dateline, share bar, reading-progress bar,
-  pull quotes, tags, author box, related stories and `NewsArticle` structured data.
-- **Institutional pages** — About (with editorial standards), Contact, Newsletters, Subscribe,
-  Privacy, Terms, site Search and a custom 404.
-- **Dark mode**, mobile navigation drawer, and print styles.
-- **40 sample AI stories** across every desk, generated for the demo.
-
-## 🎨 Design system
-
-- **Identity:** deep neural indigo (`#0d1230`) with electric violet (`#7c3aed`) reserved for
-  BREAKING / LIVE, and a cyan (`#22d3ee`) counter-accent — a technical, agency-grade palette.
-- **Logo:** the letter **N** drawn as a small neural network (nodes joined by edges).
-- **Type:** Georgia serif for headlines and long-form reading; a system sans stack for UI and
-  labels. No web-font downloads, so pages render instantly and offline.
-- **Tokens & themes** live at the top of `assets/css/styles.css` (`:root` and
-  `[data-theme="dark"]`). Change the brand colour once, everywhere updates.
-- **Placeholder imagery** is generated from each story's category as a clean gradient with the ND
-  monogram — swap in real photography by giving articles an `imageUrl`.
-
-## 📁 Project structure
-
-```
-neuraldailynews/
-├── index.html                 # Homepage
-├── ai-models.html machine-learning.html ai-business.html
-├── ai-policy.html robotics.html ai-hardware.html ai-tools.html   # 7 desks
-├── article.html               # Article template (reads ?slug=)
-├── search.html
-├── about.html contact.html newsletters.html subscribe.html
-├── privacy.html terms.html 404.html
-├── <slug>.html                # One crawlable page per article (generated)
-├── assets/
-│   ├── css/styles.css         # The entire design system
-│   ├── js/data.js             # Site config, categories, seed stories
-│   ├── js/content.js          # Generated story library
-│   ├── js/app.js              # Rendering engine (header, footer, all pages)
-│   └── img/                   # favicon.svg, logo-512.png, og-*.png share cards
-├── sitemap.xml sitemap-news.xml feed.xml robots.txt CNAME .nojekyll
-└── .github/workflows/deploy.yml   # One-click GitHub Pages deploy
+```js
+{
+  slug: "my-story-slug",                 // required; becomes /my-story-slug.html
+  title: "Headline",                     // required
+  dek: "Standfirst / meta description.",
+  category: "ai-models",                 // one of: ai-models, machine-learning, ai-business, ai-policy, robotics, ai-hardware, ai-tools
+  subcat: "LLMs",
+  author: "Neural Daily Staff",          // or a correspondent name; desk pieces use this byline
+  authorTitle: "Correspondent",
+  location: "SAN FRANCISCO",
+  dateISO: "2026-11-28T10:00:00Z",       // required for order, sitemap, JSON-LD
+  readMins: 5,
+  tags: ["AI", "Models"],
+  imageUrl: "assets/img/photos/wafer.jpg", // optional; if omitted, a category photo is used
+  imageAlt: "Alt text",
+  imageCaption: "Caption",
+  imageCredit: "Credit (licence)",
+  featured: false, trending: false, breaking: false,
+  body: [
+    { type: "p", text: "First paragraph." },
+    { type: "h2", text: "A heading" },
+    { type: "quote", text: "A pull quote.", cite: "Source" },
+    { type: "list", items: ["One", "Two"] }
+  ]
+}
 ```
 
-The site is **data-driven**: every page is a thin HTML shell that `app.js` fills from the article
-store. That keeps the design perfectly consistent and makes a future move to a CMS or a framework
-(Next.js, Astro) straightforward.
+Required fields: `slug`, `title`, `category`, `dateISO`, `body`.
+`imageUrl` is optional and backward compatible. Category photos in
+`assets/img/photos/` are used when it is absent.
 
-### The build step (SEO)
+Institutional pages: `about.html`, `standards.html` (editorial standards),
+`staff.html` (Neural Daily Staff / News Desk), `contact.html`.
 
-`node build.js` regenerates a **static, crawlable page per article** (`<slug>.html`) with full
-`<title>`, meta description, keywords, canonical, Open Graph (`og:type=article`), Twitter Card,
-`NewsArticle` JSON-LD and a `<noscript>` fallback baked into the HTML — so social scrapers and
-crawlers that don't run JavaScript still get correct previews and content. It also refreshes
-`sitemap.xml`, the **Google News sitemap** (`sitemap-news.xml`), the RSS feed (`feed.xml`),
-`robots.txt` and per-page share tags. The generated files are committed, so **you only need to
-re-run it after you change article data** (the deploy workflow also runs it on every push). Branded share images live in `assets/img/og-*.png`.
+## SEO
+
+`node build.js` writes, for every article: `<title>`, meta description, canonical,
+Open Graph, Twitter card, NewsArticle JSON-LD (headline, dates, author, publisher+logo, image)
+and BreadcrumbList JSON-LD. It also writes `sitemap.xml`, `news-sitemap.xml` (stories
+from the last 48 hours, with `news:publication` name and language), `feed.xml`, and
+lists both sitemaps in `robots.txt`. An IndexNow key file sits at the site root.
 
 ## 🚀 Run it locally
 

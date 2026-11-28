@@ -11,7 +11,7 @@
   var CATEGORIES = AYS.CATEGORIES || [];
 
   /* ---- "Now": fixed reference time for relative datelines (window.AYS_NOW overrides) ---- */
-  var NOW = (typeof window !== "undefined" && window.AYS_NOW) || new Date("2026-08-28T10:00:00Z").getTime();
+  var NOW = (typeof window !== "undefined" && window.AYS_NOW) || Date.now();
 
   /* ---- Small utilities --------------------------------------------------- */
   function esc(s) {
@@ -129,21 +129,36 @@
     whatsapp: '<svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5s-.6-1.5-.9-2c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.5-.3zM12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>'
   };
 
-  /* ---- Placeholder media ------------------------------------------------- */
-  function phMedia(a) {
-    var c = catByKey(a.category);
-    // Real published image, if the article has one; otherwise a branded gradient.
-    if (a.imageUrl) {
-      return '<img class="ph-img" src="' + esc(a.imageUrl) + '" alt="' + esc(a.imageAlt || a.title || "") + '" loading="lazy" decoding="async">';
-    }
-    var seed = hash(a.slug || a.title || "x");
-    var base = c.color;
-    var a1 = shade(base, -10 - (seed % 30));
-    var a2 = shade("#12143a", 6 + (seed % 20));
-    var mono = SITE.acronym;
-    return '<span class="ph" style="--ph-a:' + a1 + ';--ph-b:' + a2 + ';transform:rotate(0deg)" aria-hidden="true">' +
-      '<span class="ph__mark"><span class="ph__mono">' + esc(mono) + '</span>' +
-      '<span class="ph__label">' + esc(c.label) + '</span></span></span>';
+  /* ---- Photography (real Commons photos; optional article.imageUrl wins) -- */
+  var SLUG_PHOTO = {
+    "frontier-reasoning-model-plans-week-long-projects": "assets/img/photos/frontier-wide.jpg",
+    "frontier-ai-safety-audits-begin-under-landmark-accord": "assets/img/photos/capitol-front.jpg",
+    "next-gen-ai-accelerator-4x-efficiency-datacenter-power": "assets/img/photos/wafer.jpg",
+    "humanoid-robots-million-warehouse-hours-milestone": "assets/img/photos/ocado-bots.jpg",
+    "open-weights-model-matches-closed-frontier-reasoning": "assets/img/photos/servers-dell.jpg",
+    "driverless-fleets-expand-twenty-cities-safety-report": "assets/img/photos/waymo.jpg",
+    "gigawatt-ai-campuses-utilities-grid-race": "assets/img/photos/pylon.jpg",
+    "deepfake-watermark-rules-global-voice-ai-threshold": "assets/img/photos/cern-data.jpg"
+  };
+  var CAT_PHOTO = {
+    "ai-models": "assets/img/photos/frontier.jpg",
+    "ai-policy": "assets/img/photos/capitol-front.jpg",
+    "ai-hardware": "assets/img/photos/wafer.jpg",
+    "robotics": "assets/img/photos/ocado-bots.jpg",
+    "machine-learning": "assets/img/photos/cern-data.jpg",
+    "ai-business": "assets/img/photos/servers-dell.jpg",
+    "ai-tools": "assets/img/photos/servers-dell.jpg"
+  };
+  function photoFor(a) {
+    return (a && a.imageUrl) || (a && SLUG_PHOTO[a.slug]) || (a && CAT_PHOTO[a.category]) || "assets/img/photos/frontier.jpg";
+  }
+  function phMedia(a, opts) {
+    opts = opts || {};
+    var src = photoFor(a);
+    var lazy = opts.eager ? "" : ' loading="lazy"';
+    var w = opts.w || 800, h = opts.h || 500;
+    return '<img class="ph-img" src="' + esc(src) + '" alt="' + esc(a.imageAlt || a.title || "") +
+      '" width="' + w + '" height="' + h + '"' + lazy + ' decoding="async">';
   }
 
   /* ---- Card builders ----------------------------------------------------- */
@@ -215,31 +230,9 @@
       '</div>';
   }
 
-  function logoSvg() {
-    // A letter "N" drawn as a small neural network: nodes joined by edges.
-    return '<span class="brand__mark"><svg viewBox="0 0 52 52" role="img" aria-label="Neural Daily News">' +
-      '<rect x="1" y="1" width="50" height="50" rx="9" fill="#0d1230"/>' +
-      '<rect x="1" y="1" width="50" height="50" rx="9" fill="none" stroke="#2a2f55" stroke-width="1"/>' +
-      '<g stroke="#4a4f7a" stroke-width="1.8">' +
-        '<line x1="16" y1="15" x2="16" y2="37"/>' +
-        '<line x1="36" y1="15" x2="36" y2="37"/>' +
-        '<line x1="16" y1="15" x2="36" y2="37"/>' +
-      '</g>' +
-      '<circle cx="16" cy="15" r="4" fill="#7c3aed"/>' +
-      '<circle cx="16" cy="37" r="3.4" fill="#ffffff"/>' +
-      '<circle cx="36" cy="15" r="3.4" fill="#ffffff"/>' +
-      '<circle cx="36" cy="37" r="4" fill="#22d3ee"/>' +
-      '<circle cx="26" cy="26" r="3" fill="#a78bfa"/>' +
-      '</svg></span>';
-  }
-
   function brand(extraClass) {
     return '<a class="brand ' + (extraClass || "") + '" href="index.html" aria-label="' + esc(SITE.name) + ' home">' +
-      logoSvg() +
-      '<span class="brand__text">' +
-        '<span class="brand__word">Neural<b>Daily</b></span>' +
-        '<span class="brand__tag">' + esc(SITE.taglineWords.join(" · ")) + '</span>' +
-      '</span></a>';
+      '<span class="brand__word">Neural Daily</span></a>';
   }
 
   function navLinksHtml() {
@@ -255,55 +248,37 @@
     if (!header) return;
     var page = document.body.getAttribute("data-page");
     var activeCat = document.body.getAttribute("data-cat");
+    var slim = page !== "home";
+
+    var secs = "";
+    CATEGORIES.forEach(function (c) {
+      var cur = activeCat && activeCat === c.key ? ' aria-current="page"' : "";
+      secs += '<a href="' + catUrl(c.key) + '"' + cur + '>' + esc(c.label) + '</a>';
+    });
 
     header.innerHTML =
       '<a class="skip-link" href="#main">Skip to content</a>' +
-      '<div class="topbar"><div class="wrap topbar__inner">' +
-        '<div class="topbar__left">' +
-          '<span class="topbar__date">' + esc(fullDateLong(NOW)) + '</span>' +
-          '<span class="topbar__edition">' + esc(SITE.edition) + ' Edition</span>' +
+      '<nav class="ndn-nav" aria-label="Sections"><div class="wrap">' +
+        '<span class="date">' + esc(fullDateLong(NOW)) + '</span>' +
+        '<div class="secs">' + secs + '</div>' +
+        '<span class="grow"></span>' +
+        '<a href="search.html">Search</a>' +
+        '<button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="ays-drawer" data-menu-open>Menu</button>' +
+      '</div></nav>' +
+      '<div class="field' + (slim ? " field--slim" : "") + '"><div class="wrap">' +
+        '<div class="mast">' +
+          '<a class="wordmark" href="index.html">Neural Daily</a>' +
+          '<a class="subscribe" href="subscribe.html">Subscribe</a>' +
         '</div>' +
-        '<div class="topbar__right">' +
-          '<span class="weather"><span class="weather__icon">⛅</span><span class="weather__temp">18°C</span>&nbsp;' + esc(SITE.hq) + '</span>' +
-          '<nav class="topbar__links" aria-label="Utility">' +
-            '<a href="about.html">About</a><a href="contact.html">Contact</a><a href="newsletters.html">Newsletters</a>' +
-          '</nav>' +
-          socialLinks("social") +
-          '<button class="theme-toggle" type="button" aria-label="Toggle dark mode" data-theme-toggle>' + ICON.moon + '</button>' +
-        '</div>' +
-      '</div></div>' +
-      '<div class="masthead"><div class="wrap masthead__inner">' +
-        '<div class="masthead__left">' +
-          '<button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="ays-drawer" data-menu-open>' + ICON.menu + '</button>' +
-        '</div>' +
-        brand() +
-        '<div class="masthead__actions">' +
-          '<form class="search" role="search" action="search.html" method="get">' +
-            '<input class="search__input" type="search" name="q" placeholder="Search Neural Daily" aria-label="Search Neural Daily News" autocomplete="off">' +
-            '<button class="search__btn" type="submit" aria-label="Search">' + ICON.search + '</button>' +
-          '</form>' +
-          '<a class="btn-subscribe" href="subscribe.html">Subscribe</a>' +
-        '</div>' +
+        (slim ? "" : '<div id="ndn-field-lead"></div>') +
       '</div></div>';
 
-    // The sticky nav + breaking bar live OUTSIDE the short header, as siblings,
-    // so the nav actually stays pinned while scrolling. Clear any from a prior render.
     var oldNav = document.getElementById("ays-mainnav"); if (oldNav) oldNav.remove();
     var oldBrk = document.getElementById("ays-breaking"); if (oldBrk) oldBrk.remove();
-    header.insertAdjacentHTML("afterend",
-      '<nav id="ays-mainnav" class="mainnav" aria-label="Sections"><div class="wrap mainnav__inner">' +
-        '<ul class="mainnav__list">' + navLinksHtml() + '</ul>' +
-      '</div></nav>' +
-      buildBreaking());
-
-    // Mark active nav item
-    var links = document.querySelectorAll(".mainnav__list a");
-    links.forEach(function (l) {
-      var href = l.getAttribute("href");
-      if (activeCat && href === catUrl(activeCat)) {
-        l.setAttribute("aria-current", "page");
-      }
-    });
+    // Breaking ticker only on home, below the field
+    if (!slim) {
+      header.insertAdjacentHTML("afterend", buildBreaking());
+    }
 
     buildDrawer(activeCat, page);
     wireHeader();
@@ -341,10 +316,12 @@
     d.innerHTML =
       '<div class="drawer__scrim" data-menu-close></div>' +
       '<div class="drawer__panel" role="dialog" aria-label="Menu">' +
-        '<div class="drawer__head"><span class="brand__word">Neural<b>Daily</b></span>' +
+        '<div class="drawer__head"><span class="brand__word">Neural Daily</span>' +
           '<button class="drawer__close" data-menu-close aria-label="Close menu">&times;</button></div>' +
         '<ul class="drawer__nav">' + items +
-          '<li><a href="about.html">About Neural Daily</a></li>' +
+          '<li><a href="about.html">About</a></li>' +
+          '<li><a href="standards.html">Editorial standards</a></li>' +
+          '<li><a href="staff.html">News Desk</a></li>' +
           '<li><a href="contact.html">Contact</a></li>' +
         '</ul>' +
       '</div>';
@@ -362,14 +339,16 @@
     footer.innerHTML =
       '<div class="footer-top"><div class="wrap"><div class="footer-grid">' +
         '<div class="footer-brand">' +
-          '<span class="brand__word">Neural<b>Daily</b></span>' +
+          '<span class="brand__word">Neural Daily</span>' +
           '<p>' + esc(SITE.slogan) + ' ' + esc(SITE.name) + ' covers AI models, machine learning research, robotics, chips and policy from bureaus worldwide.</p>' +
           socialLinks("footer-social") +
         '</div>' +
         '<div class="footer-col"><h4>Sections</h4><ul>' + colList(colA) + '</ul></div>' +
         '<div class="footer-col"><h4>More</h4><ul>' + colList(colB) + '</ul></div>' +
         '<div class="footer-col"><h4>Company</h4><ul>' +
-          '<li><a href="about.html">About Neural Daily</a></li>' +
+          '<li><a href="about.html">About</a></li>' +
+          '<li><a href="standards.html">Editorial standards</a></li>' +
+          '<li><a href="staff.html">News Desk</a></li>' +
           '<li><a href="about.html#standards">Editorial Standards</a></li>' +
           '<li><a href="contact.html">Contact</a></li>' +
           '<li><a href="contact.html#careers">Careers</a></li>' +
@@ -381,12 +360,13 @@
           '<li><a href="' + SITE.social.youtube + '" rel="noopener">YouTube</a></li></ul></div>' +
       '</div></div></div>' +
       '<div class="wrap"><div class="footer-bottom">' +
-        '<span>© ' + new Date(NOW).getUTCFullYear() + ' ' + esc(SITE.name) + '. All rights reserved. A fictional demonstration project.</span>' +
+        '<span>© ' + new Date(NOW).getUTCFullYear() + ' ' + esc(SITE.name) + '. Artificial intelligence, reported daily.</span>' +
         '<nav aria-label="Legal">' +
           '<a href="about.html">About</a>' +
+          '<a href="staff.html">News Desk</a>' +
           '<a href="privacy.html">Privacy</a>' +
           '<a href="terms.html">Terms</a>' +
-          '<a href="about.html#standards">Standards</a>' +
+          '<a href="standards.html">Standards</a>' +
           '<a href="contact.html">Contact</a>' +
         '</nav>' +
       '</div></div>';
@@ -517,62 +497,70 @@
   /* ---- HOME -------------------------------------------------------------- */
   function mountHome(root) {
     var lead = ARTICLES.filter(function (a) { return a.featured; })[0] || ARTICLES[0];
-    var secondaries = ARTICLES.filter(function (a) { return a.slug !== lead.slug; }).slice(0, 4);
-    var strip = ARTICLES.filter(function (a) { return a.slug !== lead.slug; }).slice(4, 8);
+    var rest = ARTICLES.filter(function (a) { return a.slug !== lead.slug; });
+    var mid = rest[0];
+    var rail = rest.slice(1, 5);
+    var latest = rest.slice(0, 3);
+
+    // Lead package lives in the crimson field (already in the header)
+    var fieldLead = document.getElementById("ndn-field-lead");
+    if (fieldLead && mid) {
+      var railHtml = rail.map(function (a, i) {
+        return '<li><span class="n">' + (i + 1) + '</span><div>' +
+          '<h3><a href="' + articleUrl(a) + '">' + esc(a.title) + '</a></h3>' +
+          '<p class="byline">' + esc(a.author) + ' · ' + esc(catByKey(a.category).label) + '</p></div></li>';
+      }).join("");
+      fieldLead.innerHTML =
+        '<div class="field-lead">' +
+          '<a class="lead-photo" href="' + articleUrl(lead) + '">' + phMedia(lead, { eager: true, w: 1200, h: 800 }) + '</a>' +
+          '<a class="mid-photo" href="' + articleUrl(mid) + '">' + phMedia(mid, { w: 800, h: 800 }) + '</a>' +
+          '<div class="lead-copy"><p class="kicker">' + esc(catByKey(lead.category).label) + '</p>' +
+            '<h1 class="lead-title"><a href="' + articleUrl(lead) + '">' + esc(lead.title) + '</a></h1>' +
+            '<p class="byline">' + esc(lead.author) + ' · ' + esc(lead.location || "") + ' · ' + esc(fmtDate(lead.dateISO)) + '</p></div>' +
+          '<div class="mid-copy"><p class="kicker">' + esc(catByKey(mid.category).label) + '</p>' +
+            '<h2><a href="' + articleUrl(mid) + '">' + esc(mid.title) + '</a></h2>' +
+            '<p class="byline">' + esc(mid.author) + ' · ' + esc(fmtDate(mid.dateISO)) + '</p></div>' +
+          '<aside class="rail"><p class="rail-title">Top headlines</p><ol>' + railHtml + '</ol></aside>' +
+        '</div>';
+    }
 
     var html = "";
-
-    // Accessible top-level heading for the home page
     html += '<h1 class="visually-hidden">' + esc(SITE.name) + ' — latest news, analysis and headlines</h1>';
 
-    // Top lead block
     html += '<section class="section"><div class="wrap">' +
-      '<div class="lead-grid">' +
-        '<div>' + heroOverlay(lead) + '</div>' +
-        '<div class="lead-grid__side">' +
-          secondaries.map(function (a) { return card(a, "card--row no-dek"); }).join("") +
-        '</div>' +
-      '</div></div></section>';
-
-    // Strip of 4
-    html += '<section class="section" style="padding-top:0"><div class="wrap">' +
-      '<div class="grid grid--4">' + strip.map(function (a) { return card(a); }).join("") + '</div>' +
+      sectionHead("Latest", { href: "ai-models.html", label: "All the latest" }) +
+      '<div class="grid grid--3">' + latest.map(function (a) { return card(a); }).join("") + '</div>' +
       '</div></section>';
 
-    // Category blocks (first 4 categories, 3 stories each) + rail
     var featCats = CATEGORIES;
-    html += '<section class="section section--alt"><div class="wrap"><div class="feature-grid"><div>';
+    html += '<section class="section"><div class="wrap"><div class="feature-grid"><div>';
     featCats.slice(0, 4).forEach(function (c) {
       var arts = byCat(c.key).slice(0, 3);
       if (!arts.length) return;
       html += '<div style="margin-bottom:34px">' +
-        sectionHead(c.label, { href: catUrl(c.key), label: "More " + c.label }, c.color) +
+        sectionHead(c.label, { href: catUrl(c.key), label: "More " + c.label }) +
         '<div class="grid grid--3">' + arts.map(function (a) { return card(a, "no-dek"); }).join("") + '</div></div>';
     });
     html += '</div>' + homeRail() + '</div></div></section>';
 
-    // Editors' picks / opinion band
     var picks = editorsPicks();
     if (picks.length) {
       html += '<section class="section"><div class="wrap">' +
-        sectionHead("Editors' Picks", null, "var(--red-600)") +
+        sectionHead("Editors' Picks") +
         '<div class="grid grid--3">' + picks.slice(0, 3).map(function (a) { return card(a); }).join("") + '</div>' +
         '</div></section>';
     }
 
-    // Remaining categories
     featCats.slice(4).forEach(function (c) {
       var arts = byCat(c.key).slice(0, 4);
       if (arts.length < 2) return;
       html += '<section class="section"><div class="wrap">' +
-        sectionHead(c.label, { href: catUrl(c.key), label: "More " + c.label }, c.color) +
+        sectionHead(c.label, { href: catUrl(c.key), label: "More " + c.label }) +
         '<div class="grid grid--4">' + arts.map(function (a) { return card(a); }).join("") + '</div>' +
         '</div></section>';
     });
 
-    // Newsletter
     html += '<section class="section"><div class="wrap">' + newsletterHtml() + '</div></section>';
-
     root.innerHTML = html;
   }
 
@@ -766,7 +754,7 @@
 
   function authorBox(a) {
     return '<div class="author-box"><span class="author-box__av">' + esc(initials(a.author)) + '</span>' +
-      '<div><div class="author-box__name">' + esc(a.author) + '</div>' +
+      '<div><div class="author-box__name"><a href="staff.html">' + esc(a.author) + '</a></div>' +
       '<div class="author-box__title">' + esc(a.authorTitle || "Neural Daily News") + '</div>' +
       '<p>' + esc(a.author) + ' reports for ' + esc(SITE.name) + ' from ' + esc(a.location || SITE.hq) + ' and beyond. Follow their work across Neural Daily platforms.</p></div></div>';
   }
@@ -857,7 +845,7 @@
   // Update the full social/OG/Twitter set + canonical for an article view.
   function setArticleSeo(a, url) {
     var c = catByKey(a.category);
-    var img = ogImage(a.category);
+    var img = absUrl(photoFor(a));
     setCanonical(url);
     setMeta("description", a.dek);
     setProp("og:type", "article");
@@ -877,7 +865,7 @@
     var ld = {
       "@context": "https://schema.org", "@type": "NewsArticle",
       "headline": a.title, "description": a.dek,
-      "image": [ogImage(a.category)],
+      "image": [absUrl(photoFor(a))],
       "datePublished": a.dateISO, "dateModified": a.dateISO,
       "articleSection": catByKey(a.category).label,
       "mainEntityOfPage": { "@type": "WebPage", "@id": url },
@@ -891,6 +879,20 @@
     s.id = "ays-article-ld";
     s.type = "application/ld+json"; s.text = JSON.stringify(ld);
     document.head.appendChild(s);
+    if (!document.getElementById("ays-breadcrumb-ld")) {
+      var crumbs = {
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": absUrl("index.html").replace(/index\.html$/, "") },
+          { "@type": "ListItem", "position": 2, "name": catByKey(a.category).label, "item": absUrl(catUrl(a.category)) },
+          { "@type": "ListItem", "position": 3, "name": a.title, "item": url }
+        ]
+      };
+      var b = document.createElement("script");
+      b.id = "ays-breadcrumb-ld";
+      b.type = "application/ld+json"; b.text = JSON.stringify(crumbs);
+      document.head.appendChild(b);
+    }
   }
 
   /* ---- Router ------------------------------------------------------------ */
