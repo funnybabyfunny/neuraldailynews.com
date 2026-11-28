@@ -111,6 +111,100 @@
           "text": "A tie at the top of a single benchmark does not make either model clearly better, and the cost advantage is the company's and the benchmark's own measure. Still, the result adds to a fast-moving contest among smaller, specialised models built to make reliable calls inside software rather than to chat."
         }
       ]
+    },
+    /* ---- published 2026-11-28T02:55:29Z ---- */
+    {
+      "slug": "lausd-blocks-google-ai-overviews-schools-push-back-gemini-search",
+      "title": "Los Angeles schools disable Google AI Overviews as big districts push back on AI-or-no-Search ultimatum",
+      "dek": "LA Unified quietly switched off AI Overviews on school devices after Google said schools can't keep Search without AI. Chicago and New York are weighing alternatives.",
+      "category": "ai-policy",
+      "subcat": "Education",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "LOS ANGELES",
+      "dateISO": "2026-11-28T02:55:29Z",
+      "readMins": 2,
+      "tags": [
+        "Google",
+        "AI Overviews",
+        "Gemini",
+        "Los Angeles Unified",
+        "Chicago Public Schools",
+        "NYC schools",
+        "AI in education"
+      ],
+      "imageUrl": "assets/img/news/lausd-blocks-google-ai-overviews-schools-push-back-gemini-search.jpg",
+      "imageAlt": "Chromebook laptop",
+      "imageCaption": "File photo: a Chromebook laptop.",
+      "imageCredit": "Virginia Department of Education via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "ABC News on X: school districts taking steps to block Google's AI features",
+          "url": "https://x.com/ABC/status/2126508209003221413"
+        },
+        {
+          "name": "AP: Los Angeles schools block Google's AI features, consider dropping tech giant's products",
+          "url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1"
+        },
+        {
+          "name": "Fortune: Google told schools to accept AI or lose Search. Now 3 of the 4 largest districts are pushing back",
+          "url": "https://fortune.com/2026/11/21/google-search-ai-overviews-schools-chicago-nyc-los-angeles-miami/"
+        },
+        {
+          "name": "CBS Chicago: Chicago Public Schools blocks generative AI as Google threatens to block search access",
+          "url": "https://www.cbsnews.com/chicago/news/chicago-public-schools-blocks-generative-ai-google-search-access/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Los Angeles Unified School District has quietly disabled Google's AI-generated search summaries, known as AI Overviews, on school-issued devices, making it the largest district to sideline the feature, the Associated Press reported. Districts are also weighing dropping Google products entirely unless the company offers a permanent way to switch its AI off."
+        },
+        {
+          "type": "h2",
+          "text": "Google's position: Search comes with AI"
+        },
+        {
+          "type": "p",
+          "text": "The dispute follows a change in Google's education policy. In August, Google turned on a Gemini tab in Google Classroom by default for K-12 students at schools that already allowed the chatbot, Fortune reported. On November 3 it reversed course, saying its AI tools would be off for K-12 student accounts unless administrators turn them on, starting early next year. But it also said schools that want students to use Google Search must accept AI Overviews."
+        },
+        {
+          "type": "quote",
+          "text": "Search and AI are deeply integrated",
+          "cite": "Chris Phillips, Google vice president for education, to The New York Times"
+        },
+        {
+          "type": "p",
+          "text": "Phillips said students at schools that do not allow AI would not have access to Search and would see a message saying it is unavailable."
+        },
+        {
+          "type": "h2",
+          "text": "Chicago and New York weigh alternatives"
+        },
+        {
+          "type": "p",
+          "text": "Chicago Public Schools has pushed back hardest. It began blocking student access to AI tools including ChatGPT, Claude and Gemini in December 2025, and a spokesperson told the Chicago Sun-Times the district was exploring all options to suppress AI Overviews and would look to other search tools if no arrangement is reached, according to Fortune."
+        },
+        {
+          "type": "p",
+          "text": "New York City Public Schools, the largest US district, has disabled the Gemini chatbot and AI Mode on student Chromebooks and is talking to Google, a spokesperson told Gothamist. Mayor Zohran Mamdani wrote on X that Google was \"trying to use its monopoly power to force AI into our public schools.\" The district has about 1.3 million Chromebooks, 500,000 of them assigned to students, according to a City Council letter to Google CEO Sundar Pichai."
+        },
+        {
+          "type": "p",
+          "text": "Los Angeles Unified had already announced in September that it would block generative AI for students in all grades on district devices for the 2026-27 school year, affecting an estimated 378,000 students."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Google's Chromebooks and classroom tools are deeply embedded in US schools, so a move by the largest districts to alternative search engines such as Bing or DuckDuckGo, which let administrators disable AI answers, would be a notable setback for Google in education. A Google spokesperson told Fortune the company shares the goal of helping students learn and is piloting Gemini features meant to help students work through problems without skipping to the answers."
+        }
+      ]
     }
   ];
 })();
