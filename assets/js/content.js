@@ -855,6 +855,98 @@
           "text": "Nvidia has not publicly addressed the specific findings. Further congressional scrutiny and any Commerce Department action on partner vetting will be the next things to watch."
         }
       ]
+    },
+    /* ---- published 2026-11-28T20:46:07Z ---- */
+    {
+      "slug": "college-board-breach-ai-tools-css-profile-sat-accounts",
+      "title": "College Board says 'sophisticated AI tools' were used in breach of SAT account and CSS Profile systems",
+      "dek": "The SAT and AP administrator says attackers used AI tools to access account sign-up and CSS Profile financial-aid systems; new accounts and CSS Profile are offline.",
+      "category": "ai-policy",
+      "subcat": "Cybersecurity",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "NEW YORK",
+      "dateISO": "2026-11-28T20:46:07Z",
+      "readMins": 3,
+      "tags": [
+        "College Board",
+        "CSS Profile",
+        "SAT",
+        "AI cyberattack",
+        "data breach",
+        "cybersecurity"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Washington Post on X: College Board suspects AI tools were used to gain unauthorized access",
+          "url": "https://x.com/washingtonpost/status/2126779420505518280"
+        },
+        {
+          "name": "College Board: Security Incident Updates",
+          "url": "https://newsroom.collegeboard.org/securityupdate"
+        },
+        {
+          "name": "BleepingComputer: College Board confirms data breach after unauthorized password changes",
+          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+        },
+        {
+          "name": "CBS News: College Board financial aid profiles, student registration hit by cyberattack",
+          "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
+        },
+        {
+          "name": "The Washington Post: College Board says it is investigating possible AI hack",
+          "url": "https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "The College Board, the nonprofit that runs the SAT and Advanced Placement exams, says attackers used \"sophisticated AI tools\" to break into systems that students and professionals use to create accounts and to submit CSS Profile financial-aid applications. The organization disclosed the incident in a security update posted on November 27 and has kept parts of its service offline while it investigates."
+        },
+        {
+          "type": "h2",
+          "text": "What the College Board says happened"
+        },
+        {
+          "type": "p",
+          "text": "\"Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide,\" the College Board said in its statement."
+        },
+        {
+          "type": "p",
+          "text": "According to the update, the intruders were able to see basic account information for a subset of users and, in some cases, to trigger password resets. The College Board said it has no evidence so far of improper access to its repository of test scores and test content. Existing users can still sign in with reduced functionality, but new accounts cannot be created and the CSS Profile, which colleges and scholarship programs use to award non-federal aid, is temporarily unavailable."
+        },
+        {
+          "type": "p",
+          "text": "The College Board told BleepingComputer that the attackers used AI-powered tools to find a vulnerability in the sign-up page for professional accounts and then exploited it. The exposed registration data included details such as names and email addresses, the outlet reported. The organization also told BleepingComputer that a third-party vendor that stores submitted financial-aid information suffered a separate breach at the same time, which it believes is linked; what data was taken from that vendor is still under investigation."
+        },
+        {
+          "type": "p",
+          "text": "A College Board spokesperson told CBS News that the forensic investigation is ongoing and that the group of affected users is small. Students had reported unexpected password changes over the Thanksgiving holiday, BleepingComputer reported. The Washington Post also reported that the organization is investigating a possible AI-enabled hack."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The timing is sensitive. The College Board reaches more than 7 million US students a year, and the outage comes in the final weeks of the college application season, which runs roughly to January 1, CBS News noted."
+        },
+        {
+          "type": "p",
+          "text": "The disclosure is one of the most explicit public statements yet from a major organization attributing an intrusion to AI tooling. CBS News reported that several high-profile institutions, including US federal agencies, have been hit by breaches in recent weeks, and that some US officials have pointed to AI's growing role in uncovering critical security vulnerabilities. The College Board has not named the tools or the attackers."
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "The College Board said it is working with outside cybersecurity experts to establish the full scope of the incident and will tell users when account creation and the CSS Profile can be safely restored. It has published a running incident page where it says further updates will appear."
+        }
+      ]
     }
   ];
 })();
