@@ -385,6 +385,107 @@
           "text": "The government aims to finalise the bill quickly based on the outline and submit it to parliament, according to The Japan Times. Details such as which models count as advanced and the size of penalties have not been published in the reports so far."
         }
       ]
+    },
+    /* ---- published 2026-11-28T07:05:02Z ---- */
+    {
+      "slug": "poland-palantir-300-million-maven-ai-military-deal",
+      "title": "Poland signs $300 million Palantir deal to roll out Maven AI system across its armed forces",
+      "dek": "Poland's defence ministry bought Palantir's Maven Smart System in a five-year, roughly $300 million deal, saying all data and encryption keys stay under Polish control.",
+      "category": "ai-policy",
+      "subcat": "Defence",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WARSAW",
+      "dateISO": "2026-11-28T07:05:02Z",
+      "readMins": 3,
+      "tags": [
+        "Palantir",
+        "Poland",
+        "Maven Smart System",
+        "military AI",
+        "Władysław Kosiniak-Kamysz",
+        "NATO",
+        "defence technology"
+      ],
+      "imageUrl": "assets/img/news/poland-palantir-300-million-maven-ai-military-deal.jpg",
+      "imageAlt": "Palantir exhibition stand at a conference",
+      "imageCaption": "File photo: A Palantir stand at the NHS Confederation conference in 2022.",
+      "imageCredit": "Rathfelder via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "First Squawk on X: Poland signs five-year, $300 million Palantir agreement",
+          "url": "https://x.com/FirstSquawk/status/2126572608187703425"
+        },
+        {
+          "name": "Polish Ministry of National Defence: statement on the Palantir agreement (Polish)",
+          "url": "https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje"
+        },
+        {
+          "name": "Reuters: Poland signs contract with Palantir worth $300 mln over 5 years",
+          "url": "https://www.reuters.com/5f374b32b07b/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/"
+        },
+        {
+          "name": "Politico Europe: Poland defends $300M military AI deal with Palantir",
+          "url": "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/"
+        },
+        {
+          "name": "Bloomberg: Poland Signs $300 Million Palantir Deal to Use AI in Defense",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Poland has signed a five-year agreement with Palantir Technologies worth about $300 million to deploy the company's Maven Smart System, an AI-based decision-support platform, across its armed forces, Defence Minister Władysław Kosiniak-Kamysz said after the signing in Warsaw on Friday, November 27. The deal was reported by Reuters, Bloomberg and Politico and confirmed in a statement from Poland's Ministry of National Defence."
+        },
+        {
+          "type": "h2",
+          "text": "What Poland is buying"
+        },
+        {
+          "type": "p",
+          "text": "According to the ministry, the software will pull together data from multiple sources, build a picture of the situation and present commanders with possible courses of action more quickly. Politico reported that Maven uses AI to analyse military data for tasks ranging from logistics to identifying battlefield targets. The system is already used by NATO and, according to Politico, by Ukraine."
+        },
+        {
+          "type": "p",
+          "text": "The ministry said the rollout will reach every command and every branch, from the General Staff and Operational Command to cyber defence, territorial defence, the air force, navy, land forces and special forces. Kosiniak-Kamysz called the contract historic and a breakthrough, and Reuters quoted him describing it as \"a watershed moment for the operational capabilities of the Armed Forces of the Republic of Poland.\""
+        },
+        {
+          "type": "h2",
+          "text": "Data sovereignty at the centre"
+        },
+        {
+          "type": "p",
+          "text": "The government has put heavy emphasis on control of the data. The ministry said the software will run inside the military's own closed infrastructure and that Palantir will have no access to the data, the encryption keys or remote access to the system. \"All the keys, servers and information are — and will remain — exclusively in the possession of the Polish Armed Forces,\" Kosiniak-Kamysz said, as quoted by Politico. The ministry added that AI can help detect threats and assess risk, but decisions on action will always be taken by an authorised person."
+        },
+        {
+          "type": "p",
+          "text": "Asked about reliance on a US supplier, the minister was blunt. \"It would be stupid and wrong not to use it,\" he told reporters, according to Politico, crediting Palantir's technology with helping Ukraine hold out against Russia."
+        },
+        {
+          "type": "h2",
+          "text": "Europe's sovereignty debate"
+        },
+        {
+          "type": "p",
+          "text": "The purchase cuts against a push by some European governments to reduce dependence on American defence software, Bloomberg noted. Politico reported that the Dutch military said in October it wanted a European alternative by 2028, and that France and Germany agreed in July to explore building their own systems. Palantir software is already used by defence authorities in Denmark, Finland, Italy, the Netherlands, Spain and Sweden, though not all use Maven, Politico said. The company also faced protests in Warsaw earlier this month over data security and technological independence."
+        },
+        {
+          "type": "p",
+          "text": "Poland began working with Palantir in 2025 under a memorandum of understanding covering AI, IT and cybersecurity, Reuters reported. Kosiniak-Kamysz said he would have picked a Polish supplier if one offered comparable capabilities."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "The defence ministry says it is developing two domestic systems, AIRON and NEFRYT, that could eventually replace Palantir's tools, and the minister suggested an alternative could be ready by the time the five-year contract ends."
+        }
+      ]
     }
   ];
 })();
