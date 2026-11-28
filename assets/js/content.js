@@ -486,6 +486,100 @@
           "text": "The defence ministry says it is developing two domestic systems, AIRON and NEFRYT, that could eventually replace Palantir's tools, and the minister suggested an alternative could be ready by the time the five-year contract ends."
         }
       ]
+    },
+    /* ---- published 2026-11-28T07:10:47Z ---- */
+    {
+      "slug": "nvidia-blackwell-gb300-shanghai-data-centre-alice-huang-megaspeed",
+      "title": "Nvidia Blackwell GB300 rack found at Shanghai data centre tied to Alice Huang, Bloomberg reports",
+      "dek": "Chinese loan filings place a restricted Nvidia GB300 NVL72 rack and a GB200 server at a Shanghai site linked to Megaspeed founder Alice Huang, Bloomberg reported.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SHANGHAI",
+      "dateISO": "2026-11-28T07:10:47Z",
+      "readMins": 3,
+      "tags": [
+        "Nvidia",
+        "Blackwell",
+        "GB300 NVL72",
+        "Alice Huang",
+        "Megaspeed",
+        "export controls",
+        "China",
+        "Gigabyte"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Straits Times on X: Nvidia Blackwell tech used at China site tied to Alice Huang",
+          "url": "https://x.com/straits_times/status/2126573500009705719"
+        },
+        {
+          "name": "Bloomberg: Nvidia Blackwell Tech Used at China Site Tied to Alice Huang",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang"
+        },
+        {
+          "name": "Lianhe Zaobao: Advanced Nvidia chips installed at Chinese data centre",
+          "url": "https://www.zaobao.com.sg/en/news/china/advanced-nvidia-chips-installed-chinese-data-centre-linked-jensen-huangs-affair-partner"
+        },
+        {
+          "name": "The Next Web: Blackwell rack found at Alice Huang-linked Shanghai site",
+          "url": "https://thenextweb.com/news/nvidia-blackwell-chips-alice-huang-shanghai-data-centre-bloomberg"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Nvidia's export-restricted Blackwell hardware has been installed at a Shanghai data centre linked to Alice Huang, the founder of Singapore-based Megaspeed International, Bloomberg News reported on Friday, November 27, citing loan documents that Chinese companies filed with regulators. It is the first evidence that Blackwell chips reached the site, known as the Yangtze River Delta Project, according to the report."
+        },
+        {
+          "type": "h2",
+          "text": "What the filings show"
+        },
+        {
+          "type": "p",
+          "text": "According to Bloomberg, a company called Shanghai Shuoyao pledged a GB300 NVL72 rack, one of Nvidia's most powerful products, as collateral for a 96 million yuan (about $14 million) loan from Shanghai Innovation Bank. The rack's serial number appeared in documents submitted in November. Bloomberg said it ran that number through a public warranty database, which identified Taiwan's Gigabyte as the assembler."
+        },
+        {
+          "type": "p",
+          "text": "A second company, Shanghai Kezhan, listed a GB200 server, which also uses Blackwell chips, at the same site when it took a 90 million yuan loan in late 2025 from a leasing firm owned by a Shanghai government agency, Bloomberg reported. The Next Web, summarising the report, said Kezhan also listed 32 servers using Nvidia's H200, an earlier restricted model."
+        },
+        {
+          "type": "p",
+          "text": "A GB300 NVL72 rack holds 72 Blackwell Ultra GPUs and 36 Grace CPUs, stands about two metres tall and can weigh more than 1,500 kilograms, according to Lianhe Zaobao. Nvidia chief executive Jensen Huang has previously argued that such racks are too large to smuggle easily. Exporting Blackwell hardware to China has always required a US licence."
+        },
+        {
+          "type": "h2",
+          "text": "The Megaspeed connection"
+        },
+        {
+          "type": "p",
+          "text": "Megaspeed, founded by Alice Huang in 2023, became Nvidia's largest customer in Southeast Asia and is under US investigation over suspected chip smuggling, according to Bloomberg. The Trump administration added the company to a US trade blacklist this month, citing a significant risk of chip diversion."
+        },
+        {
+          "type": "p",
+          "text": "Bloomberg reported that Shuoyao overlaps significantly with Megaspeed, and that Megaspeed used a rendering of the Yangtze River Delta Project in 2024 to show investors its largest data centre. In a statement this month, Shuoyao confirmed it is one of Megaspeed's service providers but said the relationship was \"limited to ordinary commercial cooperation.\""
+        },
+        {
+          "type": "p",
+          "text": "Bloomberg said it has no evidence that Megaspeed itself sent Nvidia hardware to the site. Megaspeed has denied wrongdoing in the US probe and, like Nvidia, did not answer questions about the project. Gigabyte declined to say who it first sold the rack to, citing company policy, and said in a statement that it \"conducts all business in compliance with applicable laws and regulations.\""
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "How the rack reached China remains unclear; Bloomberg noted that such equipment often passes through several hands and is frequently first sold into markets without restrictions. Local media have said the Shanghai site could eventually house up to 800,000 servers. Because the filings only cover hardware pledged for loans, they likely show only a small part of what is installed, Bloomberg said, and they indicate that some Chinese lenders, including state-linked ones, have lent against restricted chips."
+        },
+        {
+          "type": "p",
+          "text": "The findings add pressure on Nvidia and on US export-control enforcement at a time when President Donald Trump has said he does not want Blackwell chips going to China."
+        }
+      ]
     }
   ];
 })();
