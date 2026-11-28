@@ -580,6 +580,100 @@
           "text": "The findings add pressure on Nvidia and on US export-control enforcement at a time when President Donald Trump has said he does not want Blackwell chips going to China."
         }
       ]
+    },
+    /* ---- published 2026-11-28T09:44:34Z ---- */
+    {
+      "slug": "musk-google-rent-more-compute-spacex",
+      "title": "Musk says Google wants to rent more AI compute from SpaceX on top of $920M-a-month deal",
+      "dek": "Elon Musk says Google has expressed interest in renting more computing capacity from SpaceX, beyond a deal covering about 110,000 Nvidia GPUs.",
+      "category": "ai-business",
+      "subcat": "Compute",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-11-28T09:44:34Z",
+      "readMins": 2,
+      "tags": [
+        "SpaceX",
+        "Google",
+        "Elon Musk",
+        "Nvidia",
+        "AI compute",
+        "Data centers",
+        "Anthropic"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Elon Musk on X: Google has expressed interest in renting more compute",
+          "url": "https://x.com/elonmusk/status/2126569877221621795"
+        },
+        {
+          "name": "Reuters on X: Musk says Google is interested in renting more computing capacity from SpaceX",
+          "url": "https://x.com/Reuters/status/2126610840384090229"
+        },
+        {
+          "name": "Reuters via CNA: Musk says Google is interested in renting more computing capacity from SpaceX",
+          "url": "https://www.channelnewsasia.com/business/musk-says-google-interested-in-renting-more-computing-capacity-spacex-6589306"
+        },
+        {
+          "name": "SpaceX SEC filing: Cloud Service Agreement with Google",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041150/spacexagreementfwp.htm"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Elon Musk said on Saturday that Google has expressed interest in renting more computing capacity from SpaceX, a sign that demand for the rocket company's AI data-centre business may extend beyond the multibillion-dollar contract the two companies signed earlier this year."
+        },
+        {
+          "type": "quote",
+          "text": "Not sure who will buy more, but Google has expressed interest in renting more compute from us",
+          "cite": "Elon Musk, in a reply on X, 28 November 2026"
+        },
+        {
+          "type": "p",
+          "text": "Musk made the remark in a reply on X and gave no further details, such as how much additional capacity Google might want or when. Reuters reported that Musk, SpaceX and Google did not immediately respond to requests for comment."
+        },
+        {
+          "type": "h2",
+          "text": "What Google already buys from SpaceX"
+        },
+        {
+          "type": "p",
+          "text": "The comment builds on an existing cloud services agreement. According to a free writing prospectus SpaceX filed with the US Securities and Exchange Commission, the company entered into a Cloud Service Agreement with Google on June 5, 2026, covering approximately 110,000 Nvidia GPUs along with CPUs, memory and related components."
+        },
+        {
+          "type": "p",
+          "text": "Under that deal Google agreed to pay $920 million per month from October 2026 through June 2029, with capacity ramping up through September at a reduced fee. The filing said that if SpaceX failed to deliver the committed number of GPUs by September 30, 2026, Google could, after a one-month grace period, terminate the agreement or accept the GPUs provided with a pro rata cut in fees."
+        },
+        {
+          "type": "p",
+          "text": "Google is not SpaceX's only compute customer. Anthropic said in May that it had reached a deal to use SpaceX's computing resources, and a regulatory filing in June disclosed compute-capacity agreements with Anthropic and Google worth more than $70 billion in aggregate, Reuters reported."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The remark points to how much AI developers are still scrambling for capacity. Demand for data centres packed with Nvidia accelerators has surged since generative AI services took off, and even the largest cloud operators, Google among them, are renting capacity from third parties on top of building their own."
+        },
+        {
+          "type": "p",
+          "text": "For SpaceX, which went public this year, renting out compute has become a significant revenue line alongside launches and Starlink. The company is expanding beyond its existing hub in the Memphis area: this month it said it would spend more than $74 billion on a planned supercomputer facility at Starbase in Texas's Rio Grande Valley and a second campus in Cochise County, Arizona, according to Reuters."
+        },
+        {
+          "type": "h2",
+          "text": "What to watch"
+        },
+        {
+          "type": "p",
+          "text": "Neither company has confirmed talks on a larger contract. Any material new agreement would likely be disclosed in SpaceX's regulatory filings, as the June deal was, and would show whether the new Texas and Arizona sites are being built with specific customers already lined up."
+        }
+      ]
     }
   ];
 })();
