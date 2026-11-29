@@ -1136,6 +1136,103 @@
           "text": "Any binding terminology requirement for SEC-regulated entities would have to appear as a proposed rule or formal guidance. Until then, the change remains limited to federal agencies' own usage, while the AI industry and the public continue to widely use the term AI."
         }
       ]
+    },
+    /* ---- published 2026-11-29T02:39:51Z ---- */
+    {
+      "slug": "google-halts-belgian-ai-data-centre-farciennes-wallonia-permit",
+      "title": "Google halts Belgian AI data centre at Farciennes after Wallonia says it lacks a permit",
+      "dek": "Google has paused work on a large AI data centre near Charleroi after Wallonia's government called it illegal construction over a revoked planning permit.",
+      "category": "ai-business",
+      "subcat": "Infrastructure",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "BRUSSELS",
+      "dateISO": "2026-11-29T02:39:51Z",
+      "readMins": 2,
+      "tags": [
+        "Google",
+        "AI data centre",
+        "Belgium",
+        "Wallonia",
+        "Farciennes",
+        "Greenpeace",
+        "River Sambre"
+      ],
+      "imageUrl": "assets/img/news/google-halts-belgian-ai-data-centre-farciennes-wallonia-permit.jpg",
+      "imageAlt": "Exterior of a Google data centre building",
+      "imageCaption": "File photo: a Google data centre in The Dalles, Oregon. It is not the Belgian site.",
+      "imageCredit": "Visitor7 via Wikimedia Commons (CC BY-SA 3.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "BBC News on X: Google halts 'illegal construction' of Belgian AI data centre",
+          "url": "https://x.com/BBCWorld/status/2126865932421067085"
+        },
+        {
+          "name": "BBC News: Google halts 'illegal construction' of Belgian AI data centre",
+          "url": "https://www.bbc.com/news/articles/c9m2jz4vnmreo"
+        },
+        {
+          "name": "AFP: Google halts construction of Belgian data centre on authorities' order",
+          "url": "https://www.afp.com/en/google-halts-construction-belgian-data-centre-authorities-order"
+        },
+        {
+          "name": "The Guardian: Google told to cease building Belgian datacentre over lack of planning permit",
+          "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Google has halted construction of an artificial intelligence data centre in southern Belgium after regional authorities said it lacked valid planning permission, the company told AFP on Saturday. The site is in Farciennes and Aiseau-Presles, near Charleroi."
+        },
+        {
+          "type": "p",
+          "text": "\"We have halted works consistent with the direction from local authorities and pending additional guidance,\" a Google spokesperson said, according to AFP. \"We have operated in Belgium for over 15 years and remain committed to complying with local laws.\""
+        },
+        {
+          "type": "h2",
+          "text": "What Wallonia says"
+        },
+        {
+          "type": "p",
+          "text": "Nicolas Yernaux, a spokesman for the Wallonia regional government, called the work \"a major offence\" and described it as the illegal construction of a building covering three hectares, AFP and the BBC reported. The Guardian reported that a report was being sent to public prosecutors."
+        },
+        {
+          "type": "p",
+          "text": "Raphaël Stokis, a Wallonia official, told broadcaster RTBF that inspectors had found \"the building was almost finished, with the structural work completed, even though the permit had been refused\", according to The Guardian. He said the roughly 300 workers on site got a verbal stop order, which was then confirmed to Google in writing."
+        },
+        {
+          "type": "h2",
+          "text": "The cooling dispute"
+        },
+        {
+          "type": "p",
+          "text": "The fight is over Google's plan to change how the site is cooled. According to The Guardian, the 2024 permit covered three smaller air-cooled data centres on a 50-hectare former coal-mining site. In 2025 Google applied to merge two of them into one much larger building cooled with water from the River Sambre, drawing 600 cubic metres an hour."
+        },
+        {
+          "type": "p",
+          "text": "The regional administration approved the changes in April. Residents and campaign groups appealed, and in August Wallonia's infrastructure minister, François Desquesnes, revoked the amended permit over drought concerns, The Guardian reported. Google has appealed to Belgium's Council of State, which is expected to rule on 7 January."
+        },
+        {
+          "type": "p",
+          "text": "Greenpeace Belgium had published drone footage this week that it said showed building work going on after the permit was revoked, and filed an emergency appeal. \"That Google continues to build without a permit is disrespectful to the environment, local residents, and the law,\" Joeri Thijs of Greenpeace Belgium said, as quoted by the BBC."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The halt is a rare case of a European regulator physically stopping AI infrastructure over local planning rules, at a time when hyperscalers are racing to add compute capacity. Opposition to data centres is growing over their energy and water use. The BBC, citing Data Center Map, reported that there are about 13,500 data centres worldwide, 54 of them in Belgium."
+        },
+        {
+          "type": "p",
+          "text": "Work at the site will stay suspended at least until the authorities give further guidance or the Council of State rules in January."
+        }
+      ]
     }
   ];
 })();
