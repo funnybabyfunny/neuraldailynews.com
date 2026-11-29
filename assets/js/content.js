@@ -1502,6 +1502,108 @@
           "text": "Srinivas did not give absolute token totals for the week or break out enterprise usage. The 70/30 split covers external usage only, according to his post."
         }
       ]
+    },
+    /* ---- published 2026-11-29T06:03:56Z ---- */
+    {
+      "slug": "kioxia-nvidia-scada-ssd-gpu-memory-gb200-nvl72-hbm",
+      "title": "Kioxia and Nvidia test petabyte-scale SSD memory for GB200 NVL72 AI servers to ease HBM limits",
+      "dek": "Kioxia and Nvidia used 144 XD8 SSDs and Nvidia's SCADA software in a 1.1 PB proof of concept to stretch effective GPU memory beyond high-bandwidth memory.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "TOKYO",
+      "dateISO": "2026-11-29T06:03:56Z",
+      "readMins": 2,
+      "tags": [
+        "Kioxia",
+        "Nvidia",
+        "SCADA",
+        "Storage-Next",
+        "GB200 NVL72",
+        "HBM",
+        "NVMe SSD",
+        "AI servers"
+      ],
+      "imageUrl": "assets/img/news/kioxia-nvidia-scada-ssd-gpu-memory-gb200-nvl72-hbm.jpg",
+      "imageAlt": "Kioxia exhibition booth with company branding",
+      "imageCaption": "File photo: a Kioxia exhibition booth in Taiwan in 2023.",
+      "imageCredit": "Solomon203 via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Nikkei Asia on X: Kioxia working with Nvidia on memory for AI servers",
+          "url": "https://x.com/NikkeiAsia/status/2126919360472052104"
+        },
+        {
+          "name": "Kioxia America: Kioxia and NVIDIA Collaborate to Expand Effective High-Bandwidth Memory Capacity with SSDs",
+          "url": "https://americas.kioxia.com/en-us/business/news/2026/ssd-20261125-1.html"
+        },
+        {
+          "name": "Nikkei Asia: Nvidia, Kioxia team on AI server memory as alternative to South Korean chips",
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-kioxia-team-on-ai-server-memory-as-alternative-to-south-korean-chips"
+        },
+        {
+          "name": "TrendForce: Kioxia, NVIDIA begin 1.1 PB SSD-based GPU memory expansion tests",
+          "url": "https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Japanese memory maker Kioxia is working with Nvidia on a way to extend the effective memory of AI servers using flash storage, in a move Nikkei Asia described as an attempt to challenge the South Korean suppliers that dominate the market for AI memory."
+        },
+        {
+          "type": "p",
+          "text": "In an announcement dated November 25, Kioxia's US arm said the two companies had demonstrated the potential to push effective GPU memory capacity to petabyte scale by pairing Kioxia NVMe solid-state drives with Nvidia's SCADA software, as part of Nvidia's Storage-Next initiative."
+        },
+        {
+          "type": "h2",
+          "text": "What the proof of concept involved"
+        },
+        {
+          "type": "p",
+          "text": "According to Kioxia, the test used an Nvidia GB200 NVL72 rack-scale system with 18 server nodes and 144 Kioxia XD8 Series 7.68 TB E1.S NVMe SSDs, eight per node. That provides about 1.1 PB of raw flash capacity, or nearly 60 TB of flash-based extended memory per node."
+        },
+        {
+          "type": "p",
+          "text": "The setup supports 512-byte accesses and, Kioxia said, has the potential to handle a database of 2 trillion 512-byte vectors. The company pointed to large vector databases and the datasets used in graph neural networks as target workloads."
+        },
+        {
+          "type": "p",
+          "text": "SCADA, short for Scaled Accelerated Data Access, is an Nvidia software library designed to extend effective GPU memory using NVMe SSDs, including fine-grained access with small block sizes. Kioxia said the two companies are still evaluating the technical feasibility and performance of SCADA and the Storage-Next architecture. Neither company disclosed throughput or latency figures, or a timeline for commercial products."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Modern AI accelerators rely on high-bandwidth memory (HBM) stacked next to the GPU. It is fast but limited in capacity and expensive, so large datasets often have to be split up and shuttled between memory and slower storage. Using SSDs as an extended memory tier is one way to make larger datasets reachable without adding more HBM."
+        },
+        {
+          "type": "p",
+          "text": "\"The intelligence of AI agents will increasingly depend on the knowledge they can access, not just the compute power they consume,\" Jason Hardy, Nvidia's vice president of storage technology, said in the Kioxia announcement."
+        },
+        {
+          "type": "p",
+          "text": "Neville Ichhaporia, senior vice president of Kioxia America's SSD business unit, said the collaboration showed how Kioxia's flash technology \"can contribute to new approaches for scaling AI data processing.\""
+        },
+        {
+          "type": "h2",
+          "text": "The competitive picture"
+        },
+        {
+          "type": "p",
+          "text": "Nikkei Asia noted that Kioxia is the fourth-largest NAND flash supplier globally, far behind its South Korean rivals. Samsung and SK Hynix also lead the HBM market that supplies Nvidia's accelerators, so a flash-based memory tier could give Kioxia a larger role in AI server designs."
+        },
+        {
+          "type": "p",
+          "text": "Kioxia said it will continue developing its XD8 Series and GP Series high-IOPS SSDs for AI and high-performance computing as testing with Nvidia continues."
+        }
+      ]
     }
   ];
 })();
