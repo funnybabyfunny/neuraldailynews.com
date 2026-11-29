@@ -1233,6 +1233,102 @@
           "text": "Work at the site will stay suspended at least until the authorities give further guidance or the Council of State rules in January."
         }
       ]
+    },
+    /* ---- published 2026-11-29T03:53:59Z ---- */
+    {
+      "slug": "samsung-first-humanoid-robot-ces-2027-rx-office",
+      "title": "Samsung to unveil its first humanoid robot at CES 2027, with foldable-phone hinge tech in its hands",
+      "dek": "Samsung Electronics will debut its in-house humanoid at CES 2027 after a board demo; the robot targets precise factory tasks using foldable-hinge hand technology.",
+      "category": "robotics",
+      "subcat": "Humanoids",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SEOUL",
+      "dateISO": "2026-11-29T03:53:59Z",
+      "readMins": 3,
+      "tags": [
+        "Samsung Electronics",
+        "Humanoid robot",
+        "CES 2027",
+        "Robotics",
+        "Rainbow Robotics",
+        "AI factory"
+      ],
+      "imageUrl": "assets/img/news/samsung-first-humanoid-robot-ces-2027-rx-office.jpg",
+      "imageAlt": "Samsung Electronics buildings in Suwon, South Korea",
+      "imageCaption": "File photo: Samsung Electronics' campus in Suwon, South Korea.",
+      "imageCredit": "hyolee2 via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Samsung Electronics gears up for debut of its first humanoid robot",
+          "url": "https://x.com/Reuters/status/2126886414449102995"
+        },
+        {
+          "name": "Reuters: Samsung Electronics gears up for debut of its first humanoid robot",
+          "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/"
+        },
+        {
+          "name": "CHOSUNBIZ: Samsung Electronics to unveil first humanoid robot at CES 2027",
+          "url": "https://biz.chosun.com/en/en-it/2026/11/29/OX4MSHL6SZBPFDANK4YAHXAF74/"
+        },
+        {
+          "name": "MoneyToday: Samsung to unveil 'ultra-precision machining and assembly' humanoid at CES",
+          "url": "https://www.mt.co.kr/en/industry/2026/11/29/2026112909581614979"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Samsung Electronics plans to show its first internally developed humanoid robot at CES 2027 in Las Vegas in January, according to South Korean media reports published on Sunday, November 29. Reuters also reported that the company is gearing up for the robot's debut."
+        },
+        {
+          "type": "p",
+          "text": "The decision followed a board review of the project on November 26, CHOSUNBIZ and MoneyToday reported, citing industry sources. It will be the first public result from Samsung's Robotics eXperience (RX) business development office, a dedicated robotics unit that reports directly to the CEO and was set up in July."
+        },
+        {
+          "type": "h2",
+          "text": "A demo for the board"
+        },
+        {
+          "type": "p",
+          "text": "Board members, including board chairman Shin Je-yoon, watched a demonstration lasting about an hour and a half at Samsung's Seoul R&D Campus in Umyeon-dong, according to the reports. Roh Tae-moon, who heads the Device eXperience (DX) division and the RX office, and chief technology officer Yoon Jang-hyun also attended. MoneyToday reported that director Cho Hye-kyung, a robotics expert and former president of the Korean Robotics Society, questioned the team on Samsung's differentiators at each stage of the demonstration."
+        },
+        {
+          "type": "p",
+          "text": "The demo focused on whole-body control and on picking up and handling objects with the robot's arms and hands. CHOSUNBIZ reported that Samsung is prioritising practical tasks, such as picking up and manipulating parts on factory floors, over walking or dancing."
+        },
+        {
+          "type": "h2",
+          "text": "Foldable-phone hinge tech in the hands"
+        },
+        {
+          "type": "p",
+          "text": "According to both outlets, the robot's hands draw on the ultra-precise machining and assembly know-how Samsung built up making hinges for its Galaxy foldable phones. An actuator connected to each finger joint lets the robot turn objects in its hand and change its grip. The exterior includes flexible displays, of the kind used in foldables, to show the robot's operating status and communicate."
+        },
+        {
+          "type": "p",
+          "text": "The robot's movements were trained by combining imitation of human motion with repeated training in a virtual environment, the reports said. Samsung has not disclosed specifications, performance figures, a product name or a deployment date, CHOSUNBIZ noted."
+        },
+        {
+          "type": "h2",
+          "text": "Factories first"
+        },
+        {
+          "type": "p",
+          "text": "Samsung intends to put the humanoid to work first in its own production sites in Korea and abroad, as part of a previously announced plan to turn its factories into AI-driven autonomous plants by 2030, before expanding into household and service uses, MoneyToday reported. The company is building a robot training-data factory and a manufacturing pilot line in Gumi, North Gyeongsang province."
+        },
+        {
+          "type": "p",
+          "text": "The move builds on earlier robotics bets. Samsung became the largest shareholder of Rainbow Robotics at the end of 2024 and appointed KAIST professor Oh Jun-ho to lead a future robotics team, according to MoneyToday, which added that the company promoted robot hardware and AI control specialists to executive roles in its personnel changes on November 24."
+        },
+        {
+          "type": "p",
+          "text": "The CES debut will put Samsung in direct competition with Tesla's Optimus program and Chinese makers such as Unitree in a crowded humanoid race. MoneyToday cited a Morgan Stanley forecast that the global humanoid market could exceed $5 trillion by 2050."
+        }
+      ]
     }
   ];
 })();
