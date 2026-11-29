@@ -1329,6 +1329,99 @@
           "text": "The CES debut will put Samsung in direct competition with Tesla's Optimus program and Chinese makers such as Unitree in a crowded humanoid race. MoneyToday cited a Morgan Stanley forecast that the global humanoid market could exceed $5 trillion by 2050."
         }
       ]
+    },
+    /* ---- published 2026-11-29T04:25:32Z ---- */
+    {
+      "slug": "trump-tsmc-arizona-fifth-phase-groundbreaking-phoenix-december-4",
+      "title": "Trump to break ground on TSMC's fifth Arizona chip phase on December 4, 21,000 jobs projected",
+      "dek": "TSMC's fifth Phoenix phase adds a south campus to the hub that makes chips for Nvidia and Apple, part of a $265 billion U.S. chipmaking push.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "PHOENIX",
+      "dateISO": "2026-11-29T04:25:32Z",
+      "readMins": 2,
+      "tags": [
+        "TSMC",
+        "Donald Trump",
+        "Arizona",
+        "Phoenix",
+        "Semiconductors",
+        "Nvidia",
+        "CHIPS Act"
+      ],
+      "imageUrl": "assets/img/news/trump-tsmc-arizona-fifth-phase-groundbreaking-phoenix-december-4.jpg",
+      "imageAlt": "Construction cranes at TSMC's Fab 21 chip plant site in Phoenix",
+      "imageCaption": "File photo: construction at TSMC's Fab 21 site in Phoenix, Arizona, in 2023.",
+      "imageCredit": "Hunter Trick (TrickHunter) via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "First Squawk on X: Trump to visit Phoenix for groundbreaking of TSMC's Arizona expansion, citing Fox Business",
+          "url": "https://x.com/FirstSquawk/status/2126890364879638528"
+        },
+        {
+          "name": "First Squawk on X: TSMC's fifth phase adds a south campus to its north Phoenix site",
+          "url": "https://x.com/FirstSquawk/status/2126890378473386365"
+        },
+        {
+          "name": "Fox Business: Trump to break ground on massive Arizona chip plant expansion expected to support 21,000 jobs",
+          "url": "https://www.foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs"
+        },
+        {
+          "name": "AP: Trump heads to Arizona for expansion of TSMC's computer chip factories",
+          "url": "https://apnews.com/article/tsmc-computer-chips-arizona-trump-cdc7faa84895ddeb19bd114061e9dd85"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "President Donald Trump will travel to Phoenix on Friday, December 4, to break ground on the fifth expansion phase of Taiwan Semiconductor Manufacturing Co.'s (TSMC) Arizona chipmaking hub, according to the White House and the company, as reported by Fox Business and the Associated Press. The administration projects the project will support more than 21,000 jobs."
+        },
+        {
+          "type": "p",
+          "text": "The phase adds a large south campus to TSMC's north Phoenix site, which makes logic chips for customers including Nvidia, Apple, AMD, Broadcom and Qualcomm, Fox Business reported. The expansion comes amid an AI-driven chip shortage that is straining U.S. tech and auto supply chains."
+        },
+        {
+          "type": "h2",
+          "text": "Jobs and investment figures"
+        },
+        {
+          "type": "p",
+          "text": "A White House spokesperson said the south campus project employs 12,000 to 15,000 construction workers, according to Fox Business. The federal government expects the build-out to need another 40,000 advanced technology construction and trade workers over the next four years. Once complete, the administration projects more than 10,000 direct jobs and about 11,000 indirect jobs in the surrounding area."
+        },
+        {
+          "type": "p",
+          "text": "TSMC first pledged $12 billion for a Phoenix fab in May 2020 and began construction in April 2021. After the CHIPS and Science Act passed, it tripled the commitment to $40 billion, and in November 2024 the Commerce Department finalised $6.6 billion in direct CHIPS grants and up to $5 billion in loans for an expanded $65 billion, three-fab plan. Since Trump returned to office, TSMC has promised a further $200 billion, bringing its planned total to $265 billion across 12 chip and advanced packaging facilities at the site, Fox Business reported."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters for AI"
+        },
+        {
+          "type": "p",
+          "text": "TSMC manufactures most of the world's leading AI accelerators, and its Arizona site is central to Washington's push to make advanced chips for AI data centres on U.S. soil rather than relying solely on fabs in Taiwan. More U.S. capacity for advanced logic and packaging would ease one of the main bottlenecks in AI hardware supply."
+        },
+        {
+          "type": "p",
+          "text": "When TSMC announced its latest $100 billion addition in July, Arizona Governor Katie Hobbs said the move would establish her state \"as the nation's epicenter for advanced semiconductor manufacturing and innovation,\" according to Fox Business."
+        },
+        {
+          "type": "h2",
+          "text": "Nvidia in the background"
+        },
+        {
+          "type": "p",
+          "text": "The trip comes a day after Nvidia CEO Jensen Huang is scheduled to testify before the Senate Banking Committee about his alleged relationship with a suspected Chinese spy and about U.S. export controls on AI chips, Fox Business reported. Trump had pushed for Huang's reinstatement. Nvidia has not said whether Huang will join the president in Phoenix."
+        },
+        {
+          "type": "p",
+          "text": "Further details on the timeline for the fifth phase, including when production could begin and which process technologies it will host, are expected at Friday's event."
+        }
+      ]
     }
   ];
 })();
