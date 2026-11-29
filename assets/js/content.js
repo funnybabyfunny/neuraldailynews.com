@@ -1422,6 +1422,86 @@
           "text": "Further details on the timeline for the fifth phase, including when production could begin and which process technologies it will host, are expected at Friday's event."
         }
       ]
+    },
+    /* ---- published 2026-11-29T05:02:52Z ---- */
+    {
+      "slug": "perplexity-70-percent-tokens-computer-teammates-agents-ask-srinivas",
+      "title": "Perplexity says 70% of its token usage now comes from Computer and Teammates agents, not Ask",
+      "dek": "CEO Aravind Srinivas says agents now consume about 70% of Perplexity's external tokens, with search-style Ask down to about 30%, as Teammates usage keeps doubling.",
+      "category": "ai-business",
+      "subcat": "Agents",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-11-29T05:02:52Z",
+      "readMins": 2,
+      "tags": [
+        "Perplexity",
+        "Aravind Srinivas",
+        "Perplexity Computer",
+        "Teammates",
+        "AI agents",
+        "Tokens"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Aravind Srinivas on X: about 70% of external token consumption on Perplexity is now Computer and Teammates",
+          "url": "https://x.com/AravSrinivas/status/2126900633471246499"
+        },
+        {
+          "name": "Perplexity blog: Teammates are agents for complex, ongoing work",
+          "url": "https://www.perplexity.ai/hub/blog/teammates-are-agents-for-complex-ongoing-work"
+        },
+        {
+          "name": "Perplexity help centre: Teammates for Enterprise",
+          "url": "https://www.perplexity.ai/help-center/en/articles/2026111701-teammates-for-enterprise"
+        },
+        {
+          "name": "OurNews: Perplexity's Teammates used 278 billion tokens on Nov. 25",
+          "url": "https://ournews.ai/live/perplexity-teammates-reaches-278-billion-tokens-a-day?lang=en"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "About 70% of external token consumption on Perplexity now comes from its agent products, Computer and Teammates, while its original search-style Ask product accounts for only about 30%, CEO Aravind Srinivas said in a post on X on Sunday, citing usage from the last full week."
+        },
+        {
+          "type": "p",
+          "text": "\"Most of the compute on the platform is already going toward agents doing multi-step work, maintaining memory, and running recurring tasks in the background,\" Srinivas wrote. He added that Teammates, which \"just launched,\" is \"already doubling in its token volume share just in the last few days.\""
+        },
+        {
+          "type": "h2",
+          "text": "From answers to agents"
+        },
+        {
+          "type": "p",
+          "text": "The figures suggest a sharp shift in how Perplexity's compute is being spent. The company built its brand on Ask, an AI answer engine that cites web sources. Srinivas said Ask remains \"a big part of what we do\" and that Perplexity wants it to stay the best way to get fast, accurate answers. \"Search (Ask) is how most people know us, but the product has already shifted to getting work done,\" he wrote."
+        },
+        {
+          "type": "p",
+          "text": "Perplexity introduced Teammates in a November 4 blog post as personal agents for long-running work. According to the company, a teammate plans and coordinates projects, runs Computer sessions and other teammates, remembers goals, task history and shared files across runs, and monitors connected tools so it can follow up without waiting for a new query. Perplexity's help centre says teammates are built on Computer and inherit its enterprise controls, including role permissions, action approvals, usage limits and audit logs."
+        },
+        {
+          "type": "p",
+          "text": "Earlier in the week, Srinivas shared a chart showing Teammates used 278 billion tokens on November 25 among external Max subscribers, with a fitted trend that doubled token volume about every 11 days, OurNews reported."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Agentic workloads consume far more tokens per user than single questions, because agents run many steps, call tools and keep state over time. A platform where most tokens go to agents faces different cost structures and pricing pressures than a search product. The disclosure also places Perplexity alongside OpenAI, Google and Anthropic in a race to sell AI agents that do ongoing work rather than answer one-off queries."
+        },
+        {
+          "type": "p",
+          "text": "Srinivas did not give absolute token totals for the week or break out enterprise usage. The 70/30 split covers external usage only, according to his post."
+        }
+      ]
     }
   ];
 })();
