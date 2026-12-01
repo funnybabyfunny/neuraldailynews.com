@@ -1604,6 +1604,103 @@
           "text": "Kioxia said it will continue developing its XD8 Series and GP Series high-IOPS SSDs for AI and high-performance computing as testing with Nvidia continues."
         }
       ]
+    },
+    /* ---- published 2026-12-01T21:58:42Z ---- */
+    {
+      "slug": "nvidia-nemotron-4-super-open-model-model-risk-bench-gtc-dc",
+      "title": "Nvidia unveils Nemotron 4 Super open model for coding agents and launches Model Risk Bench at GTC DC",
+      "dek": "Nvidia says Nemotron 4 Super, due in early 2027, generates tokens up to 5x faster for agentic coding, alongside GR00T 2, Alpamayo 2 Edge and a new safety suite.",
+      "category": "ai-models",
+      "subcat": "Open models",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-01T21:58:42Z",
+      "readMins": 3,
+      "tags": [
+        "Nvidia",
+        "Nemotron 4 Super",
+        "Open models",
+        "GTC",
+        "Model Risk Bench",
+        "GR00T 2",
+        "AI agents"
+      ],
+      "imageUrl": "assets/img/news/nvidia-nemotron-4-super-open-model-model-risk-bench-gtc-dc.jpg",
+      "imageAlt": "Nvidia headquarters building in Santa Clara",
+      "imageCaption": "File photo: Nvidia headquarters in Santa Clara, California.",
+      "imageCredit": "Coolcaesar via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "NVIDIA AI on X: Nemotron 4 Super announced at GTC Washington, D.C.",
+          "url": "https://x.com/NVIDIAAI/status/2127873158245998930"
+        },
+        {
+          "name": "NVIDIA AI on X: Model Risk Bench announcement",
+          "url": "https://x.com/NVIDIAAI/status/2127877629638529107"
+        },
+        {
+          "name": "NVIDIA Newsroom: NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "name": "NVIDIA Blog: Model Risk Bench",
+          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+        },
+        {
+          "name": "CNBC: Nvidia announces Nemotron 4 open models",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Nvidia on Tuesday announced Nemotron 4, a new family of open multimodal models aimed at long-running coding and enterprise knowledge-work agents, at its GTC conference in Washington, D.C. The first model, Nemotron 4 Super, is due in early 2027, the company said in a newsroom release and in a post on X from its NVIDIA AI account."
+        },
+        {
+          "type": "h2",
+          "text": "What Nvidia says Nemotron 4 Super does"
+        },
+        {
+          "type": "p",
+          "text": "According to Nvidia, Nemotron 4 uses a new architecture designed to keep agents running quickly as context grows and to serve more users per GPU. The company says Nemotron 4 Super achieves up to 5x higher throughput across coding, math and multilingual benchmarks, and claims the highest efficiency in its class for agentic tasks. Ultra and Lightning variants are planned to follow Super. Nvidia did not publish independent benchmark results alongside the announcement."
+        },
+        {
+          "type": "p",
+          "text": "The family is being built with datasets, agent traces, training environments and expertise from members of the Nemotron Coalition, which Nvidia listed as including Baseten, H Company, Mistral, NAVER, Nous Research and Perplexity. Cybersecurity firms Reversing Labs and Veracode are joining the coalition. Nvidia said partners such as CrowdStrike, Microsoft, Rockwell Automation and Salesforce have reported accuracy gains of up to 60% and up to 3x faster inference by post-training earlier Nemotron models on their own data."
+        },
+        {
+          "type": "h2",
+          "text": "More open models for robotics, driving and biology"
+        },
+        {
+          "type": "p",
+          "text": "Alongside Nemotron 4, Nvidia announced Nemotron 3.5 Decision, an open post-trainable model for fast application and agent decisions; GR00T 2, an open world action model built on Cosmos that helps robots learn dexterous skills from human demonstrations; Alpamayo 2 Edge for autonomous vehicles in agriculture, construction, mining and logistics; Kumo models for tabular data predictions; and CodonFM 5B for digital biology through BioNeMo."
+        },
+        {
+          "type": "p",
+          "text": "\"Open models are essential to American leadership. They give developers the freedom to build with their own data and tailor technology to their needs,\" said Kari Briski, Nvidia's vice president of open models and software."
+        },
+        {
+          "type": "h2",
+          "text": "Model Risk Bench"
+        },
+        {
+          "type": "p",
+          "text": "Nvidia also introduced Model Risk Bench, a suite of shared risk definitions, evaluations and post-training techniques for assessing and mitigating model risk. In a blog post, the company said it built on joint risk-management work with Microsoft, including a common taxonomy covering cybersecurity, data protection, content, human-AI interaction and bias. Contributors listed by Nvidia include Scale AI, Hugging Face, Cisco, Gray Swan, Goodfire, Prime Intellect and Nous Research. Separately, Artificial Analysis has aligned its Safety Index leaderboard with the taxonomy, initially focusing on cybersecurity and content-related harms."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The announcements are Nvidia's latest push to position open-weight models, which customers can run on their own infrastructure, as a US answer to fast-improving open models from Chinese labs. They also come at Nvidia's first GTC event since Jensen Huang's return as chief executive, as CNBC noted. Nemotron 4 Super has no exact release date beyond early 2027."
+        }
+      ]
     }
   ];
 })();
