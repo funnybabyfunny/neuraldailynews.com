@@ -1785,6 +1785,104 @@
           "text": "Whether OpenAI can hit its $105 billion revenue target for 2027 will determine how quickly the gap between spending and income narrows. The company has not said whether it plans new fundraising to cover the projected burn."
         }
       ]
+    },
+    /* ---- published 2026-12-01T23:04:30Z ---- */
+    {
+      "slug": "cerebras-nvidia-disaggregated-inference-partnership-gb300-cs-3",
+      "title": "Cerebras and Nvidia strike multiyear deal to split AI inference between GPUs and wafer-scale chips",
+      "dek": "Nvidia GB300 racks will handle prompt processing while Cerebras CS-3 systems generate tokens, coordinated by Nvidia Dynamo, in a design aimed at faster AI agents.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-01T23:04:30Z",
+      "readMins": 3,
+      "tags": [
+        "Cerebras",
+        "Nvidia",
+        "Inference",
+        "AI agents",
+        "GB300",
+        "Dynamo",
+        "Wafer Scale Engine"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Cerebras: Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+          "url": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference"
+        },
+        {
+          "name": "Reuters via Investing.com: Cerebras shares jump on Nvidia tie-up to speed up AI agents",
+          "url": "https://www.investing.com/news/stock-market-news/cerebras-shares-jump-on-nvidia-tieup-to-speed-up-ai-agents-5058684"
+        },
+        {
+          "name": "CNBC: Cerebras stock soars on Nvidia AI inference partnership",
+          "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Cerebras Systems and Nvidia have announced a multiyear strategic collaboration that pairs Nvidia's GPU racks with Cerebras' wafer-scale processors in a single inference system, a combination the two companies say will make AI agents respond faster and finish multistep tasks sooner."
+        },
+        {
+          "type": "p",
+          "text": "The deal, unveiled on Tuesday, is built around disaggregated inference: splitting the work of running a trained model into two stages and assigning each stage to the hardware best suited to it. Shares of Cerebras jumped about 20% in premarket trading after the announcement, Reuters reported."
+        },
+        {
+          "type": "h2",
+          "text": "How the split works"
+        },
+        {
+          "type": "p",
+          "text": "In the initial design, Nvidia GB300 NVL72 systems handle prompt processing, often called prefill, while Cerebras CS-3 systems handle token generation, or decode. Nvidia's open-source Dynamo inference framework orchestrates the two stages, coordinating them through cache-aware routing, cache tiering and request scheduling, according to the companies' announcement."
+        },
+        {
+          "type": "p",
+          "text": "Moving work between the two architectures depends on transferring the model's key-value cache quickly. Cerebras said its KVPortal software, hosted on the Nvidia GPUs, moves that cache between the systems using remote direct memory access over RoCE. The reference design also lets data center operators reassign GPUs between prompt processing for the combined system and other workloads as demand changes."
+        },
+        {
+          "type": "p",
+          "text": "The companies pitch the arrangement at the premium end of the inference market, where latency matters most. Reasoning models generate more tokens and agents carry more context from step to step, which shifts the balance between prefill and decode workloads."
+        },
+        {
+          "type": "quote",
+          "text": "Every new generation of models changes the shape of inference. Reasoning models generate more tokens, and agents carry more context from one step to the next.",
+          "cite": "Sean Lie, co-founder and CTO, Cerebras"
+        },
+        {
+          "type": "p",
+          "text": "Ian Buck, Nvidia's vice president of hyperscale and high-performance computing, said in the announcement that agents are driving demand for faster and new kinds of inference workloads, and that the collaboration provides long-context, extremely low-latency inference."
+        },
+        {
+          "type": "h2",
+          "text": "Availability and roadmap"
+        },
+        {
+          "type": "p",
+          "text": "Cerebras said it is already implementing the reference design in Cerebras Cloud, combining GB300 NVL72 racks with CS-3 systems, and expects the service to be available there this year. Deployments in customers' own data centers have also begun. No financial terms were disclosed."
+        },
+        {
+          "type": "p",
+          "text": "The 2027 roadmap extends the design to Nvidia's next-generation Vera Rubin NVL72 systems and to Cerebras' CS-4 and CS-5. The companies are also exploring Nvidia's NVLink Fusion interconnect and its open MGX rack-scale architecture as ways to connect the Wafer Scale Engine more tightly to Nvidia infrastructure, as well as other forms of disaggregation such as separating attention from feed-forward layers."
+        },
+        {
+          "type": "p",
+          "text": "Suggested uses listed by the companies include research agents for drug discovery and financial analysis, retail decision tools and coding agents that work across multistep development tasks."
+        },
+        {
+          "type": "h2",
+          "text": "Context"
+        },
+        {
+          "type": "p",
+          "text": "The tie-up comes at a difficult moment for Cerebras' stock. As of Monday's close, its shares had fallen about 46% from their May IPO price of $185, according to Reuters. For Nvidia, the arrangement places a rival accelerator inside a system orchestrated by its own software and anchored by its own GPUs."
+        }
+      ]
     }
   ];
 })();
