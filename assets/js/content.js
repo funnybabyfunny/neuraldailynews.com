@@ -1701,6 +1701,90 @@
           "text": "The announcements are Nvidia's latest push to position open-weight models, which customers can run on their own infrastructure, as a US answer to fast-improving open models from Chinese labs. They also come at Nvidia's first GTC event since Jensen Huang's return as chief executive, as CNBC noted. Nemotron 4 Super has no exact release date beyond early 2027."
         }
       ]
+    },
+    /* ---- published 2026-12-01T22:21:33Z ---- */
+    {
+      "slug": "openai-cash-burn-45-billion-2026-the-information",
+      "title": "OpenAI cash burn to hit $45 billion in 2026 and $40 billion in 2027, The Information reports",
+      "dek": "OpenAI's spending surged in the second half of 2026, putting it on track to burn $45 billion this year, according to The Information; 2027 revenue is projected at $105 billion.",
+      "category": "ai-business",
+      "subcat": "Funding and finance",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-01T22:21:33Z",
+      "readMins": 2,
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Cash burn",
+        "The Information",
+        "Anthropic",
+        "AI spending"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: OpenAI on pace to burn through $45 billion in cash this year",
+          "url": "https://x.com/business/status/2127890544705642739"
+        },
+        {
+          "name": "The Information: OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts",
+          "url": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts"
+        },
+        {
+          "name": "Reuters via CNA: OpenAI expects cash burn to surge to $45 billion in 2026",
+          "url": "https://www.channelnewsasia.com/business/openai-expects-cash-burn-surge-45-billion-in-2026-information-reports-6597241"
+        },
+        {
+          "name": "Bloomberg: OpenAI's Cash Burn to Hit $45 Billion in 2026, Information Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/openai-s-cash-burn-to-hit-45-billion-in-2026-information-says"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI is on track to burn $45 billion in cash in 2026 after its spending surged in the second half of the year, The Information reported on Tuesday, citing people familiar with the company's financials. The figure is above the company's earlier forecasts, according to the report, which was also carried by Reuters and Bloomberg."
+        },
+        {
+          "type": "h2",
+          "text": "The numbers"
+        },
+        {
+          "type": "p",
+          "text": "According to The Information, the ChatGPT maker expects to burn a further $40 billion in 2027. At the same time, it projects revenue to roughly triple next year to $105 billion, Reuters reported, citing the same story."
+        },
+        {
+          "type": "p",
+          "text": "Bloomberg, summarising the report, said OpenAI is spending aggressively to keep pace with rivals such as Anthropic. Most of that money goes on computing capacity: training new frontier models and serving them to hundreds of millions of ChatGPT users and enterprise customers requires vast fleets of data-centre chips, much of which OpenAI rents from cloud partners under long-term contracts."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI did not immediately respond to a Reuters request for comment. The company has not publicly confirmed the figures."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The projections underline how expensive the race to build and run frontier AI systems has become, even for the best-funded companies in the sector. A burn rate of this size means OpenAI is likely to remain dependent on outside capital for years, and it puts pressure on the company to turn rapid revenue growth into a path to profitability."
+        },
+        {
+          "type": "p",
+          "text": "The figures will also be closely watched by OpenAI's investors and by the chipmakers and cloud providers whose own growth forecasts rest heavily on continued AI infrastructure spending. Competition with Anthropic, Google and others for enterprise customers and for scarce compute is a key driver of the higher spending, according to Bloomberg's account of the report."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "Whether OpenAI can hit its $105 billion revenue target for 2027 will determine how quickly the gap between spending and income narrows. The company has not said whether it plans new fundraising to cover the projected burn."
+        }
+      ]
     }
   ];
 })();
