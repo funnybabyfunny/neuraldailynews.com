@@ -2395,6 +2395,95 @@
           "text": "The findings build on earlier reports, including a Bloomberg report last week that a Blackwell GB300 rack had been found at a Shanghai data centre tied to Alice Huang, and could intensify scrutiny of whether Nvidia did enough to keep its most powerful technology out of China."
         }
       ]
+    },
+    /* ---- published 2026-12-02T02:23:50Z ---- */
+    {
+      "slug": "jensen-huang-house-testimony-alice-huang-nvidia-export-controls-mast",
+      "title": "Jensen Huang tells House panels he doesn't believe he shared Nvidia secrets with Alice Huang",
+      "dek": "Nvidia's reinstated CEO faced nearly 12 hours of closed-door questioning on export controls and an alleged Chinese intelligence asset. Here's what was said.",
+      "category": "ai-policy",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-02T02:23:50Z",
+      "readMins": 2,
+      "tags": [
+        "Jensen Huang",
+        "Nvidia",
+        "Alice Huang",
+        "Brian Mast",
+        "Export controls",
+        "House Foreign Affairs Committee",
+        "Megaspeed"
+      ],
+      "imageUrl": "assets/img/news/jensen-huang-house-testimony-alice-huang-nvidia-export-controls-mast.jpg",
+      "imageAlt": "Jensen Huang speaking at Stanford University",
+      "imageCaption": "File photo: Nvidia CEO Jensen Huang at Stanford in April 2026.",
+      "imageCredit": "Anders Eidesvik via Wikimedia Commons (CC BY 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Fox News on X: Huang leaves Capitol Hill after closed-door testimony",
+          "url": "https://x.com/FoxNews/status/2127950460568887407"
+        },
+        {
+          "name": "Fox News on X: Rep. Brian Mast on the scope of the questioning",
+          "url": "https://x.com/FoxNews/status/2127950046855352335"
+        },
+        {
+          "name": "CBS News: Nvidia's Jensen Huang tells lawmakers he made serious mistakes",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+        },
+        {
+          "name": "The Guardian: Jensen Huang tells lawmakers he doesn't believe he shared secrets",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Nvidia chief executive Jensen Huang told House lawmakers on Tuesday that he does not believe he shared sensitive or confidential company information with Alice Huang, a woman US officials suspect of ties to Chinese intelligence, according to his prepared opening statement as reported by CBS News and The Guardian. The closed-door session with leaders of the House Foreign Affairs Committee and the House Select Committee on China lasted nearly 12 hours, The Guardian reported."
+        },
+        {
+          "type": "h2",
+          "text": "What Huang told lawmakers"
+        },
+        {
+          "type": "p",
+          "text": "In the statement, Huang said Nvidia complies with \"all U.S. national security and export control laws,\" CBS News reported. He said he did not believe Alice Huang was an intelligence asset during their interactions, and that he never received a defensive intelligence briefing from the US government about her, according to The Guardian. He also told the committees, \"I made serious mistakes in my personal life,\" CBS reported."
+        },
+        {
+          "type": "p",
+          "text": "Committee chair Brian Mast, a Florida Republican, said Huang repeatedly answered \"I do not recall\" to lawmakers' questions, according to The Guardian. Speaking to reporters afterwards, in remarks broadcast by Fox News, Mast said: \"You'd be hard pressed to come up with something that we didn't cover.\" Mast had said the day before that Huang would testify under oath."
+        },
+        {
+          "type": "h2",
+          "text": "Why the chips matter"
+        },
+        {
+          "type": "p",
+          "text": "The questioning centres on whether Nvidia's most advanced AI accelerators reached China despite US export controls. Federal investigators are examining whether Megaspeed, a Singapore-based company formerly run by Alice Huang, diverted Nvidia semiconductors to China, The Guardian reported. Megaspeed has denied illegally diverting chips, and China has denied involvement, according to CBS News. The hearing follows a New York Times report, covered by Neural Daily on Tuesday, that restricted Nvidia chips had been found in hundreds of servers in China."
+        },
+        {
+          "type": "p",
+          "text": "Huang stepped down as CEO in November after his relationship with Alice Huang became public, and was reinstated by Nvidia's board less than two weeks later after President Donald Trump intervened, CBS reported. On Tuesday Trump said he had read Huang's prepared remarks and that they sounded \"like a very truthful statement,\" according to The Guardian."
+        },
+        {
+          "type": "p",
+          "text": "Gregory Meeks of New York, the Foreign Affairs Committee's top Democrat, said members had many questions \"surrounding the administration's role in approving exports,\" The Guardian reported. The interviews were transcribed and covered only unclassified information; it is not yet clear whether the transcripts will be released."
+        },
+        {
+          "type": "h2",
+          "text": "What's next"
+        },
+        {
+          "type": "p",
+          "text": "Nvidia general counsel Tim Teter is due to appear before the same two committees on Wednesday, and Huang is scheduled to give public testimony to the Senate Banking Committee on Thursday, according to CBS News and The Guardian."
+        }
+      ]
     }
   ];
 })();
