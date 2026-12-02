@@ -2581,6 +2581,99 @@
           "text": "Committee members have said the investigation will continue. Nvidia general counsel Tim Teter is due before the House Foreign Affairs and China committees on Wednesday, and Huang is set to testify publicly to the Senate Banking Committee later this week."
         }
       ]
+    },
+    /* ---- published 2026-12-02T04:12:15Z ---- */
+    {
+      "slug": "glm-5-4-api-available-zai-loop-transformer-pricing",
+      "title": "GLM-5.4 API launches: Z.ai opens its Loop Transformer model to developers at GLM-5.3 prices",
+      "dek": "Z.ai has made GLM-5.4, its first flagship Loop Transformer model, available through its API and partner platforms, with pricing unchanged from GLM-5.3.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "BEIJING",
+      "dateISO": "2026-12-02T04:12:15Z",
+      "readMins": 3,
+      "tags": [
+        "Z.ai",
+        "Zhipu AI",
+        "GLM-5.4",
+        "Loop Transformer",
+        "GLM-5.3",
+        "LLM API",
+        "AI coding"
+      ],
+      "imageUrl": "assets/img/news/glm-5-4-api-available-zai-loop-transformer-pricing.jpg",
+      "imageAlt": "Z.ai announcement graphic for GLM-5.4 API availability",
+      "imageCaption": "Z.ai's announcement graphic for the GLM-5.4 API launch.",
+      "imageCredit": "Image: @Zai_org via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Z.ai on X: GLM-5.4 API now available, pricing unchanged from GLM-5.3",
+          "url": "https://x.com/Zai_org/status/2127978422441767192"
+        },
+        {
+          "name": "Z.ai blog: GLM-5.4, Toward Generalized Coding with Our First Loop Transformer",
+          "url": "https://z.ai/blog/glm-5.4"
+        },
+        {
+          "name": "Z.ai developer documentation: GLM-5.4",
+          "url": "https://docs.z.ai/guides/llm/glm-5.4"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Z.ai, the Chinese AI company formerly known as Zhipu AI, has opened API access to GLM-5.4, its newest flagship large language model. The company said in a post on X on Wednesday that the model is now available on the Z.ai API Platform and across partner ecosystems, and that pricing remains the same as for its predecessor, GLM-5.3."
+        },
+        {
+          "type": "p",
+          "text": "The launch completes a staged rollout. When Z.ai introduced GLM-5.4 on November 23, the model was offered to GLM Coding Plan subscribers, in its ZCode tool and in the Z.ai Chat assistant, while the company's announcement listed API access as \"coming soon\"."
+        },
+        {
+          "type": "h2",
+          "text": "What developers get"
+        },
+        {
+          "type": "p",
+          "text": "According to Z.ai's developer documentation, the model is called with the code glm-5.4 through the same chat completion API as GLM-5.3. It accepts video, image, text and file inputs, produces text output, supports a context window of 1 million tokens and can return up to 128,000 output tokens. The documentation lists thinking mode, streaming, function calling, context caching and structured JSON output among its capabilities."
+        },
+        {
+          "type": "p",
+          "text": "Z.ai says the model generates up to 200 tokens per second during off-peak hours and 70 to 80 tokens per second at peak load. For subscribers on weekly-quota coding plans, the company has set GLM-5.4's allowance at 1.5 times that of GLM-5.3."
+        },
+        {
+          "type": "h2",
+          "text": "The Loop Transformer bet"
+        },
+        {
+          "type": "p",
+          "text": "GLM-5.4 is the company's first flagship built on what it calls a Loop Transformer. Instead of running every layer once per forward pass, the model runs 28 layers of the GLM-5 base model for two iterations, so it can reason more deeply without adding parameters. Z.ai said it converted an already pre-trained base model through continued training rather than training a looped model from scratch, and described the work as operating at 750-billion-parameter scale."
+        },
+        {
+          "type": "p",
+          "text": "The company claims the approach brings GLM-5.4 to intelligence levels comparable to models with 2 trillion to 3 trillion parameters. It also reported that in its own internal comparisons, the looped design cut average output length by 10 to 14 percent on benchmarks such as GPQA-Diamond and MMLU-Pro, which it attributes to part of the reasoning moving into the loop rather than into visible chain-of-thought tokens. These figures come from Z.ai and have not been independently verified."
+        },
+        {
+          "type": "p",
+          "text": "Z.ai has also been open about a weakness: its launch post said the model \"tends to get caught in overly long 'marathon thinking' loops\", though it argued the extra self-correction still improves accuracy."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "The company frames GLM-5.4 as the start of what it calls Generalized Coding, using code to generate video, build games and handle 3D and mechanical design work. It has said it plans to release the model weights after completing safety hardening, but has not given a date. Z.ai also said a significantly larger successor model will be ready soon."
+        },
+        {
+          "type": "p",
+          "text": "For developers already building on GLM-5.3, the unchanged pricing means the upgrade does not add cost per token, according to the company's announcement."
+        }
+      ]
     }
   ];
 })();
