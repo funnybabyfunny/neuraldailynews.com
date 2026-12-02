@@ -2140,6 +2140,91 @@
           "text": "Google will have the opportunity to respond in court. If the judge sides with the parents, the defaults Google sets for minors on its school products would be decided by the court rather than by the company."
         }
       ]
+    },
+    /* ---- published 2026-12-02T01:04:56Z ---- */
+    {
+      "slug": "openai-gpt-6-2-cyber-aws-bedrock-25-million-credits",
+      "title": "OpenAI announces GPT-6.2 Cyber model and $25 million in AWS credits for security teams in expanded AWS deal",
+      "dek": "OpenAI says GPT-6.2 Cyber brings stronger cybersecurity performance and more efficient token use, with early access coming via its API, Codex and Amazon Bedrock.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-02T01:04:56Z",
+      "readMins": 2,
+      "tags": [
+        "OpenAI",
+        "GPT-6.2 Cyber",
+        "AWS",
+        "Amazon Bedrock",
+        "Daybreak",
+        "Cybersecurity",
+        "re:Invent"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": true,
+      "sources": [
+        {
+          "name": "OpenAI on X: GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities",
+          "url": "https://x.com/OpenAI/status/2127921497021046995"
+        },
+        {
+          "name": "Greg Brockman on X: excited to expand our partnership with AWS",
+          "url": "https://x.com/gdb/status/2127922680372633952"
+        },
+        {
+          "name": "OpenAI: OpenAI and AWS expand partnership at re:Invent",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+        },
+        {
+          "name": "Amazon: AWS and OpenAI partner to help enterprises scale AI securely",
+          "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI on Tuesday announced GPT-6.2 Cyber, a new model it describes as having \"unprecedented cybersecurity capabilities and more efficient token use\", alongside an expanded partnership with Amazon Web Services that includes up to $25 million in AWS credits for security teams. The company made the announcement in a post on X and in a blog post published during AWS's re:Invent conference."
+        },
+        {
+          "type": "h2",
+          "text": "Access and availability"
+        },
+        {
+          "type": "p",
+          "text": "According to OpenAI's post, eligible customers will get early access to GPT-6.2 Cyber through the OpenAI API, Codex and Amazon Bedrock. OpenAI's blog post and an Amazon announcement both describe the model as coming soon to Bedrock, with stronger performance on cyber tasks than its predecessor; neither gave a specific launch date."
+        },
+        {
+          "type": "p",
+          "text": "That early access builds on models eligible AWS customers can already use on Bedrock: GPT-6 Cyber through Daybreak Red, and GPT-6 Sol and GPT-6 Luna through Daybreak Blue. OpenAI says the Daybreak models are used to find exploitable flaws in applications and to test defences. Amazon said AWS plans to use GPT-6 Cyber and GPT-6.2 Cyber in AWS Continuum for finding code vulnerabilities, and that Continuum is now integrated directly with Daybreak."
+        },
+        {
+          "type": "h2",
+          "text": "$25 million in credits"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI is funding up to $25 million in AWS credits for cyber use cases in essential-services sectors. Its blog post says each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Bedrock, and that the credits expire on March 31, 2027. OpenAI and AWS will also work directly with customers through a joint forward-deployed engineering offering."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI cited JPMorgan Chase as an early user, saying the bank is using OpenAI Cyber models on Bedrock for red teaming and penetration testing."
+        },
+        {
+          "type": "h2",
+          "text": "Context"
+        },
+        {
+          "type": "p",
+          "text": "The announcement deepens a relationship that has grown quickly. \"In less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider,\" OpenAI said, a figure OpenAI president Greg Brockman repeated in his own post on X. Amazon's announcement also highlighted enterprise customers using GPT-6.2 on Bedrock, including market-intelligence firm AlphaSense."
+        },
+        {
+          "type": "p",
+          "text": "Specialised cyber models are a sensitive category for frontier labs because the same capabilities that help defenders find flaws could help attackers exploit them, which is why OpenAI is limiting GPT-6.2 Cyber to eligible customers at first. OpenAI did not publish benchmark figures for the new model in its announcement."
+        }
+      ]
     }
   ];
 })();
