@@ -3127,6 +3127,104 @@
           "text": "The work is a preprint and has not yet been through journal peer review. It covers only three dimensions; the conjecture, that 2 to the power d copies suffice in d dimensions, remains open in four dimensions and above. Google Research has not published full details of the Gemini 4 Carbon system it used."
         }
       ]
+    },
+    /* ---- published 2026-12-02T07:17:10Z ---- */
+    {
+      "slug": "anthropic-claude-lattice-cryptography-quantum-attack-ml-kem-not-rsa",
+      "title": "Anthropic says unreleased Claude models found theoretical quantum attack on lattice encryption, not RSA",
+      "dek": "Anthropic published four papers on structured lattices behind ML-KEM and ML-DSA after rumours of an RSA break; it says there is no practical threat to today's systems.",
+      "category": "machine-learning",
+      "subcat": "Security",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-02T07:17:10Z",
+      "readMins": 3,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Post-quantum cryptography",
+        "ML-KEM",
+        "ML-DSA",
+        "RSA",
+        "Elon Musk",
+        "NIST"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Fortune: After Musk's RSA rumor, Anthropic says unreleased Claude found a theoretical post-quantum attack",
+          "url": "https://www.fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
+        },
+        {
+          "name": "AP: Anthropic says it found a theoretical way to crack encryption that protects the internet",
+          "url": "https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596"
+        },
+        {
+          "name": "Reuters via Investing.com: AI encryption scare ebbs, but new security fears emerge",
+          "url": "https://www.investing.com/news/stock-market-news/ai-encryption-scare-ebbs-but-new-security-fears-emerge-5057056"
+        },
+        {
+          "name": "Anthropic: Galactic quasi-polynomial quantum algorithms for integral and module lattices (paper)",
+          "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+        },
+        {
+          "name": "Corriere della Sera on X: from Musk's alarm to Anthropic's discovery",
+          "url": "https://x.com/Corriere/status/2128022877467185170"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic says unreleased versions of its Claude models found a new theoretical quantum method for attacking the lattice problems behind the post-quantum encryption standards the US finalised in 2024, but insists the result poses no practical threat to current security. The company published four papers on Monday night, November 30, after days of online speculation that an AI lab had broken RSA-2048, the encryption that protects much of online banking."
+        },
+        {
+          "type": "p",
+          "text": "The papers do not concern RSA, according to Fortune and the Associated Press. They deal with structured lattices, the mathematics underlying ML-KEM and ML-DSA, the key-exchange and signature schemes standardised by NIST to protect data against future quantum computers."
+        },
+        {
+          "type": "h2",
+          "text": "What Anthropic found"
+        },
+        {
+          "type": "p",
+          "text": "One paper, titled \"Galactic quasi-polynomial quantum algorithms for integral and module lattices\" and posted to Anthropic's public GitHub repository, describes quantum algorithms that solve several lattice problems in quasi-polynomial time, including random instances of Module-LWE in certain settings. The word \"galactic\" in the title signals that the advantage only appears at sizes far beyond practical use."
+        },
+        {
+          "type": "p",
+          "text": "\"For real-world key sizes, the method is still dramatically slower than the methods that already exist,\" Anthropic wrote, according to Fortune. \"We tested whether it could be extended to pose a practical threat to widely deployed security schemes—it could not.\" The company said the results \"do not have practical, real-world consequences for today's security systems.\""
+        },
+        {
+          "type": "p",
+          "text": "Anthropic also said the work \"lower[s] our long-term confidence in structured lattices\" and called it \"a limited signal that weaknesses in structured lattices could be found in the future\", Fortune reported."
+        },
+        {
+          "type": "h2",
+          "text": "How the rumour spread"
+        },
+        {
+          "type": "p",
+          "text": "Reuters reported that speculation grew over the weekend after an Anthropic engineer drew attention to a newly formed group, the Cryptography Incident Review Group, set up to review code-breaking results, and after an MIT workshop session titled \"Understanding the Anthropic results\" was renamed. Elon Musk then replied to a post claiming a frontier lab may have cracked RSA-2048: \"I've heard this from a few people.\""
+        },
+        {
+          "type": "p",
+          "text": "Markets reacted before the papers were out. By Monday's close Palo Alto Networks was up 10.1%, Cloudflare up 11.8% and Anthropic's own shares up 15.86% at $106.45, their highest close since its November 19 Nasdaq debut, according to Fortune. Germany's cybersecurity agency began examining the RSA claims, Reuters reported."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The concern is where the result lands. ML-KEM and ML-DSA are the replacements organisations are moving to as NIST phases out quantum-vulnerable algorithms such as RSA; its transition plan deprecates them after 2030 and disallows them after 2035, Fortune noted. \"It's currently looking like the result is not about RSA,\" Steven Murdoch, a computer science professor at University College London, told Reuters, adding that if lattice-based schemes proved insecure there was \"no obvious replacement\"."
+        },
+        {
+          "type": "p",
+          "text": "The episode also adds to a run of AI-assisted mathematics claims that have sharpened questions about whether models can find weaknesses in the hard problems encryption depends on. For now, Anthropic's own assessment is that current lattice standards remain safe at deployed key sizes. Security teams will watch the cryptography community's review of the papers."
+        }
+      ]
     }
   ];
 })();
