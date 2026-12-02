@@ -2484,6 +2484,103 @@
           "text": "Nvidia general counsel Tim Teter is due to appear before the same two committees on Wednesday, and Huang is scheduled to give public testimony to the Senate Banking Committee on Thursday, according to CBS News and The Guardian."
         }
       ]
+    },
+    /* ---- published 2026-12-02T03:05:18Z ---- */
+    {
+      "slug": "jensen-huang-vance-nvidia-board-reinstate-khanna-lutnick-testify",
+      "title": "Jensen Huang told lawmakers JD Vance urged Nvidia's board to reinstate him, Ro Khanna says",
+      "dek": "After Huang's 11-hour House interview, Rep. Ro Khanna said the Nvidia CEO named Vice President Vance as the official who called the board. Lutnick will also testify.",
+      "category": "ai-policy",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-02T03:05:18Z",
+      "readMins": 2,
+      "tags": [
+        "Jensen Huang",
+        "Nvidia",
+        "JD Vance",
+        "Ro Khanna",
+        "Howard Lutnick",
+        "Senate Banking Committee",
+        "Export controls"
+      ],
+      "imageUrl": "assets/img/news/jensen-huang-vance-nvidia-board-reinstate-khanna-lutnick-testify.jpg",
+      "imageAlt": "Jensen Huang speaking at Stanford University",
+      "imageCaption": "File photo: Nvidia CEO Jensen Huang at Stanford in April 2026.",
+      "imageCredit": "Anders Eidesvik via Wikimedia Commons (CC BY 4.0)",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Axios on X: Huang told lawmakers Vance urged Nvidia board to reinstate him, Khanna says",
+          "url": "https://x.com/axios/status/2127960728766169320"
+        },
+        {
+          "name": "Fox News on X: Nvidia statement after Huang testimony",
+          "url": "https://x.com/FoxNews/status/2127960219611267466"
+        },
+        {
+          "name": "AP on X: Lutnick will testify at Senate Banking hearing on Nvidia",
+          "url": "https://x.com/AP/status/2127958161675972798"
+        },
+        {
+          "name": "Axios: Huang told lawmakers Vance urged Nvidia board to reinstate him",
+          "url": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna"
+        },
+        {
+          "name": "AP: White House says Lutnick will testify before Congress on Nvidia",
+          "url": "https://apnews.com/article/nvidia-lutnick-jensen-huang-congress-subpoena-b198d4b37821cf50c874e6e0cdc87da9"
+        },
+        {
+          "name": "ANSA: Huang says Vance called Nvidia board",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/huang-e-stato-vance-a-chiamare-il-board-di-nvidia-per-farmi-tornare_f8c158f1-a22f-47c7-8d95-8dc8265edd29.html"
+        },
+        {
+          "name": "CBS News: Nvidia's Jensen Huang tells lawmakers he made serious mistakes",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Nvidia CEO Jensen Huang told House lawmakers during Tuesday's closed-door interview that Vice President JD Vance called the company's board to urge it to reinstate him, according to Rep. Ro Khanna, a California Democrat, Axios reported."
+        },
+        {
+          "type": "p",
+          "text": "\"The biggest thing Jensen told us is that Vice President Vance actually made the phone call to Nvidia's board to assure them and convince them to reinstate Jensen,\" Khanna told CNN, according to Axios. \"That is something that I didn't know earlier, and really the vice president has a lot to answer for.\" Italy's ANSA news agency reported that the testimony lasted more than 11 hours."
+        },
+        {
+          "type": "h2",
+          "text": "Ballroom contribution"
+        },
+        {
+          "type": "p",
+          "text": "Khanna also said Huang told the panel that \"someone from the White House\", though not President Donald Trump, had asked him to contribute to the president's White House ballroom project. By Khanna's account, Huang made the contribution while the administration was reviewing AI chip export policies, though Huang said the donation and the policy review were not connected, Axios reported. Neither the White House nor the vice president's office responded to Axios' request for comment."
+        },
+        {
+          "type": "p",
+          "text": "Nvidia's board voted to reinstate Huang less than two weeks after he stepped down following reports of his extramarital affair with a woman US officials suspect of ties to Chinese intelligence. Trump has said he was \"represented at the board\" and had been speaking to directors \"directly and indirectly,\" according to Axios."
+        },
+        {
+          "type": "h2",
+          "text": "Nvidia responds, Lutnick to testify"
+        },
+        {
+          "type": "p",
+          "text": "After the session, Nvidia issued a statement reaffirming its commitment to transparency and cooperation with Congress and stressing the importance of protecting US national security, Fox News reported."
+        },
+        {
+          "type": "p",
+          "text": "Separately, the White House said Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee on Nvidia, after the committee's Republican chair threatened to subpoena him, the Associated Press reported. Lutnick's department oversees the export licences that govern which Nvidia accelerators can be sold to China, and the reversal comes after earlier reports that he would not appear."
+        },
+        {
+          "type": "p",
+          "text": "Committee members have said the investigation will continue. Nvidia general counsel Tim Teter is due before the House Foreign Affairs and China committees on Wednesday, and Huang is set to testify publicly to the Senate Banking Committee later this week."
+        }
+      ]
     }
   ];
 })();
