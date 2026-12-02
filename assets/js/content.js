@@ -2059,6 +2059,87 @@
           "text": "Anthropic has not said whether the watch app will gain features beyond voice conversations. For now, setup runs through the Watch app on a paired iPhone."
         }
       ]
+    },
+    /* ---- published 2026-12-02T00:23:16Z ---- */
+    {
+      "slug": "parents-class-action-google-gemini-schools-chromebooks",
+      "title": "Parents sue Google, DeepMind and Alphabet to pull Gemini from school Chromebooks in class action",
+      "dek": "A class action filed in federal court in Texas asks a judge to remove Gemini from Google's education products or make it off by default with parental consent.",
+      "category": "ai-policy",
+      "subcat": "Regulation",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-02T00:23:16Z",
+      "readMins": 2,
+      "tags": [
+        "Google",
+        "Gemini",
+        "Google DeepMind",
+        "Alphabet",
+        "Chromebook",
+        "AI in schools",
+        "Class action"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "WSJ on X: Parents in eight states filed a class-action suit against Google over AI products for students",
+          "url": "https://x.com/WSJ/status/2127916259656208854"
+        },
+        {
+          "name": "PPC Land: Eight parents sue Google to pull Gemini from school Chromebooks",
+          "url": "https://ppc.land/eight-parents-sue-google-to-pull-gemini-from-school-chromebooks/"
+        },
+        {
+          "name": "Engadget: Google's push for AI in schools sparks class action suit from parents",
+          "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/"
+        },
+        {
+          "name": "Bloomberg Law: Google sued by parents trying to keep AI out of schools",
+          "url": "https://news.bloomberglaw.com/litigation/google-sued-by-parents-trying-to-keep-ai-out-of-schools"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "A group of parents filed a class-action lawsuit against Google on Tuesday, December 1, alleging that the company forced \"dangerous and defective\" AI products on students, The Wall Street Journal reported. The complaint, filed in the US District Court for the Eastern District of Texas in Marshall, names Google LLC, DeepMind Technologies Limited and Alphabet Inc. as defendants, according to the trade site PPC Land, which reviewed the 146-page filing."
+        },
+        {
+          "type": "h2",
+          "text": "What the parents want"
+        },
+        {
+          "type": "p",
+          "text": "The parents sue on behalf of themselves and 11 children living in Texas, California, Georgia, New York, Pennsylvania, Oklahoma, Illinois and Indiana, and seek to represent K-12 students nationwide who use Google's education products through a Chromebook, PPC Land reported. The suit does not seek damages. Its broadest request is an injunction requiring Google to eliminate access to Gemini across what it calls Google's suite of education products: Chromebooks, ChromeOS, Google Workspace for Education, Google Search, the Google Admin Console and the Chrome browser."
+        },
+        {
+          "type": "p",
+          "text": "Failing that, the parents ask for Gemini to be off by default with parental consent, an off switch for schools for AI features in Search, and an order stopping Google from making Search access depend on accepting AI. Four firms represent the families: McKool Smith, Tech Justice Law, EdTech Law Center and Social Media Victims Law Center."
+        },
+        {
+          "type": "h2",
+          "text": "The allegations"
+        },
+        {
+          "type": "p",
+          "text": "\"Google cannot continue abusing the trust of school districts and using its education products to force Gemini into young people's lives,\" the complaint reads, according to Engadget. The plaintiffs claim that 80 percent of American schools provide Chromebooks and that reliance on AI is \"catalyzing mass cognitive decline\" in students. None of the allegations have been tested in court, and no response from Google was included in the filing or the lawyers' announcement."
+        },
+        {
+          "type": "h2",
+          "text": "Background"
+        },
+        {
+          "type": "p",
+          "text": "The case follows a policy change in early November. Google said that Gemini, Gemini Notebook, Gemini in Classroom and Google Search would be switched off for K-12 student accounts until school administrators turn them on, while the version of Search on offer still carries AI features. The complaint describes that as \"a Hobson's choice\" between accepting Google AI capabilities and losing access to Google Search. Engadget reported that the policy had already drawn backlash from school districts, the US government and some Google employees."
+        },
+        {
+          "type": "p",
+          "text": "Google will have the opportunity to respond in court. If the judge sides with the parents, the defaults Google sets for minors on its school products would be decided by the court rather than by the company."
+        }
+      ]
     }
   ];
 })();
