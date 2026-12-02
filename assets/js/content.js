@@ -3039,6 +3039,94 @@
           "text": "A scientific preprint, \"Predicting Transcriptional Responses to Diverse Perturbations with CellGemma\", accompanies the release. The open weights put the model in reach of academic groups and pharmaceutical computational biologists, and independent replication of the benchmark and lab claims will be the next test."
         }
       ]
+    },
+    /* ---- published 2026-12-02T06:27:02Z ---- */
+    {
+      "slug": "google-gemini-4-hadwiger-covering-conjecture-3d-proof-lean",
+      "title": "Google's Gemini 4 helps prove 70-year-old Hadwiger covering conjecture in three dimensions",
+      "dek": "Google Research says an experimental Gemini 4 Carbon system found the key idea in a Lean-verified proof that eight smaller copies can cover any convex 3D shape.",
+      "category": "machine-learning",
+      "subcat": "Research",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MOUNTAIN VIEW",
+      "dateISO": "2026-12-02T06:27:02Z",
+      "readMins": 2,
+      "tags": [
+        "Google Research",
+        "Gemini 4",
+        "Hadwiger conjecture",
+        "Lean 4",
+        "Mathematics",
+        "AI proof"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Google Research on X: the 3D Hadwiger covering conjecture is solved",
+          "url": "https://x.com/GoogleResearch/status/2127502796509651115"
+        },
+        {
+          "name": "arXiv: Hadwiger's Covering Conjecture in Three Dimensions (Aiger, Har-Peled, Žužić)",
+          "url": "https://arxiv.org/abs/2611.32334"
+        },
+        {
+          "name": "Google Research publication page",
+          "url": "https://research.google/pubs/hadwigers-covering-conjecture-in-three-dimensions/"
+        },
+        {
+          "name": "NDTV: Google AI model helps crack 70-year-old maths problem",
+          "url": "https://www.ndtv.com/science/google-ai-model-helps-crack-70-year-old-maths-problem-eight-is-enough-12405317"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Google Research says an AI system built on its Gemini 4 models helped settle the three-dimensional case of the Hadwiger covering conjecture, a geometry problem first posed in 1957. In a post on X on November 30, the team said it had proved that any convex 3D shape can be covered by at most eight smaller copies of itself."
+        },
+        {
+          "type": "p",
+          "text": "The result is set out in a preprint, \"Hadwiger's Covering Conjecture in Three Dimensions\", by Dror Aiger and Goran Žužić of Google Research and Sariel Har-Peled of the University of Illinois. According to its abstract, the proof \"was discovered using an experimental harness on top of Gemini 4 Carbon and formally verified in Lean 4\", the proof-checking language widely used in formal mathematics."
+        },
+        {
+          "type": "h2",
+          "text": "The problem"
+        },
+        {
+          "type": "p",
+          "text": "Hadwiger's question asks how many smaller, shrunken copies of a convex shape are needed to cover the original completely. A cube needs eight, and the conjecture holds that no convex 3D body ever needs more. The planar case, where the answer is four, was settled in 1955. In three dimensions, the best general bound before this work was 14, a figure reached in 2023, NDTV reported."
+        },
+        {
+          "type": "p",
+          "text": "Google Research framed it in terms of satellites: \"A round Earth needs 4, a cube needs 8, while general 3D shapes the sharpest bound stood at 14,\" the team wrote. \"We've proved that 8 satellites are always enough.\""
+        },
+        {
+          "type": "h2",
+          "text": "How the AI contributed"
+        },
+        {
+          "type": "p",
+          "text": "The paper works in an equivalent formulation about illuminating the boundary of a shape with light from a set of directions. Google Research said that \"solvers on top of Gemini 4\" found the concept of a \"shadow boundary\" that unlocked the proof. Two opposite light directions illuminate almost all of the surface, leaving a closed curve in shadow; the authors show that curve can be split into six arcs, each lit by one more direction, giving eight in total."
+        },
+        {
+          "type": "p",
+          "text": "The team said the final argument is about six pages of elementary geometry, simplified by human experts and checked in Lean. Separately, parallelepipeds, which include cubes, are handled directly in the paper with eight translated copies scaled to two-thirds."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters, and the caveats"
+        },
+        {
+          "type": "p",
+          "text": "The claim adds to a run of results in which large language models, paired with formal verification tools, have contributed to open problems in mathematics. Formal checking in Lean addresses one common worry about AI-generated proofs: that they contain subtle errors a reader could miss."
+        },
+        {
+          "type": "p",
+          "text": "The work is a preprint and has not yet been through journal peer review. It covers only three dimensions; the conjecture, that 2 to the power d copies suffice in d dimensions, remains open in four dimensions and above. Google Research has not published full details of the Gemini 4 Carbon system it used."
+        }
+      ]
     }
   ];
 })();
