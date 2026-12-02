@@ -2860,6 +2860,92 @@
           "text": "Lawmakers from both parties left the session saying many questions remained. Commerce Secretary Howard Lutnick is expected to appear at a rescheduled Senate Banking Committee hearing on Nvidia and export controls, according to a White House official quoted by CNN."
         }
       ]
+    },
+    /* ---- published 2026-12-02T05:25:15Z ---- */
+    {
+      "slug": "tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-huawei",
+      "title": "Tencent, Alibaba and ByteDance shift 2027 Nvidia budgets to Chinese AI chips after US curbs, Reuters reports",
+      "dek": "China's three biggest AI spenders are moving part of next year's Nvidia budgets to Huawei, Enflame, Cambricon and in-house chips as US rules cut overseas compute access.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "BEIJING",
+      "dateISO": "2026-12-02T05:25:15Z",
+      "readMins": 3,
+      "tags": [
+        "Tencent",
+        "Alibaba",
+        "ByteDance",
+        "Nvidia",
+        "Huawei",
+        "Enflame",
+        "Cambricon",
+        "export controls"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Tencent, Alibaba and ByteDance redirecting part of 2027 Nvidia budgets",
+          "url": "https://x.com/Reuters/status/2127995934982238590"
+        },
+        {
+          "name": "Reuters via Investing.com: Tencent, Alibaba and ByteDance shift Nvidia budgets to domestic chips after US curbs",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309"
+        },
+        {
+          "name": "The Economic Times: Tencent, Alibaba, ByteDance shift Nvidia chip budgets to Chinese suppliers",
+          "url": "https://economictimes.indiatimes.com/news/international/business/tencent-alibaba-bytedance-shift-nvidia-chip-budgets-to-chinese-suppliers-as-us-curbs-tighten/articleshow/136358242.cms"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to Chinese alternatives, Reuters reported on Wednesday, citing four people familiar with the matter. The shift follows new US restrictions that threaten a key source of processing power for the companies' AI work."
+        },
+        {
+          "type": "p",
+          "text": "According to Reuters, the move comes after the US Commerce Department last month tightened rules on Chinese companies' remote access to advanced Nvidia computing in overseas data centres, mostly in Southeast Asia. Renting that capacity had become an important workaround for Chinese developers training frontier models."
+        },
+        {
+          "type": "h2",
+          "text": "How much money is moving"
+        },
+        {
+          "type": "p",
+          "text": "Tencent is considering moving as much as half of its budget for renting and buying Nvidia chips and related hardware to domestic suppliers, two sources told Reuters, and most of it would move if the company lost access to Nvidia altogether. One source said Tencent had planned to spend at least 30 billion yuan (about $4.2 billion) on Nvidia chips next year."
+        },
+        {
+          "type": "p",
+          "text": "Alibaba, whose planned overseas Nvidia spending is larger than Tencent's, is also redirecting part of its budget, and ByteDance is making a similar shift, according to the report. The companies have not yet decided how much to reallocate while they wait to see how strictly Washington enforces the rules. Tencent, Alibaba and ByteDance did not respond to Reuters' requests for comment, and Nvidia declined to comment."
+        },
+        {
+          "type": "h2",
+          "text": "Who stands to gain"
+        },
+        {
+          "type": "p",
+          "text": "Tencent may send more money to Enflame, a chipmaker it backs, while Huawei is expected to remain its largest domestic supplier in 2027, Reuters reported. Alibaba plans to spend more on T-Head, its in-house AI chip unit. ByteDance plans to increase spending on its own AI chips while continuing to buy from Huawei and Cambricon."
+        },
+        {
+          "type": "h2",
+          "text": "Capacity is the bottleneck"
+        },
+        {
+          "type": "p",
+          "text": "The sources warned the shift may be hard to carry out because domestic production cannot keep up with demand. Chinese chip designers face tighter US limits on using TSMC and Samsung Electronics, and China's top foundry, SMIC, has struggled to expand output. Reuters reported last month that TSMC had suspended some advanced orders from Chinese designers."
+        },
+        {
+          "type": "p",
+          "text": "Total AI investment by Chinese cloud providers is expected to slow, three sources said, and Tencent's overall spending next year is expected to fall. On November 19, Alibaba chief executive Eddie Wu told investors the company could lower its long-term target of 20 gigawatts of data-centre capacity. A day earlier, Tencent president Martin Lau said of the US rule: \"It sets everyone back in China.\""
+        },
+        {
+          "type": "p",
+          "text": "The report adds to a difficult week for Nvidia in Washington, where chief executive Jensen Huang faced hours of questioning from House lawmakers over chips reaching China. The restrictions are already being felt by Chinese AI start-ups: Reuters reported last week that Z.ai had fallen behind schedule on its next flagship model, and that Moonshot AI warned release cycles could stretch from six months to more than a year."
+        }
+      ]
     }
   ];
 })();
