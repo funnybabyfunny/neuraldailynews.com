@@ -2309,6 +2309,92 @@
           "text": "The forecast puts numbers on how the AI build-out is reshaping the chip industry: memory alone would be larger than the entire semiconductor market of a few years ago. Nikkei Asia, which reported the forecast, framed the 2027 growth as driven by AI demand. The scale of the revision also shows how quickly price increases for memory have outrun earlier expectations. WSTS updates its outlook twice a year, and its next forecast is due in spring 2027."
         }
       ]
+    },
+    /* ---- published 2026-12-02T02:05:06Z ---- */
+    {
+      "slug": "nvidia-restricted-chips-400-servers-china-alice-huang-nyt",
+      "title": "Nearly 400 servers with restricted Nvidia chips found at Chinese firms tied to Alice Huang, NYT reports",
+      "dek": "Corporate filings show H100, H200 and 28 Blackwell-equipped servers reached data centres in Inner Mongolia, Shanghai and Anhui linked to Alice Huang's family.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-02T02:05:06Z",
+      "readMins": 2,
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Alice Huang",
+        "Export controls",
+        "Blackwell",
+        "H200",
+        "Super Micro",
+        "Gigabyte"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: Report indicates Nvidia's most advanced chips ended up in hundreds of Chinese servers; Huang tells Congress company complied",
+          "url": "https://x.com/business/status/2127939593827672450"
+        },
+        {
+          "name": "The New York Times (via Honolulu Star-Advertiser): Chinese firms tied to Alice Huang obtained restricted Nvidia chips",
+          "url": "https://www.staradvertiser.com/2026/12/01/breaking-news/chinese-firms-tied-to-alice-huang-obtained-restricted-nvidia-chips/"
+        },
+        {
+          "name": "Reuters on X: Nvidia's Huang says he did not believe Alice Huang was a Chinese spy",
+          "url": "https://x.com/Reuters/status/2127915732373475674"
+        },
+        {
+          "name": "CNBC on X: Senate banking chair 'prepared to compel' Lutnick to testify on Nvidia",
+          "url": "https://x.com/CNBC/status/2127939122241159387"
+        },
+        {
+          "name": "Forbes Australia: Nvidia chips found at Chinese companies tied to Alice Huang",
+          "url": "https://www.forbes.com.au/news/innovation/nvidia-chips-found-chinese-companies-tied-alice-huang/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Three companies in China with ties to Alice Huang, the businessperson who had an affair with Nvidia chief executive Jensen Huang, obtained servers containing some of Nvidia's most advanced AI chips despite US export restrictions, The New York Times reported on Tuesday, citing a review of corporate filings."
+        },
+        {
+          "type": "h2",
+          "text": "What the filings show"
+        },
+        {
+          "type": "p",
+          "text": "According to the Times, nearly 400 servers equipped with the chips ended up at companies in Inner Mongolia, Shanghai and Anhui province that have connections to Alice Huang and her family. Most contain Nvidia's H100 and H200 chips; of those, only the H200 can legally be exported to China. Many of the filings were registered with China's central bank before President Donald Trump decided in December 2025, at Jensen Huang's urging, to allow H200 sales to China, the newspaper reported."
+        },
+        {
+          "type": "p",
+          "text": "The records also indicated that 28 of the servers were equipped with Nvidia's Blackwell processors, its most advanced widely available chips, which the United States does not authorise for export to China. The servers were made by Super Micro and Gigabyte, whose systems often pass through middlemen and distributors before reaching end users, the Times reported."
+        },
+        {
+          "type": "h2",
+          "text": "Huang questioned by lawmakers"
+        },
+        {
+          "type": "p",
+          "text": "The report landed the same day Jensen Huang sat for a closed-door interview with US lawmakers about Nvidia's compliance with export controls and how closely it tracks where its chips go. Bloomberg reported that Huang told Congress the company has \"complied with all applicable export control\" rules. Reuters reported that Huang said he did not believe Alice Huang was a Chinese spy during their interactions. US intelligence officials have determined that Alice Huang, a former executive at Singapore-based data centre operator Megaspeed, provided information to China's Ministry of State Security, according to the Times."
+        },
+        {
+          "type": "p",
+          "text": "Separately, the chairman of the Senate Banking Committee said he was prepared to compel Commerce Secretary Howard Lutnick to testify on Nvidia after Lutnick backed out of an appearance, CNBC reported."
+        },
+        {
+          "type": "h2",
+          "text": "Background"
+        },
+        {
+          "type": "p",
+          "text": "The findings build on earlier reports, including a Bloomberg report last week that a Blackwell GB300 rack had been found at a Shanghai data centre tied to Alice Huang, and could intensify scrutiny of whether Nvidia did enough to keep its most powerful technology out of China."
+        }
+      ]
     }
   ];
 })();
