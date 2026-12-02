@@ -2674,6 +2674,99 @@
           "text": "For developers already building on GLM-5.3, the unchanged pricing means the upgrade does not add cost per token, according to the company's announcement."
         }
       ]
+    },
+    /* ---- published 2026-12-02T04:21:28Z ---- */
+    {
+      "slug": "nvidia-doj-subpoenas-chip-smuggling-probes-china-export-controls",
+      "title": "Nvidia subpoenaed by DOJ in AI chip smuggling probes to China, Bloomberg reports",
+      "dek": "US prosecutors have sent Nvidia subpoenas in recent weeks for help with criminal probes into AI chip smuggling to China, treating it as a witness, not a target.",
+      "category": "ai-policy",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-02T04:21:28Z",
+      "readMins": 2,
+      "tags": [
+        "Nvidia",
+        "Department of Justice",
+        "export controls",
+        "chip smuggling",
+        "China",
+        "Megaspeed",
+        "Howard Lutnick"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: DOJ sent subpoenas to Nvidia for help in chip smuggling probes",
+          "url": "https://x.com/business/status/2127979873910009939"
+        },
+        {
+          "name": "Bloomberg Law: DOJ Sent Nvidia Subpoenas for Help in Chip Smuggling Probes",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes"
+        },
+        {
+          "name": "Reuters via Investing.com: US DOJ sends subpoenas to Nvidia, Bloomberg News reports",
+          "url": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216"
+        },
+        {
+          "name": "US Department of Justice: Joint statement on Megaspeed investigation",
+          "url": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation"
+        },
+        {
+          "name": "CNN on X: Lutnick to appear at rescheduled Senate Banking hearing",
+          "url": "https://x.com/CNN/status/2127979826120114402"
+        },
+        {
+          "name": "CNBC on X: Mast says Huang showed 'willful blindness'",
+          "url": "https://x.com/CNBC/status/2127976123812233490"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "US authorities have sent subpoenas to Nvidia in recent weeks seeking the company's help with criminal investigations into the suspected smuggling of advanced AI chips to China, Bloomberg News reported, citing people familiar with the matter."
+        },
+        {
+          "type": "p",
+          "text": "According to the report, Nvidia is not a focus of the probes. Prosecutors instead view the chipmaker as a witness that can help them investigate and potentially charge alleged criminal violations of US export control laws. Bloomberg said some of the information demands date back months, while others were sent more recently, as the company dealt with intense scrutiny in Washington. Reuters, which carried the Bloomberg report, said the subpoenas were part of a broader ramp-up in scrutiny of chip diversion."
+        },
+        {
+          "type": "h2",
+          "text": "How it ties to the Megaspeed case"
+        },
+        {
+          "type": "p",
+          "text": "The report lands two weeks after the Justice Department and the Commerce Department issued an unusual joint statement on November 17 about their investigation into Megaspeed, a Singapore-based company. In that statement, the departments said Commerce opened an investigation into Megaspeed in 2024 over potential export control violations and requested records from Nvidia about direct or indirect sales to the company in May 2025."
+        },
+        {
+          "type": "p",
+          "text": "The statement said Nvidia put Megaspeed on its \"no sell\" list in June 2025, and that investigators from Commerce's Bureau of Industry and Security, working with Singaporean officials, carried out an on-site end-use check and interviewed chief executive Alice Huang that month. The Justice Department then took the lead in the criminal investigation, according to the statement."
+        },
+        {
+          "type": "h2",
+          "text": "Pressure on Capitol Hill"
+        },
+        {
+          "type": "p",
+          "text": "The subpoena report follows Nvidia chief executive Jensen Huang's testimony on Tuesday before leaders of two House committees. House Foreign Affairs Committee chairman Brian Mast said afterwards that Huang had shown \"willful blindness\" about US national security and the company's advanced semiconductors, CNBC reported."
+        },
+        {
+          "type": "p",
+          "text": "Separately, a White House official said Commerce Secretary Howard Lutnick will agree to appear before the Senate Banking Committee at a rescheduled hearing on Nvidia and export controls, CNN reported, after the committee's Republican chairman criticised the administration for abruptly declining to appear."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "Nvidia has not been accused of wrongdoing in the smuggling investigations, according to the Bloomberg report. The next public milestones are Lutnick's rescheduled Senate testimony and any charges prosecutors may bring in the Megaspeed case or related diversion probes. The outcome will shape how tightly Washington polices the flow of high-end AI accelerators through third countries."
+        }
+      ]
     }
   ];
 })();
