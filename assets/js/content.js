@@ -1979,6 +1979,86 @@
           "text": "The selection lands as governments, platforms and AI developers continue to debate labelling, provenance and detection tools for synthetic media, an argument that the word of the year suggests has moved well beyond specialist circles."
         }
       ]
+    },
+    /* ---- published 2026-12-02T00:04:46Z ---- */
+    {
+      "slug": "anthropic-claude-apple-watch-app-launch",
+      "title": "Anthropic launches Claude app for Apple Watch with voice chat on all plans, including Free",
+      "dek": "Claude for Apple Watch lets users talk to the chatbot from the wrist. It needs watchOS 26 and a paired iPhone running the latest Claude app.",
+      "category": "ai-tools",
+      "subcat": "Apps",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-02T00:04:46Z",
+      "readMins": 2,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Apple Watch",
+        "watchOS 26",
+        "AI wearables",
+        "Voice assistant"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Claude Help Center: Use Claude for Apple Watch",
+          "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+        },
+        {
+          "name": "TechCrunch: You can now use Claude by talking to your Apple Watch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+        },
+        {
+          "name": "MacRumors: Anthropic launches Claude app for Apple Watch",
+          "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic has released a dedicated Claude app for Apple Watch that lets people hold voice conversations with its chatbot directly from the wrist, according to the company's help center and a TechCrunch report published on Tuesday, December 1."
+        },
+        {
+          "type": "h2",
+          "text": "Who can use it"
+        },
+        {
+          "type": "p",
+          "text": "Anthropic says Claude for Apple Watch is available on every plan: Free, Pro, Max, Ultra, Team and Enterprise. On Enterprise plans it is switched off by default at launch and an owner has to enable it. The help center says it is not available in Claude for Intune or for organizations that have enabled HIPAA, use customer-managed encryption keys, are set up for FERPA, have turned off chat or block Claude Mobile."
+        },
+        {
+          "type": "p",
+          "text": "The app requires an Apple Watch running watchOS 26 or later and a paired iPhone with the latest version of Claude for iOS. According to Anthropic, the watch signs in through the iPhone automatically, and it needs the phone nearby to sign in again roughly every 14 days. Once set up, it can work without the iPhone over Wi-Fi or cellular."
+        },
+        {
+          "type": "h2",
+          "text": "How it works"
+        },
+        {
+          "type": "p",
+          "text": "Users start a new session or pick a recent chat and simply talk. The watch screen shows whether Claude is listening, thinking or talking, and settings let users change the voice, language, speed and model. When Claude wants to use a tool, such as sending a message, the watch shows an approval card with options to allow once, always allow or decline; in English, Claude may also ask out loud and accept a spoken yes or no."
+        },
+        {
+          "type": "p",
+          "text": "Claude can read the wearer's location, calendar and reminders, depending on the permissions set under Connectors in the iPhone app, which can be set to always, ask or never. Anthropic notes that in chats set to Auto, some actions can run without asking for approval."
+        },
+        {
+          "type": "h2",
+          "text": "Context"
+        },
+        {
+          "type": "p",
+          "text": "TechCrunch noted that users had long relied on third-party workarounds to reach Claude from a watch. The launch comes as AI companies push into wearables: TechCrunch pointed to Meta's Muse Charm AI pendant, which debuted this week, OpenAI's work on a ChatGPT device, and reports that Apple is developing AI wearables of its own."
+        },
+        {
+          "type": "p",
+          "text": "Anthropic has not said whether the watch app will gain features beyond voice conversations. For now, setup runs through the Watch app on a paired iPhone."
+        }
+      ]
     }
   ];
 })();
