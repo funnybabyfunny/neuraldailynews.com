@@ -2225,6 +2225,90 @@
           "text": "Specialised cyber models are a sensitive category for frontier labs because the same capabilities that help defenders find flaws could help attackers exploit them, which is why OpenAI is limiting GPT-6.2 Cyber to eligible customers at first. OpenAI did not publish benchmark figures for the new model in its announcement."
         }
       ]
+    },
+    /* ---- published 2026-12-02T01:23:27Z ---- */
+    {
+      "slug": "wsts-forecast-chip-market-2-6-trillion-2027-ai-memory",
+      "title": "WSTS forecasts chip market to grow 44% to $2.6 trillion in 2027 on AI demand after doubling in 2026",
+      "dek": "WSTS now expects global semiconductor sales to jump 127% to $1.8 trillion in 2026, led by AI-driven memory demand, then rise another 44% in 2027.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-02T01:23:27Z",
+      "readMins": 2,
+      "tags": [
+        "WSTS",
+        "Semiconductors",
+        "Memory chips",
+        "AI infrastructure",
+        "High-bandwidth memory",
+        "Chip market forecast"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Nikkei Asia on X: Global chip market to grow 44% to $2.6tn next year on AI demand: WSTS",
+          "url": "https://x.com/NikkeiAsia/status/2127926853553860851"
+        },
+        {
+          "name": "WSTS: Global Semiconductor Market More Than Doubles to $1.8T in 2026, Projected to Reach $2.6T in 2027",
+          "url": "https://www.wsts.org/76/Global-Semiconductor-Market-More-Than-Doubles-to-18T-in-2026-Projected-to-Reach-26T-in-2027"
+        },
+        {
+          "name": "WSTS Autumn 2026 forecast release (PDF)",
+          "url": "https://www.wsts.org/esraCMS/extension/media/f/WST/7884/WSTS-Autumn-FC-Release-2026-12-01-draft.pdf"
+        },
+        {
+          "name": "Nikkei Asia: Global chip market to grow 44% to $2.6tn next year on AI demand",
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/global-chip-market-to-grow-44-to-2.6tn-next-year-on-ai-demand-wsts"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "The global semiconductor market is on track to more than double this year and to grow by another 44 percent in 2027, reaching about $2.6 trillion, as spending on artificial intelligence infrastructure drives demand for memory and logic chips, according to the Autumn 2026 forecast from World Semiconductor Trade Statistics (WSTS). The industry body published the forecast on December 1."
+        },
+        {
+          "type": "h2",
+          "text": "2026: a 127 percent jump"
+        },
+        {
+          "type": "p",
+          "text": "WSTS now projects the market will grow by 127 percent in 2026 to $1.8 trillion, following exceptionally strong results in the first three quarters of the year. That is an upward revision of about $292 billion, or 37 percentage points of annual growth, compared with its Spring 2026 forecast."
+        },
+        {
+          "type": "p",
+          "text": "Memory is the main driver. WSTS expects the segment to grow by about 345 percent year on year and to pass $1 trillion in annual sales for the first time, reflecting strong demand for high-bandwidth and high-capacity memory for AI infrastructure as well as significant increases in average selling prices. Logic, which includes AI accelerators, is forecast to grow 55 percent to $464 billion."
+        },
+        {
+          "type": "p",
+          "text": "All major regions are expected to grow strongly in 2026, with the Americas leading at 160 percent, followed by Asia Pacific at 120 percent, Europe at 85 percent and Japan at 54 percent, according to the release."
+        },
+        {
+          "type": "h2",
+          "text": "2027: memory past $1.5 trillion"
+        },
+        {
+          "type": "p",
+          "text": "For 2027, WSTS forecasts growth of 44.1 percent to roughly $2.6 trillion. Memory is projected to rise 50 percent to more than $1.5 trillion, and logic 49 percent to approach $700 billion. The organization cited continued investment in AI infrastructure, the integration of AI capabilities into end devices, the deployment of advanced computing systems and demand for high-performance chips."
+        },
+        {
+          "type": "p",
+          "text": "Other product categories are also expected to grow, led by micro at 33 percent, then analog at 12 percent, discrete semiconductors at 11 percent, optoelectronics at 9 percent and sensors at 7 percent."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The forecast puts numbers on how the AI build-out is reshaping the chip industry: memory alone would be larger than the entire semiconductor market of a few years ago. Nikkei Asia, which reported the forecast, framed the 2027 growth as driven by AI demand. The scale of the revision also shows how quickly price increases for memory have outrun earlier expectations. WSTS updates its outlook twice a year, and its next forecast is due in spring 2027."
+        }
+      ]
     }
   ];
 })();
