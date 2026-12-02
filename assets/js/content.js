@@ -3225,6 +3225,99 @@
           "text": "The episode also adds to a run of AI-assisted mathematics claims that have sharpened questions about whether models can find weaknesses in the hard problems encryption depends on. For now, Anthropic's own assessment is that current lattice standards remain safe at deployed key sizes. Security teams will watch the cryptography community's review of the papers."
         }
       ]
+    },
+    /* ---- published 2026-12-02T07:27:59Z ---- */
+    {
+      "slug": "clay-institute-riemann-hypothesis-prize-ai-claude-levent-alpoge-undecided",
+      "title": "Clay Institute undecided on $1m Riemann hypothesis prize for AI-assisted proof by Anthropic's Levent Alpöge",
+      "dek": "Clay Mathematics Institute president Martin Bridson told the BBC its prize rules were drawn up in a pre-AI era and it has not decided how to handle a Claude-assisted claim.",
+      "category": "ai-policy",
+      "subcat": "Research",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "OXFORD",
+      "dateISO": "2026-12-02T07:27:59Z",
+      "readMins": 3,
+      "tags": [
+        "Clay Mathematics Institute",
+        "Riemann hypothesis",
+        "Millennium Prize",
+        "Anthropic",
+        "Claude",
+        "Levent Alpöge",
+        "Martin Bridson"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "BBC News on X: Institute unsure AI-assisted mathematician can claim $1m prize",
+          "url": "https://x.com/BBCNews/status/2128027436524683376"
+        },
+        {
+          "name": "BBC News: Institute unsure AI-assisted mathematician can claim $1m prize",
+          "url": "https://t.co/awD87NRyaX"
+        },
+        {
+          "name": "Clay Mathematics Institute: Rules for the Millennium Prize Problems",
+          "url": "https://www.claymath.org/millennium-problems/rules/"
+        },
+        {
+          "name": "BBC News: Anthropic worker says he may have cracked the Riemann hypothesis (Nov 20)",
+          "url": "https://www.bbc.com/news/articles/c6pqr2g7w059o"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "The Clay Mathematics Institute has not decided whether it can award its $1m Millennium Prize for the Riemann hypothesis to a mathematician who relied heavily on Anthropic's Claude to produce a claimed proof, the institute's president told BBC News on Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "\"The conversations are ongoing. We haven't decided,\" Prof Martin Bridson said, describing the situation as unprecedented. \"The rules of the prize were drawn up in a pre-AI era,\" he added, calling recent AI progress in mathematics a \"new epoch\"."
+        },
+        {
+          "type": "h2",
+          "text": "The claim"
+        },
+        {
+          "type": "p",
+          "text": "In November, Levent Alpöge, a mathematician who works for Anthropic, announced that he had used an unreleased version of Claude to work out the Riemann hypothesis, the BBC reported. The problem, which concerns the hidden patterns in how prime numbers are distributed, has stood for more than 160 years and was named one of the institute's seven Millennium Prize Problems in 2000, each carrying a $1m reward."
+        },
+        {
+          "type": "p",
+          "text": "Alpöge has been open about the model's role, saying publicly that Claude often \"outpaced\" him during the research and left him \"in awe\", according to the BBC."
+        },
+        {
+          "type": "p",
+          "text": "The BBC said the institute faces the question of who should receive the prize once formal verification is complete. Under the published Millennium Prize rules, the institute does not accept direct submissions. A proposed solution must first appear in a qualifying refereed publication, survive at least two years of scrutiny, and achieve general acceptance in the global mathematics community before it is considered. The rules allow a prize to go to one person, be divided among several solvers, or not be awarded at all, but they say nothing about AI systems."
+        },
+        {
+          "type": "h2",
+          "text": "Mixed feelings among mathematicians"
+        },
+        {
+          "type": "p",
+          "text": "Prof James Maynard of Oxford University, a Fields Medal winner, told the BBC he was \"super excited\" to hear the problem had been solved, but found it \"slightly unsatisfying\" that it was \"a proof by AI\" that, in his view, no human yet fully understands."
+        },
+        {
+          "type": "p",
+          "text": "Bridson said the implications go well beyond the discipline. \"In some sense mathematics is the canary in the coal mine here,\" he told the BBC. \"AI's capabilities should not be underestimated.\" He said he shared concerns about AI safety and alignment: \"This is an enormous power.\""
+        },
+        {
+          "type": "h2",
+          "text": "Part of a wider run of AI maths claims"
+        },
+        {
+          "type": "p",
+          "text": "The Riemann claim is one of two Millennium Problems AI labs say they have cracked this year. OpenAI announced in September that it had potentially solved the Navier-Stokes problem, but that claim met a more hostile reception, with accusations that it drew more heavily on others' work than acknowledged, the BBC reported. It noted that the Navier-Stokes solution has not been verified by humans with the same confidence as the Riemann work."
+        },
+        {
+          "type": "p",
+          "text": "The question of credit is now practical rather than philosophical. Whatever the institute decides will likely set a precedent for how scientific prizes treat discoveries in which an AI system did much of the work."
+        }
+      ]
     }
   ];
 })();
