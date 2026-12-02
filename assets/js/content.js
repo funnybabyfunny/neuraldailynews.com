@@ -2946,6 +2946,99 @@
           "text": "The report adds to a difficult week for Nvidia in Washington, where chief executive Jensen Huang faced hours of questioning from House lawmakers over chips reaching China. The restrictions are already being felt by Chinese AI start-ups: Reuters reported last week that Z.ai had fallen behind schedule on its next flagship model, and that Moonshot AI warned release cycles could stretch from six months to more than a year."
         }
       ]
+    },
+    /* ---- published 2026-12-02T06:16:14Z ---- */
+    {
+      "slug": "google-deepmind-cellgemma-open-model-cell-response-cancer-drug-discovery",
+      "title": "Google DeepMind releases CellGemma, an open model that predicts how cancer cells respond to drugs",
+      "dek": "CellGemma, built on Gemma 4 E4B and trained on 564 million cell states, helped researchers find drugs that let CAR T cells kill resistant thyroid cancer cells in the lab.",
+      "category": "machine-learning",
+      "subcat": "Open models",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "LONDON",
+      "dateISO": "2026-12-02T06:16:14Z",
+      "readMins": 3,
+      "tags": [
+        "Google DeepMind",
+        "CellGemma",
+        "Gemma 4",
+        "Cancer research",
+        "CAR T",
+        "Drug discovery",
+        "Hugging Face"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Google: CellGemma: Predicting cell responses to help accelerate cancer research (Dec 1, 2026)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        },
+        {
+          "name": "Google DeepMind: CellGemma model page",
+          "url": "https://deepmind.google/models/gemma/cellgemma/"
+        },
+        {
+          "name": "Hugging Face: google/cellgemma-e4b model card",
+          "url": "https://huggingface.co/google/cellgemma-e4b"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Google DeepMind has released CellGemma, an open foundation model that predicts how human cells change their gene activity in response to drugs, immune signals and genetic edits, the company said in a blog post dated December 1. The lab described it as a tool to let researchers screen thousands of drugs and gene targets virtually before taking the most promising candidates to the bench."
+        },
+        {
+          "type": "p",
+          "text": "The model is published under the Apache 2.0 licence, with weights on Hugging Face and access through Google Colab and Google AI Studio, according to the announcement. Google DeepMind said it is also seeking a small number of research teams as collaboration partners."
+        },
+        {
+          "type": "h2",
+          "text": "A small model aimed at single-GPU labs"
+        },
+        {
+          "type": "p",
+          "text": "CellGemma is built on the Gemma 4 E4B architecture and was trained on more than 564 million cell states, the post said. Google DeepMind stressed its small footprint: it is designed to run large virtual screens on a single modern workstation GPU rather than on cloud clusters, so labs can work locally and privately."
+        },
+        {
+          "type": "p",
+          "text": "The model covers four kinds of intervention: small-molecule drugs, cytokines (immune signalling proteins), CRISPR genetic perturbations, and real-world treatments drawn from patient tumour datasets. It can also model combinations of genetic changes to estimate how they interact."
+        },
+        {
+          "type": "p",
+          "text": "Three design choices drive the results, according to the company. CellGemma has nearly 20,000 dedicated tokens so that each human gene is a single unit, letting it represent any cell as a \"cell sentence\" of its active genes. It pairs those sentences with biological context such as a drug's molecular structure or a target's protein network. And instead of predicting every gene, it outputs only the genes that move up or down relative to the expected average response."
+        },
+        {
+          "type": "p",
+          "text": "Google DeepMind said the model, at one-sixth the size of its 27-billion-parameter predecessor from last year, captures nearly 50% more true biological signal than a simple statistical average, and was the only model in its study to beat the population average on all 32 benchmark evaluations."
+        },
+        {
+          "type": "h2",
+          "text": "Lab test with CAR T immunotherapy"
+        },
+        {
+          "type": "p",
+          "text": "The company and its academic partners tested the model on an oncology problem: whether tumour cells with little or none of the GPNMB antigen could be made vulnerable to CAR T cells that target it. CellGemma ran more than a million virtual simulations across a genome-wide screen of nearly 20,000 genes and a chemical screen of 15,000 drugs to rank compounds likely to raise GPNMB levels."
+        },
+        {
+          "type": "p",
+          "text": "In thyroid cancer cell lines with low or undetectable GPNMB, several of the prioritised drugs increased the protein's expression, the post said. Pretreating the tumour cells with those drugs before exposing them to human GPNMB CAR T cells eliminated the cancer cells, while the CAR T cells alone could not."
+        },
+        {
+          "type": "p",
+          "text": "Google DeepMind called this a laboratory proof of concept showing how CellGemma could support disease-modelling research and help identify new treatment pathways. The experiments described were carried out in cancer cell lines, not in patients."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "A scientific preprint, \"Predicting Transcriptional Responses to Diverse Perturbations with CellGemma\", accompanies the release. The open weights put the model in reach of academic groups and pharmaceutical computational biologists, and independent replication of the benchmark and lab claims will be the next test."
+        }
+      ]
     }
   ];
 })();
