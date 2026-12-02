@@ -2767,6 +2767,99 @@
           "text": "Nvidia has not been accused of wrongdoing in the smuggling investigations, according to the Bloomberg report. The next public milestones are Lutnick's rescheduled Senate testimony and any charges prosecutors may bring in the Megaspeed case or related diversion probes. The outcome will shape how tightly Washington polices the flow of high-end AI accelerators through third countries."
         }
       ]
+    },
+    /* ---- published 2026-12-02T05:15:52Z ---- */
+    {
+      "slug": "jensen-huang-admits-nvidia-chips-diverted-china-under-oath-meeks",
+      "title": "Jensen Huang admits under oath some Nvidia AI chips were diverted to China, Rep. Meeks says",
+      "dek": "Nvidia's CEO told House lawmakers some of its AI chips reached China, reversing years of denials, according to Rep. Gregory Meeks and Bloomberg.",
+      "category": "ai-policy",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-02T05:15:52Z",
+      "readMins": 2,
+      "tags": [
+        "Jensen Huang",
+        "Nvidia",
+        "Gregory Meeks",
+        "Brian Mast",
+        "export controls",
+        "China",
+        "AI chips"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg via Moneycontrol: Jensen Huang says Nvidia chips were diverted to China, reversing denials",
+          "url": "https://www.moneycontrol.com/world/jensen-huang-says-nvidia-chips-were-diverted-to-china-reversing-denials-article-14093540.html"
+        },
+        {
+          "name": "Business Standard: Nvidia CEO Huang acknowledges chip diversion to China during US testimony",
+          "url": "https://www.business-standard.com/world-news/nvidia-ceo-huang-acknowledges-chip-diversion-to-china-during-us-testimony-126120200188_1.html"
+        },
+        {
+          "name": "AP: Nvidia's Jensen Huang wraps marathon interview, but leaves lawmakers frustrated",
+          "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e"
+        },
+        {
+          "name": "Bloomberg video: Nvidia chips went to China, US lawmakers say",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/huang-accused-of-willfull-blindness-by-us-lawmakers-video"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Nvidia chief executive Jensen Huang acknowledged under oath that some of the company's AI chips had been diverted into China, according to Representative Gregory Meeks, the top Democrat on the House Foreign Affairs Committee. Bloomberg News described the statement as a reversal of years of denials that US export curbs on the chips had been breached."
+        },
+        {
+          "type": "p",
+          "text": "\"Mr. Huang admitted under oath that he now agrees that some NVIDIA chips had been diverted to China, which was not the case when he made prior statements denying diversion,\" Meeks said in a statement after Tuesday's closed-door session, which Bloomberg said lasted more than 11 hours."
+        },
+        {
+          "type": "p",
+          "text": "Business Standard, citing an Economic Times report, noted that Huang did not specify whether all the chips in question were made by Nvidia. Nvidia had not publicly commented on Meeks's characterisation at the time of writing."
+        },
+        {
+          "type": "h2",
+          "text": "Other claims from the session"
+        },
+        {
+          "type": "p",
+          "text": "Meeks said Huang also told lawmakers that he had left devices around Alice Huang, the former senior Megaspeed executive at the centre of allegations linking the Nvidia chief to Chinese intelligence. In a prepared statement before the questioning, Huang said he did not believe she was a Chinese intelligence asset during their interactions."
+        },
+        {
+          "type": "p",
+          "text": "Meeks further said Huang told the committee that the administration had solicited donations from Nvidia for the White House ballroom, which the company made shortly before H200 sales to China were allowed, and that Huang regularly deletes his text messages. Meeks said Huang committed to preserving messages with the president and senior officials from now on."
+        },
+        {
+          "type": "p",
+          "text": "Committee chairman Brian Mast, a Republican, said Huang had shown \"willful blindness\" toward national security concerns, Bloomberg reported."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Nvidia's AI accelerators have been under US export controls since 2022. Huang has been the industry's loudest critic of those curbs and had repeatedly dismissed concerns about smuggling. In May 2025, asked whether AI servers could be carried into China illicitly, he said: \"The Grace Blackwell system is nearly two tons, and so you're not going to be putting that in your pocket or your backpack anytime soon.\""
+        },
+        {
+          "type": "p",
+          "text": "The acknowledgement comes as federal prosecutors step up chip-smuggling investigations. Bloomberg reported this week that the Justice Department has sent Nvidia subpoenas seeking help with criminal probes, treating the company as a witness rather than a target."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "Lawmakers from both parties left the session saying many questions remained. Commerce Secretary Howard Lutnick is expected to appear at a rescheduled Senate Banking Committee hearing on Nvidia and export controls, according to a White House official quoted by CNN."
+        }
+      ]
     }
   ];
 })();
