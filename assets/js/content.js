@@ -3318,6 +3318,115 @@
           "text": "The question of credit is now practical rather than philosophical. Whatever the institute decides will likely set a precedent for how scientific prizes treat discoveries in which an AI system did much of the work."
         }
       ]
+    },
+    /* ---- published 2026-12-02T09:16:34Z ---- */
+    {
+      "slug": "cari-heart-ai-heart-attack-prediction-nhs-nice-approval-caristo",
+      "title": "CaRi-Heart: Oxford AI tool that predicts heart attacks a decade ahead approved for NHS use by NICE",
+      "dek": "NICE has recommended Caristo Diagnostics' CaRi-Heart, an AI that reads routine cardiac CT scans for hidden artery inflammation, for NHS-funded use in England.",
+      "category": "machine-learning",
+      "subcat": "Medical AI",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "OXFORD",
+      "dateISO": "2026-12-02T09:16:34Z",
+      "readMins": 3,
+      "tags": [
+        "CaRi-Heart",
+        "Caristo Diagnostics",
+        "NICE",
+        "NHS",
+        "University of Oxford",
+        "British Heart Foundation",
+        "AI in healthcare"
+      ],
+      "imageUrl": "assets/img/news/cari-heart-ai-heart-attack-prediction-nhs-nice-approval-caristo.jpg",
+      "imageAlt": "Exterior of the John Radcliffe Hospital in Oxford",
+      "imageCaption": "File photo: The John Radcliffe Hospital in Oxford, one of the NHS sites that piloted CaRi-Heart.",
+      "imageCredit": "Steve Daniels via Wikimedia Commons (CC BY-SA 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Sky News on X: AI tool that can detect heart attack a decade in advance approved for NHS use",
+          "url": "https://x.com/SkyNews/status/2128054680089403615"
+        },
+        {
+          "name": "NICE: CaRi-Heart for predicting cardiac risk (HTG788), recommendations",
+          "url": "https://www.nice.org.uk/guidance/htg788/chapter/1-Recommendations"
+        },
+        {
+          "name": "BBC News: AI heart attack predictor approved for NHS use",
+          "url": "https://www.bbc.co.uk/news/articles/cmpw4k8ve8z8o"
+        },
+        {
+          "name": "Caristo Diagnostics: Caristo wins NICE backing (PR Newswire)",
+          "url": "https://www.prnewswire.com/news-releases/caristo-wins-nice-backing-to-uncover-hidden-heart-risk-across-the-uk-302954608.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "An artificial intelligence tool designed to predict heart attacks up to a decade before they happen has been approved for use in the NHS. England's health technology regulator, the National Institute for Health and Care Excellence (NICE), published guidance on December 2 recommending CaRi-Heart, software developed by University of Oxford spin-out Caristo Diagnostics."
+        },
+        {
+          "type": "p",
+          "text": "Sky News and the BBC reported the decision on Wednesday. According to the BBC, the tool can now be offered to patients in England who have chest pain and go on to have a cardiac CT scan."
+        },
+        {
+          "type": "h2",
+          "text": "How CaRi-Heart works"
+        },
+        {
+          "type": "p",
+          "text": "CaRi-Heart analyses CT coronary angiography (CTCA) images that patients are already having. Rather than looking only for narrowed or blocked arteries, its AI examines the fat surrounding the coronary arteries to detect inflammation, which is linked to a higher risk of heart attack and heart failure, NICE said. Caristo says the software turns this into an inflammation measure it calls FAI-Score and calculates a person's 10-year risk of cardiovascular death."
+        },
+        {
+          "type": "p",
+          "text": "That matters because, according to the BBC, around 80% of cardiac CT scans show no significant narrowing, yet about 3% of that group each year go on to have a heart attack, develop heart failure or die from heart problems. In an Oxford-led analysis of 19,110 patients published in JAMA Cardiology in November, cited by Caristo, patients with no visible plaque but very high inflammation had more than ten times the risk of cardiovascular death of those with low inflammation."
+        },
+        {
+          "type": "h2",
+          "text": "What NICE approved"
+        },
+        {
+          "type": "p",
+          "text": "NICE's guidance (HTG788) splits patients into two groups. Where a CTCA shows no obstructive coronary artery disease, CaRi-Heart can be used routinely across the NHS and paid for from core NHS funding, because NICE found enough evidence that it likely provides benefits and value for money. Where obstructive disease is present, it can be used during a three-year evidence-generation period, with Caristo responsible for collecting the data."
+        },
+        {
+          "type": "p",
+          "text": "NICE stressed that the tool does not replace standard CTCA reporting or existing risk assessment, and that a low CaRi-Heart score should not be used to reduce or stop preventive treatment that is otherwise indicated. Use also depends on approval under NHS England's Digital Technology Assessment Criteria."
+        },
+        {
+          "type": "h2",
+          "text": "Projected impact"
+        },
+        {
+          "type": "p",
+          "text": "University of Oxford data reported by the BBC suggests that for every 5,000 people whose scans are analysed with CaRi-Heart there could be 129 fewer cardiac deaths, 96 fewer heart attacks, 22 fewer strokes and 68 fewer cases of heart failure. Across the roughly 300,000 cardiac CT scans performed in England each year, that could mean 7,740 fewer cardiac deaths, the BBC reported."
+        },
+        {
+          "type": "p",
+          "text": "Caristo said that in an NHS-funded pilot of more than 2,000 patients at five trusts, doctors changed their treatment recommendations for over half of patients after seeing CaRi-Heart results. The pilot ran in Oxford, Milton Keynes, Leicester, Liverpool and Wolverhampton."
+        },
+        {
+          "type": "h2",
+          "text": "Reactions"
+        },
+        {
+          "type": "p",
+          "text": "\"It's a great honour to have your technology... come back to the NHS to benefit the very patients who contributed to its development,\" the tool's inventor, Charalambos Antoniades, professor of cardiovascular medicine at the University of Oxford, told the BBC. Dr Nik Sabharwal, a consultant cardiologist at Oxford's John Radcliffe Hospital, told the broadcaster: \"This is very much assisting us to help patients, not AI telling us what to do.\""
+        },
+        {
+          "type": "p",
+          "text": "Caristo chief executive Steve Deitsch said: \"We want far fewer people to discover they were at risk only after a heart attack.\" The British Heart Foundation and the National Institute for Health and Care Research funded the underlying research. Caristo said the NICE decision follows CaRi-Heart's recent FDA authorisation and US commercial launch."
+        },
+        {
+          "type": "p",
+          "text": "NICE will review the evidence from the obstructive-disease group at the end of the three-year period before deciding whether to recommend routine adoption for those patients."
+        }
+      ]
     }
   ];
 })();
