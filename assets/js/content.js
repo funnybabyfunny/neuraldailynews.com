@@ -4304,6 +4304,95 @@
           "text": "The results have not been independently replicated. MiniMax open-sourced the MiniMax Code command-line tool in September, Pandaily reported, and says the mechanisms in the report are already live in the product."
         }
       ]
+    },
+    /* ---- published 2026-12-09T10:45:03Z ---- */
+    {
+      "slug": "openai-funds-axios-local-expansion-14-new-markets",
+      "title": "OpenAI funds Axios Local expansion to 14 new US markets, including state capitals",
+      "dek": "OpenAI is underwriting Axios Local launches in 14 more US cities, including Sacramento and Albany. That takes the network to 57 markets and adds more than 20 reporting jobs.",
+      "category": "ai-business",
+      "subcat": "Partnerships",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "NEW YORK",
+      "dateISO": "2026-12-09T10:45:03Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "Axios",
+        "Axios Local",
+        "ChatGPT",
+        "local news",
+        "Chris Lehane",
+        "AI and journalism"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Axios on X: OpenAI funds Axios Local expansion to 14 new markets",
+          "url": "https://x.com/axios/status/2130613730299765140"
+        },
+        {
+          "name": "Axios: OpenAI funds Axios Local expansion to 14 new markets",
+          "url": "https://www.axios.com/2026/12/09/openai-axios-local-expansion-14-new-markets"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI is paying for Axios to open newsrooms in 14 more US cities as part of a wider partnership between the two companies, Axios reported on Wednesday. Executives at both companies confirmed the deal to the outlet, which says it will create more than 20 reporting jobs."
+        },
+        {
+          "type": "h2",
+          "text": "Where Axios Local is expanding"
+        },
+        {
+          "type": "p",
+          "text": "The new markets will launch next year. They mix state capitals and suburban communities: Albany, New York; Fort Worth, Texas; Glendale, Arizona; Harrisburg, Pennsylvania; Lansing, Michigan; Madison, Wisconsin; Milwaukee, Wisconsin; Montgomery, Alabama; Oklahoma City, Oklahoma; Orlando, Florida; Peoria, Arizona; Sacramento, California; Tallahassee, Florida; and Tucson, Arizona."
+        },
+        {
+          "type": "p",
+          "text": "Axios said the expansion brings its local network to 57 markets, 23 of them state capitals. According to Axios, it consulted OpenAI on the list of cities, but Liz Alesse, vice president and general manager of Axios Local, said the news outlet made the final choice."
+        },
+        {
+          "type": "h2",
+          "text": "How the money works"
+        },
+        {
+          "type": "p",
+          "text": "Under the arrangement, OpenAI provides upfront investment to launch each market, and Axios must then make each one a sustainable business. Axios said it keeps full editorial control over what its reporters cover."
+        },
+        {
+          "type": "p",
+          "text": "Counting this deal, OpenAI money will have helped Axios expand into 27 markets and supported more than 32 new reporting jobs over three years, Axios reported. The partnership began in 2025, when OpenAI underwrote Axios Local launches in four cities as part of a content-sharing and technology agreement. It grew in 2026 to cover nine more communities."
+        },
+        {
+          "type": "h2",
+          "text": "AI tools inside the newsroom"
+        },
+        {
+          "type": "p",
+          "text": "Axios said the new deal builds on earlier work toward what it calls a \"Local Super System\", a set of tools meant to help it open in more cities faster. Examples include a \"national-to-local\" agent that finds national Axios stories that may matter to local readers, and a tool that uses ChatGPT to compile local event listings for reporters."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI chief global affairs officer Chris Lehane told Axios how the company would judge success: \"did readers in a community learn something they might not otherwise have; was the community better equipped to discuss, debate and make decisions relevant to their lives; and can Axios keep those reporters on the beat keeping democratic institutions on their toes.\""
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The deal comes as local journalism keeps shrinking. Axios, citing data from Northwestern University's Medill School of Journalism, said 170 local newspapers closed or merged in the past year. AI developers including OpenAI also face copyright claims from news publishers, some of them struggling local papers. Lehane told Axios he has \"zero doubt\" its journalists will hold the company to account."
+        },
+        {
+          "type": "p",
+          "text": "Axios Local launched in 2021 and has more than 2 million free email subscribers, according to the outlet. Alesse said the business is still in growth and investment mode, though its most mature markets are profitable. The 14 new newsrooms are due to open over the coming year."
+        }
+      ]
     }
   ];
 })();
