@@ -4207,6 +4207,103 @@
           "text": "Woolworths has given no time frame for restoring its online services, according to ABC News live coverage. The government is holding daily meetings with the supermarket sector, and Burke urged Australians to use stronger passwords and install security updates."
         }
       ]
+    },
+    /* ---- published 2026-12-09T09:36:51Z ---- */
+    {
+      "slug": "minimax-code-technical-report-57-percent-fewer-tokens-claude-code-harness",
+      "title": "MiniMax Code uses 57% fewer tokens than Claude Code at near-equal score, MiniMax report says",
+      "dek": "A MiniMax technical report ran its M4 model through eight agent harnesses on 230 tasks. MiniMax Code nearly matched Claude Code's score on far fewer tokens.",
+      "category": "ai-tools",
+      "subcat": "Agents",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SHANGHAI",
+      "dateISO": "2026-12-09T09:36:51Z",
+      "readMins": 3,
+      "tags": [
+        "MiniMax",
+        "MiniMax Code",
+        "Claude Code",
+        "AI coding agents",
+        "Agent harness",
+        "MiniMax M4",
+        "Token efficiency"
+      ],
+      "imageUrl": "assets/img/news/minimax-code-technical-report-57-percent-fewer-tokens-claude-code-harness.jpg",
+      "imageAlt": "Chart from MiniMax comparing token use and scores of coding agent harnesses",
+      "imageCaption": "MiniMax's chart comparing MiniMax Code with other agent harnesses.",
+      "imageCredit": "Chart: MiniMax via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "MiniMax on X: MiniMax Code uses 57% fewer raw tokens than Claude Code",
+          "url": "https://x.com/MiniMax_AI/status/2130561610251149464"
+        },
+        {
+          "name": "MiniMax on X: how token usage was cut, with benchmark results",
+          "url": "https://x.com/MiniMax_AI/status/2130562277208420363"
+        },
+        {
+          "name": "MiniMax-AI/minimax-code repository on GitHub",
+          "url": "https://github.com/MiniMax-AI/minimax-code"
+        },
+        {
+          "name": "Pandaily: MiniMax releases MiniMax Code technical report comparing eight agent harnesses",
+          "url": "https://pandaily.com/minimax-code-technical-report-harness-efficiency"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Chinese AI company MiniMax has published a technical report on MiniMax Code, its open-source coding agent. The report says the tool came within a fraction of a point of Anthropic's Claude Code on a 230-task benchmark while using 57 percent fewer tokens. All of the figures come from MiniMax's own tests."
+        },
+        {
+          "type": "p",
+          "text": "\"MiniMax Code uses 57% fewer raw tokens than Claude Code, within 0.6 benchmark points,\" the company said in a post on X on Wednesday. The report, titled \"MiniMax Code: Harness Engineering for Agent Efficiency\", was added in English and Chinese to the MIT-licensed MiniMax-AI/minimax-code repository on GitHub on December 8, Pandaily reported."
+        },
+        {
+          "type": "h2",
+          "text": "Same model, eight harnesses"
+        },
+        {
+          "type": "p",
+          "text": "The study looks at the agent harness, the software layer around a model that manages context, calls tools and organises a task. MiniMax ran the same checkpoint of its M4 model through eight harnesses on 230 tasks drawn from public suites. The tasks covered software engineering, terminal operations, computer and browser use and deep web search, and each harness used its default settings, according to Pandaily's account of the report."
+        },
+        {
+          "type": "p",
+          "text": "Claude Code scored highest at 58.18 percent, followed by oh-my-pi at 57.64 percent and MiniMax Code at 57.59 percent. MiniMax says the 0.59-point gap to Claude Code is not statistically significant. MiniMax Code used 20.68 million candidate tokens per task against 48.23 million for Claude Code. Its weighted cost, which discounts cached tokens, was 55.1 percent lower, at 5.01 million versus 11.16 million per task, Pandaily reported."
+        },
+        {
+          "type": "h2",
+          "text": "How it saves tokens"
+        },
+        {
+          "type": "p",
+          "text": "According to the company, the savings come from changing how the agent finds tools and handles browser context. The changes include BM25 search over tool names, descriptions and parameters, loading tool schemas only when needed, keeping prompt prefixes stable so caches can be reused, batching browser actions into a single turn, and trimming page snapshots to one line per actionable element."
+        },
+        {
+          "type": "p",
+          "text": "MiniMax said the changes cut tokens by 40 percent on WebArena Verified while scores rose from 81.0 to 82.9 across 210 tasks. In a 162-tool evaluation, it said tool search lowered estimated weighted token cost by 43.8 percent and lifted the pass rate from 88.5 percent to 93.0 percent. In one browser-use experiment, model requests fell from 132 to 26 and tokens from 15.9 million to 1.43 million, according to Pandaily."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Agentic coding tools can burn through large numbers of tokens on long tasks, so cost per task has become a key point of competition alongside raw benchmark scores. MiniMax frames efficiency in three layers: tokens, developer attention and reusable workflows such as skills, plugins and Mini Apps."
+        },
+        {
+          "type": "p",
+          "text": "The report also tested how models can split work. On parallel tasks, MiniMax says pairing M4 as a planner and reviewer with a lighter Flash model doing the steps gives better cost-performance. On tightly linked tasks, M4 working alone did better, the company said."
+        },
+        {
+          "type": "p",
+          "text": "The results have not been independently replicated. MiniMax open-sourced the MiniMax Code command-line tool in September, Pandaily reported, and says the mechanisms in the report are already live in the product."
+        }
+      ]
     }
   ];
 })();
