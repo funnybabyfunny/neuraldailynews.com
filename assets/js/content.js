@@ -3622,6 +3622,107 @@
           "text": "Google said it plans to share more work from its creative partners in the coming months."
         }
       ]
+    },
+    /* ---- published 2026-12-09T03:12:36Z ---- */
+    {
+      "slug": "microsoft-brad-smith-ai-safety-cant-wait-legal-limits-frontier-models",
+      "title": "Microsoft's Brad Smith urges legal limits on dangerous AI, government testing of frontier models",
+      "dek": "Microsoft president Brad Smith called for mandatory government testing of frontier AI models and a US AI safety law in the first half of 2027.",
+      "category": "ai-policy",
+      "subcat": "Policy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-09T03:12:36Z",
+      "readMins": 3,
+      "tags": [
+        "Microsoft",
+        "Brad Smith",
+        "AI safety",
+        "AI regulation",
+        "Congress",
+        "Frontier models",
+        "Encryption"
+      ],
+      "imageUrl": "assets/img/news/microsoft-brad-smith-ai-safety-cant-wait-legal-limits-frontier-models.jpg",
+      "imageAlt": "Microsoft president Brad Smith speaking at a conference",
+      "imageCaption": "File photo: Microsoft president Brad Smith speaking at the Personal Democracy Forum in 2014.",
+      "imageCredit": "dsearls via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Microsoft Blog (Brad Smith): AI safety can't wait—We need bold action now to protect the public",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        },
+        {
+          "name": "NBC News: Microsoft president calls for regulating AI like nuclear technology",
+          "url": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498"
+        },
+        {
+          "name": "NBC News on X: Microsoft president warns on advancing AI",
+          "url": "https://x.com/NBCNews/status/2130497734767415432"
+        },
+        {
+          "name": "The Washington Post: Some AI may be too dangerous for private firms to possess, Microsoft says",
+          "url": "https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Microsoft president and vice chair Brad Smith has called on governments to put the most dangerous AI capabilities off-limits to private companies, and urged the US Congress to pass comprehensive, bipartisan AI safety legislation in the first half of 2027."
+        },
+        {
+          "type": "p",
+          "text": "The proposals came in a post on the official Microsoft Blog on 8 December titled \"AI safety can't wait—We need bold action now to protect the public\". Smith said Microsoft was publishing a white paper and convening leaders in Washington, D.C., with the aim of supporting recent steps by the US administration and encouraging more international cooperation."
+        },
+        {
+          "type": "h2",
+          "text": "Five proposals"
+        },
+        {
+          "type": "p",
+          "text": "Smith set out five steps: legal limits on the development and use of the most dangerous AI capabilities; safety regulation for advanced frontier models, including government evaluations; mobilising the wider tech ecosystem against misuse, including requiring cloud providers to know the customers accessing AI models; building resilience and incident-response capabilities; and stronger international collaboration."
+        },
+        {
+          "type": "p",
+          "text": "According to NBC News, Smith called for mandatory government testing of the most advanced models and for regulators to have the authority to block a model's release if it is judged too dangerous."
+        },
+        {
+          "type": "h2",
+          "text": "Encryption and the nuclear comparison"
+        },
+        {
+          "type": "p",
+          "text": "Smith pointed to nuclear and biological research as models. \"Private parties are not permitted to possess the fuel that powers nuclear submarines,\" he wrote, adding: \"We need to consider similar approaches for the advanced use of AI.\" NBC News reported that he suggested some of the most advanced AI research could be reserved for governments and national laboratories."
+        },
+        {
+          "type": "p",
+          "text": "His clearest example was encryption. Smith wrote that there \"should be clear limits on the ability of private parties to deploy AI applications that are designed to break encryption\", warning that AI advances could bring forward the date at which current encryption is broken, a risk governments had previously tied mainly to quantum computing."
+        },
+        {
+          "type": "h2",
+          "text": "A rare call from inside the industry"
+        },
+        {
+          "type": "p",
+          "text": "Microsoft has invested heavily in AI and holds major stakes in both OpenAI and Anthropic, NBC News noted. Smith argued that competition makes it hard for the industry to police itself. \"The research labs, even the most safety-minded, keep rushing forward, believing that slowing down will only cede ground to competitors who keep racing ahead,\" he wrote."
+        },
+        {
+          "type": "p",
+          "text": "NBC News reported that the Trump administration has largely favoured voluntary industry safeguards over binding regulation, and that in September President Donald Trump announced an agreement with six major technology companies on internal safety controls and independent audits. Smith praised recent administration efforts but argued that voluntary commitments would not be enough in the long run. Microsoft CEO Satya Nadella reposted and summarised the post on X, according to NBC News."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "Several AI safety bills have been introduced in Congress, but none has passed. Smith's timetable sets a target of the first half of 2027 for legislation. \"The best time to act is before an accident, not the day after,\" he wrote."
+        }
+      ]
     }
   ];
 })();
