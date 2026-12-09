@@ -3427,6 +3427,108 @@
           "text": "NICE will review the evidence from the obstructive-disease group at the end of the three-year period before deciding whether to recommend routine adoption for those patients."
         }
       ]
+    },
+    /* ---- published 2026-12-09T00:36:04Z ---- */
+    {
+      "slug": "openai-anthropic-claude-disprove-smooth-4d-poincare-conjecture-lean-mit",
+      "title": "OpenAI and Anthropic AI models disprove smooth 4D Poincaré conjecture as MIT Lean checks back both proofs",
+      "dek": "An OpenAI internal model and an unreleased Claude model separately found exotic 4-spheres. MIT's Andrew Sutherland says both Lean proofs pass every check.",
+      "category": "ai-models",
+      "subcat": "Reasoning",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-09T00:36:04Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "Poincaré conjecture",
+        "Lean",
+        "MIT",
+        "Mathematics"
+      ],
+      "imageUrl": "assets/img/news/openai-anthropic-claude-disprove-smooth-4d-poincare-conjecture-lean-mit.jpg",
+      "imageAlt": "Black and white portrait of Henri Poincaré seated",
+      "imageCaption": "File photo: French mathematician Henri Poincaré, who first posed the conjecture, photographed before 1912.",
+      "imageCredit": "Henri Manuel via Wikimedia Commons (Public domain)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Hindu on X: OpenAI and Claude models claim to disprove a version of the Poincaré conjecture",
+          "url": "https://x.com/the_hindu/status/2130459917253230893"
+        },
+        {
+          "name": "Nature: OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+          "url": "https://www.nature.com/articles/d41586-026-03994-0"
+        },
+        {
+          "name": "The Hindu: OpenAI, Anthropic claim Poincaré conjecture in AI's year of math miracles",
+          "url": "https://www.thehindu.com/sci-tech/science/openai-anthropic-claim-smooth-poincare-conjecture-ai-year-math-miracles/article71790920.ece"
+        },
+        {
+          "name": "Andrew Sutherland (MIT): Two Lean proofs that the smooth Poincaré conjecture fails in dimension four",
+          "url": "https://math.mit.edu/~drew/exotic4sphere/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Two rival AI labs have each produced a machine-checked disproof of the smooth four-dimensional Poincaré conjecture, one of the most famous open problems in topology, and an independent check by an MIT mathematician has found that both formal proofs hold up."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI announced on 4 December that an internal AI model had shown the conjecture to be false, posting six manuscripts with a lead preprint on alphaXiv, Nature reported. On 7 December a second proof of the same result was released, obtained by Anthropic mathematician Levent Alpöge using an unreleased version of the company's Claude model, according to The Hindu."
+        },
+        {
+          "type": "h2",
+          "text": "What the models found"
+        },
+        {
+          "type": "p",
+          "text": "The conjecture asks whether every smooth four-dimensional space that looks like a 4-sphere from the point of view of topology is actually the standard sphere. Both developments claim a counterexample: a smooth 4-manifold that is homotopy equivalent to the 4-sphere but not diffeomorphic to it, a so-called exotic sphere."
+        },
+        {
+          "type": "p",
+          "text": "According to Nature, OpenAI's work constructs infinitely many such spaces and uses Khovanov homology, through a 4D framework known as skein lasagna developed in 2019 by University of Hamburg mathematician Paul Wedrich and collaborators, to show they differ from the ordinary sphere."
+        },
+        {
+          "type": "quote",
+          "text": "This is a question about the fundamental nature of smooth four-dimensional spaces, the kind used to model the spacetime we inhabit.",
+          "cite": "Paul Wedrich, University of Hamburg, to Nature"
+        },
+        {
+          "type": "p",
+          "text": "Robert Gompf, a topologist at the University of Texas at Austin, told Nature that skein lasagna had looked powerful but extremely hard to compute. \"I suppose humans would have gotten there eventually, but it seems AI is much better with difficult computations,\" he said."
+        },
+        {
+          "type": "h2",
+          "text": "Independent verification"
+        },
+        {
+          "type": "p",
+          "text": "Andrew Sutherland of MIT has published the results of checks run on both Lean 4 codebases, which share no code. OpenAI's proof uses 2,545 modules and 417,326 lines; Anthropic's, posted on GitHub by Stanford mathematician Ciprian Manolescu, runs to 6,421 modules and 722,721 lines."
+        },
+        {
+          "type": "p",
+          "text": "Both passed a sandboxed build, an axiom check showing they rely only on Lean's three standard axioms, full kernel replays and several independent proof checkers. Lean's comparator tool reported \"Your solution is okay!\" for both. The two labs stated the theorem differently, and Sutherland proved in Lean that the statements are equivalent. His page was last updated on 8 December."
+        },
+        {
+          "type": "p",
+          "text": "Formal checks confirm the code proves the stated theorems; mathematicians are still reading the manuscripts. Nature reported on 5 December that the papers had yet to be independently verified, and Wedrich said he had \"just started to look at the details\"."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The original three-dimensional Poincaré conjecture was solved by Grigori Perelman in the early 2000s. The smooth four-dimensional case was its last open analogue. Nature ranked the claim among the biggest problems AI has tackled this year, alongside the Riemann Hypothesis and Navier-Stokes challenges, and it marks the first time two competing labs have reached the same landmark result by separate routes."
+        }
+      ]
     }
   ];
 })();
