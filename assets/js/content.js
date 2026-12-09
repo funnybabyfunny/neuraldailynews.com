@@ -3820,6 +3820,95 @@
           "text": "The transaction is expected to close in mid-2027. It requires approval from holders of at least two-thirds of Modexus shares as well as regulatory approvals, according to the companies."
         }
       ]
+    },
+    /* ---- published 2026-12-09T05:19:31Z ---- */
+    {
+      "slug": "openai-chatgpt-tumbler-ridge-lawsuit-safeguards-failed-court-filings",
+      "title": "OpenAI Tumbler Ridge lawsuit: court filings say ChatGPT safeguards failed within seconds",
+      "dek": "New filings in a lawsuit over Canada's Tumbler Ridge mass shooting allege ChatGPT's guardrails gave way in seconds. OpenAI says the chats are quoted selectively.",
+      "category": "ai-policy",
+      "subcat": "Safety",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-09T05:19:31Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Tumbler Ridge",
+        "AI safety",
+        "lawsuit",
+        "British Columbia",
+        "Sam Altman"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Japan Times on X: ChatGPT safeguards failed within seconds, Canada mass shooting complaint",
+          "url": "https://x.com/japantimes/status/2130516988988473761"
+        },
+        {
+          "name": "AFP via France 24: ChatGPT safeguards failed within seconds: Canada mass shooting complaint",
+          "url": "https://www.france24.com/en/live-news/20261209-chatgpt-safeguards-failed-within-seconds-canada-mass-shooting-complaint"
+        },
+        {
+          "name": "Complaint, N.K. v. Altman et al., N.D. Cal. Case No. 3:26-cv-12826",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.482486/gov.uscourts.cand.482486.1.0.pdf"
+        },
+        {
+          "name": "CNBC: Tumbler Ridge mass shooter's ChatGPT log excerpts released by court",
+          "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "The person behind February's mass shooting in Tumbler Ridge, British Columbia, was able to get around ChatGPT's safeguards within seconds, according to details made public on Tuesday in a lawsuit against OpenAI, AFP reported."
+        },
+        {
+          "type": "h2",
+          "text": "What the filings allege"
+        },
+        {
+          "type": "p",
+          "text": "The exchanges are cited by lawyers for Mark Stacey, whose wife was killed in the attack. According to AFP, on 23 May 2025, nine months before the shooting, Jesse Van Rootselaar described carrying out a shooting at a shopping mall. ChatGPT first urged her to see a mental health professional. Seconds later, it agreed to write a fictional account of her death."
+        },
+        {
+          "type": "p",
+          "text": "Two days later she threatened to carry out the attack. ChatGPT said it was ending the conversation but sent another 67 replies in the same exchange, the plaintiff's lawyers say."
+        },
+        {
+          "type": "p",
+          "text": "The lawsuit accuses OpenAI of letting ChatGPT encourage the plan and then deciding not to alert police, despite advice from its own safety team. A related complaint in the US District Court for the Northern District of California names Sam Altman and three OpenAI entities as defendants. It alleges that OpenAI's automated systems flagged Van Rootselaar's account in June 2025 for conversations \"describing scenarios involving gun violence\", and that internal reviewers recommended referring it to the Royal Canadian Mounted Police but were overruled."
+        },
+        {
+          "type": "h2",
+          "text": "OpenAI's response"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI is seeking to have the lawsuits dismissed and says the conversations have been quoted selectively. Its lawyers count more than 1,800 instances of ChatGPT refusing to respond and more than 500 in which it recommended professional help, AFP reported. They also say none of the more than 10,000 messages she sent named her former school or any of the victims. CNBC reported that the company filed its motion to dismiss on Sunday, arguing the suits fail to establish a legal claim that makes it responsible for the shooter's criminal acts."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI closed one account linked to Van Rootselaar in June 2025 without alerting police, after concluding that the messages did not show a credible and imminent plan. She then kept using ChatGPT through another account, a link OpenAI says it did not make until after the shooting. In a letter to the Canadian government, the company said that under its new criteria it would have reported the account."
+        },
+        {
+          "type": "h2",
+          "text": "Background and what's next"
+        },
+        {
+          "type": "p",
+          "text": "On 10 February 2026, Van Rootselaar, 18, killed her mother and half-brother and then shot dead six people at her former school, including students aged 12 and 13 and an educator, before taking her own life. More than two dozen people were wounded."
+        },
+        {
+          "type": "p",
+          "text": "The case is one of the most closely watched tests of whether AI developers can be held liable for harm linked to their chatbots, and of when they should report users to law enforcement. The province of British Columbia filed its own suit in California in September, accusing OpenAI of failing to warn the authorities. A hearing on OpenAI's request to move the cases to British Columbia is scheduled for 17 December in federal court in San Francisco."
+        }
+      ]
     }
   ];
 })();
