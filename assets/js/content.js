@@ -3995,6 +3995,108 @@
           "text": "The result adds to a run of claims this year that frontier models can do real scientific work, from mathematics to astronomy. Anthropic notes that the prompt was simple enough for a non-specialist to write, and that amateurs have recently used Claude and OpenAI models to find exoplanet candidates. The open question, the post says, is how many significant discoveries are sitting in public archives that no one has searched thoroughly."
         }
       ]
+    },
+    /* ---- published 2026-12-09T07:26:33Z ---- */
+    {
+      "slug": "anthropic-claude-usage-policy-bans-breaking-encryption-cryptanalysis-safeguards",
+      "title": "Anthropic bans using Claude to break encryption, adds cryptanalysis safeguards to Opus 5.5",
+      "dek": "Anthropic's updated Usage Policy bars using Claude to find new attacks on widely used cryptography, with new safeguards live on Opus 5.5.",
+      "category": "ai-policy",
+      "subcat": "Policy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-09T07:26:33Z",
+      "readMins": 3,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Claude Opus 5.5",
+        "Cryptography",
+        "Encryption",
+        "Post-quantum cryptography",
+        "NSA",
+        "AI safety"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "AFP on X: Anthropic prohibits use of Claude to break encryption",
+          "url": "https://x.com/AFP/status/2130555581077311700"
+        },
+        {
+          "name": "Anthropic: Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
+        {
+          "name": "Anthropic Usage Policy (effective Dec 8, 2026)",
+          "url": "https://assets.claude.com/2cfdf64a3d6099f2319bb70fab9daf6992f8795d.pdf"
+        },
+        {
+          "name": "AFP via Yahoo Tech: Anthropic prohibits use of Claude to break encryption",
+          "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-prohibits-claude-break-encryption-210241084.html"
+        },
+        {
+          "name": "TechCrunch: Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic has changed its Usage Policy to prohibit using Claude to develop new or improved ways of breaking widely used cryptography, the company said in a product update dated December 8. It also expanded the real-time cyber safeguards on its most advanced models to enforce the rule."
+        },
+        {
+          "type": "p",
+          "text": "Under the new text, which took effect on December 8, users may not use Claude \"to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on,\" according to Anthropic's changelog."
+        },
+        {
+          "type": "h2",
+          "text": "What the cryptanalysis safeguards cover"
+        },
+        {
+          "type": "p",
+          "text": "Anthropic said the safeguards target research aimed at finding new attacks on today's standard algorithms, on their post-quantum replacements, or on the design of secure communication protocols. The expanded safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2, and the company expects them to affect less than 0.006% of sessions on Opus."
+        },
+        {
+          "type": "p",
+          "text": "The rule applies to all customers, including those in Anthropic's Cyber Verification Program, which otherwise grants adjusted access for approved security work. Requests caught by the new filters will soon appear under a \"cryptanalysis\" category, the company said."
+        },
+        {
+          "type": "p",
+          "text": "The updated policy says learning about, teaching or explaining published work, using or implementing cryptography, designing new cryptographic schemes and unrelated mathematical research remain allowed. Anthropic said developers should still be able to add encryption to an app, fix flaws such as outdated cipher suites or weak random seeds, and find bugs in cryptography code. It acknowledged that the safeguards may block some legitimate work, including math research that overlaps with cryptography, such as number theory and computational complexity theory, and said it would keep refining them to reduce false positives."
+        },
+        {
+          "type": "p",
+          "text": "\"AI's capabilities in math and cryptography are improving rapidly, and our safeguards need to keep pace,\" Anthropic co-founder Sam McCandlish said in a post on X, as quoted by AFP."
+        },
+        {
+          "type": "h2",
+          "text": "Why Anthropic is restricting Claude now"
+        },
+        {
+          "type": "p",
+          "text": "The change follows a week of warnings about the security of current encryption. In a rare joint statement on Saturday, Anthropic and OpenAI said they had \"separately found weaknesses in some of the cryptography that protects the internet\" and had reported them to the US government, AFP reported."
+        },
+        {
+          "type": "p",
+          "text": "On December 2, the US National Security Agency urged organizations to prioritize the move to post-quantum cryptography \"before outdated systems can be exploited,\" citing threats from both AI and quantum computing. Anthropic told AFP that it had not received a request from the NSA to ban encryption-breaking work. AFP also noted that Google said last week it would stop recognizing the P-256 encryption standard from mid-March, citing increased urgency."
+        },
+        {
+          "type": "p",
+          "text": "Frontier labs have recently highlighted their models' progress on hard mathematical problems. OpenAI chief executive Sam Altman said on a recent podcast that he expects models that are very good at math to find serious flaws in current cryptographic systems, according to AFP."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "Anthropic said users who believe they have been blocked by mistake can report it with the /feedback command in Claude Code. The company has not said whether other labs will adopt similar limits."
+        }
+      ]
     }
   ];
 })();
