@@ -3723,6 +3723,103 @@
           "text": "Several AI safety bills have been introduced in Congress, but none has passed. Smith's timetable sets a target of the first half of 2027 for legislation. \"The best time to act is before an accident, not the day after,\" he wrote."
         }
       ]
+    },
+    /* ---- published 2026-12-09T04:13:43Z ---- */
+    {
+      "slug": "samsung-acquires-modexus-solutions-14-5-billion-ai-data-center-cooling",
+      "title": "Samsung to buy Modexus Solutions for $14.5 billion in its biggest bet on AI data center cooling",
+      "dek": "Samsung Electronics agreed to acquire US cooling maker Modexus Solutions for about $14.5 billion to expand in AI data center air and liquid cooling.",
+      "category": "ai-business",
+      "subcat": "Deals",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SEOUL",
+      "dateISO": "2026-12-09T04:13:43Z",
+      "readMins": 2,
+      "tags": [
+        "Samsung Electronics",
+        "Modexus Solutions",
+        "Data center cooling",
+        "Liquid cooling",
+        "AI infrastructure",
+        "FläktGroup",
+        "Mergers and acquisitions"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Samsung Global Newsroom: Samsung Electronics to acquire Modexus Solutions",
+          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+        },
+        {
+          "name": "Modexus Solutions: Definitive agreement for Samsung to acquire Modexus for $267.35 per share in cash",
+          "url": "https://investors.modexussolutions.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx"
+        },
+        {
+          "name": "CNBC: Samsung shares fall after $14.5 billion Modexus buyout deal",
+          "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+        },
+        {
+          "name": "Financial Times on X: Samsung's Modexus purchase set to be largest South Korean takeover",
+          "url": "https://x.com/FT/status/2130513847047815370"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Samsung Electronics has agreed to acquire Modexus Solutions, a US maker of thermal management and commercial HVAC systems, for an equity value of about $14.5 billion, the South Korean company said on Wednesday, 9 December, as it pushes into cooling for AI data centers."
+        },
+        {
+          "type": "p",
+          "text": "Modexus, listed on the New York Stock Exchange, will become a wholly owned, standalone subsidiary of Samsung and keep its existing management team and headquarters, according to statements from both companies. Modexus said shareholders will receive $267.35 per share in cash. The boards of both companies approved the deal unanimously."
+        },
+        {
+          "type": "h2",
+          "text": "Why cooling matters for AI"
+        },
+        {
+          "type": "p",
+          "text": "Dense AI accelerator racks produce far more heat than traditional servers, making air and liquid cooling a growing bottleneck for hyperscale buildouts. Samsung said the deal gives it Modexus's air and liquid cooling portfolio, including chiller technology, along with a customer base centred on major North American hyperscalers and data center operators."
+        },
+        {
+          "type": "p",
+          "text": "\"The AI infrastructure segment is poised for sustained expansion, and strengthening our presence in AI data center cooling is essential for driving Samsung's future growth,\" Samsung Electronics President and CEO TM Roh said in a statement."
+        },
+        {
+          "type": "p",
+          "text": "CNBC cited research firm Dell'Oro Group as saying the global data center thermal management market grew more than 40% year on year in the second quarter, and that the liquid cooling market alone would approach $30 billion by 2030."
+        },
+        {
+          "type": "h2",
+          "text": "Samsung's largest acquisition"
+        },
+        {
+          "type": "p",
+          "text": "The deal would be Samsung Electronics' largest ever, surpassing its $8 billion purchase of Harman International in 2017, CNBC reported, citing local media. It builds on Samsung's acquisition of Germany's FläktGroup, which Samsung said will anchor its cooling business in Europe while Modexus anchors North America. Modexus has 29 manufacturing sites across 10 countries and more than 9,000 employees, according to the companies."
+        },
+        {
+          "type": "p",
+          "text": "The purchase is part of a wider diversification push by Samsung's Device eXperience division into HVAC, robotics and medical technology, including through acquisitions, the company said."
+        },
+        {
+          "type": "h2",
+          "text": "Market reaction"
+        },
+        {
+          "type": "p",
+          "text": "Modexus shares jumped more than 23% in US after-hours trading, while Samsung Electronics shares fell 2.5% after the announcement, CNBC reported. Modexus had a market capitalisation of $10.88 billion as of Tuesday, according to LSEG data cited by CNBC. eToro market analyst Zavier Wong told CNBC it was \"a rather large premium\" for a company whose sales are growing fast but whose profits are not keeping pace."
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "The transaction is expected to close in mid-2027. It requires approval from holders of at least two-thirds of Modexus shares as well as regulatory approvals, according to the companies."
+        }
+      ]
     }
   ];
 })();
