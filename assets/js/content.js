@@ -3529,6 +3529,99 @@
           "text": "The original three-dimensional Poincaré conjecture was solved by Grigori Perelman in the early 2000s. The smooth four-dimensional case was its last open analogue. Nature ranked the claim among the biggest problems AI has tackled this year, alongside the Riemann Hypothesis and Navier-Stokes challenges, and it marks the first time two competing labs have reached the same landmark result by separate routes."
         }
       ]
+    },
+    /* ---- published 2026-12-09T01:37:20Z ---- */
+    {
+      "slug": "google-nano-banana-3-image-model-layers-transparency-launch",
+      "title": "Google launches Nano Banana 3 image model with layer splitting, transparent backgrounds and 8K upscaling",
+      "dek": "Google DeepMind's Nano Banana 3 can isolate objects, split images into editable layers, output transparent PNGs and SVGs, and upscale to 8K.",
+      "category": "ai-models",
+      "subcat": "Image models",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MOUNTAIN VIEW",
+      "dateISO": "2026-12-09T01:37:20Z",
+      "readMins": 2,
+      "tags": [
+        "Google",
+        "Google DeepMind",
+        "Nano Banana 3",
+        "Gemini",
+        "Image generation",
+        "Adobe",
+        "Figma"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Rowan Cheung on X: Google released Nano Banana 3",
+          "url": "https://x.com/rowancheung/status/2130461301575192670"
+        },
+        {
+          "name": "Google blog: Introducing Nano Banana 3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        },
+        {
+          "name": "Google AI Studio: Gemini Nano Banana 3 documentation",
+          "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3"
+        },
+        {
+          "name": "Google DeepMind: Nano Banana 3",
+          "url": "https://deepmind.google/models/nano-banana/nano-banana-3/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Google has released Nano Banana 3, a new image generation and editing model that it describes as its best and most precise yet, with features aimed squarely at designers: isolating single objects, splitting a flat picture into editable layers, and producing transparent backgrounds."
+        },
+        {
+          "type": "p",
+          "text": "The model was announced on 8 December in a post on Google's blog by Bea Alessio and Nicole Segaran, product managers at Google DeepMind. Google said the release addresses its top user feedback from the past year, with more granular controls, reliable character consistency and higher-quality multi-turn edits."
+        },
+        {
+          "type": "h2",
+          "text": "What is new"
+        },
+        {
+          "type": "p",
+          "text": "According to Google, Nano Banana 3 uses spatial understanding to identify the pixel boundaries of objects from a tap, a doodle or a text prompt, so a user can edit one object while leaving the rest of the scene untouched. It can also split an image into separate layers for the background, objects and text, filling in what was hidden behind each piece."
+        },
+        {
+          "type": "p",
+          "text": "Google's developer documentation for the Gemini API says layer decomposition produces three to six full-canvas raster layers in a single request. The model also supports native alpha transparency for RGBA PNG output, object segmentation cutouts, and direct upsampling to 2K, 4K or 8K while preserving composition."
+        },
+        {
+          "type": "p",
+          "text": "Users can recolour objects with exact hex codes or restyle text by naming a font. In the API and Google Flow, the model can produce SVG files with live editable text and scene-aware effects, such as shadows that shift and labels that conform to curved surfaces."
+        },
+        {
+          "type": "h2",
+          "text": "Improvements and integrations"
+        },
+        {
+          "type": "p",
+          "text": "Google said the model improves multi-turn consistency, subject consistency across scenes, text rendering and translation inside images, and style control using multiple reference images. It is grounded in Gemini's real-world knowledge and web search to render specific subjects more accurately."
+        },
+        {
+          "type": "p",
+          "text": "Integrations are rolling out first in Adobe, Figma Weave, Comfy and Unreal Engine, Google said, and the company is working with creatives including Zaha Hadid Architects and designer Temi Coker on real-world workflows."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The launch shifts the focus of image models from generating pictures to editing them precisely, an area long dominated by traditional design software. AI newsletter writer Rowan Cheung, listing the release among the week's biggest AI announcements, wrote on X that the big jumps for image models \"are now on the editing side\"."
+        },
+        {
+          "type": "p",
+          "text": "Google said it plans to share more work from its creative partners in the coming months."
+        }
+      ]
     }
   ];
 })();
