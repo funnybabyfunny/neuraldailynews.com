@@ -4097,6 +4097,116 @@
           "text": "Anthropic said users who believe they have been blocked by mistake can report it with the /feedback command in Claude Code. The company has not said whether other labs will adopt similar limits."
         }
       ]
+    },
+    /* ---- published 2026-12-09T08:36:08Z ---- */
+    {
+      "slug": "australia-ai-cyberattacks-woolworths-australia-post-burke-rowland",
+      "title": "Australia says AI is fuelling wave of cyberattacks on Woolworths, Australia Post and others",
+      "dek": "Australian ministers say AI tools are helping hackers find vulnerabilities faster, after breaches at Woolworths, Australia Post, Monash IVF and Megaport.",
+      "category": "ai-policy",
+      "subcat": "Security",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SYDNEY",
+      "dateISO": "2026-12-09T08:36:08Z",
+      "readMins": 3,
+      "tags": [
+        "Australia",
+        "Woolworths",
+        "Australia Post",
+        "Cyberattack",
+        "AI hacking",
+        "Tony Burke",
+        "Michelle Rowland",
+        "Data breach"
+      ],
+      "imageUrl": "assets/img/news/australia-ai-cyberattacks-woolworths-australia-post-burke-rowland.jpg",
+      "imageAlt": "Exterior of a Woolworths supermarket in Sydney",
+      "imageCaption": "File photo: a Woolworths supermarket in Erskineville, Sydney.",
+      "imageCredit": "Nick-D via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Australia says hacks part of global AI-fuelled surge",
+          "url": "https://x.com/Reuters/status/2130580710805426375"
+        },
+        {
+          "name": "Reuters via CNA: Australia becomes latest victim in global wave of AI cyberattacks",
+          "url": "https://www.channelnewsasia.com/business/australia-becomes-latest-victim-in-global-wave-ai-cyberattacks-6642171"
+        },
+        {
+          "name": "Al Jazeera: Cyberattacks hit Australia's top grocer as AI-enabled hacks mount",
+          "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount"
+        },
+        {
+          "name": "ABC News: Woolworths hack follows worst-ever month of cyber attacks",
+          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-hack-worst-month-cyber-attacks/107478150"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Australia's government said on Wednesday that a string of cyberattacks on some of the country's best-known companies is part of a global surge in breaches driven by artificial intelligence, Reuters reported. The warning came as supermarket giant Woolworths kept its online shopping offline and Australia Post disclosed a large data exposure."
+        },
+        {
+          "type": "p",
+          "text": "Attorney General Michelle Rowland told broadcaster Nine that the problem was global and \"is being driven also by the rise of artificial intelligence and their ability to exploit vulnerabilities in a far quicker manner than previously,\" according to Reuters. She said cyber security and intelligence agencies were investigating."
+        },
+        {
+          "type": "h2",
+          "text": "Which companies were hit"
+        },
+        {
+          "type": "p",
+          "text": "Woolworths, which controls nearly 40 percent of national grocery sales according to Al Jazeera, said on Tuesday it had suffered two attacks in less than a week. The first breached a customer database holding records on about 14 million people, more than half of Australia's population. The grocer suspended online shopping and mobile apps, and a distribution centre in Victoria moved to manual processes, Al Jazeera reported."
+        },
+        {
+          "type": "p",
+          "text": "Government-owned Australia Post said on Tuesday that a hack had exposed the data of 5 million customers and 335,000 current and former staff members. ABC News reported that the company said its operations had not been widely affected. Fertility provider Monash IVF and cloud services company Megaport have also reported breaches in the past week."
+        },
+        {
+          "type": "h2",
+          "text": "Ministers point to AI finding flaws faster"
+        },
+        {
+          "type": "p",
+          "text": "Home Affairs Minister Tony Burke said after an emergency meeting with supermarket operators that the attacks were part of a global rise in AI-enabled hacking. \"Overwhelmingly artificial intelligence is not creating vulnerabilities; overwhelmingly it is finding vulnerabilities and finding them fast,\" he said, according to Al Jazeera. He added that Australia needed the capability to use the same technology to close those vulnerabilities quickly."
+        },
+        {
+          "type": "p",
+          "text": "Burke and National Cyber Security Coordinator Michelle McGuinness met representatives of Woolworths, Coles, Aldi, Metcash, emergency management officials and state governments, ABC News reported. Burke said stores remained open and supply lines were not immediately affected."
+        },
+        {
+          "type": "p",
+          "text": "No Australian organisation has explicitly confirmed that AI was used in its breach, ABC News noted, and there is no evidence the incidents are linked. Last week the Australian Signals Directorate warned that state-backed actors and cybercriminals were using AI tools to target Australian companies, the broadcaster said."
+        },
+        {
+          "type": "h2",
+          "text": "A record month"
+        },
+        {
+          "type": "p",
+          "text": "Monitoring service CyberSecurity Hunter has recorded 172 disclosed attacks on Australian organisations in 2026, up from 137 and 111 in the two previous years, and 25 in November alone, the highest monthly total in its 10 years of tracking, according to ABC News."
+        },
+        {
+          "type": "p",
+          "text": "Security experts quoted by Reuters said attackers were likely using AI agents to \"swarm\" systems with greater speed and precision. Former Australian Cyber Security Centre head Alastair MacGibbon told the ABC that the country was seeing \"an increase in agentic AI attacks\"."
+        },
+        {
+          "type": "p",
+          "text": "The Australian incidents follow other high-profile breaches abroad in recent months, including attacks on supermarket refrigeration systems in Europe and on Britain's government benefits system, Reuters reported."
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "Woolworths has given no time frame for restoring its online services, according to ABC News live coverage. The government is holding daily meetings with the supermarket sector, and Burke urged Australians to use stronger passwords and install security updates."
+        }
+      ]
     }
   ];
 })();
