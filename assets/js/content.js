@@ -3909,6 +3909,92 @@
           "text": "The case is one of the most closely watched tests of whether AI developers can be held liable for harm linked to their chatbots, and of when they should report users to law enforcement. The province of British Columbia filed its own suit in California in September, accusing OpenAI of failing to warn the authorities. A hearing on OpenAI's request to move the cases to British Columbia is scheduled for 17 December in federal court in San Francisco."
         }
       ]
+    },
+    /* ---- published 2026-12-09T06:20:04Z ---- */
+    {
+      "slug": "anthropic-claude-dwarf-planet-candidate-tess-tno-2-koblischke",
+      "title": "Anthropic's Claude finds dwarf planet candidate TESS TNO-2 in public telescope data in under five hours",
+      "dek": "A University of Toronto PhD student pointed Claude at archival TESS images. It turned up a body estimated at 700 to 900 km across, also found independently by MIT.",
+      "category": "machine-learning",
+      "subcat": "AI for science",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "TORONTO",
+      "dateISO": "2026-12-09T06:20:04Z",
+      "readMins": 3,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "dwarf planet",
+        "TESS",
+        "TESS TNO-2",
+        "AI for science",
+        "MIT",
+        "Minor Planet Center"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Anthropic's Claude used to discover a potential dwarf planet",
+          "url": "https://x.com/Reuters/status/2130542981832683916"
+        },
+        {
+          "name": "Anthropic: Using Claude to find a new dwarf planet candidate in public telescope data",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+        },
+        {
+          "name": "arXiv: Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS",
+          "url": "https://arxiv.org/abs/2611.18452"
+        },
+        {
+          "name": "Scientific American: Astronomer discovers new dwarf planet with Anthropic's Claude",
+          "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic's Claude was used to find a new dwarf planet candidate in archival telescope images, the company said in a research post published on 8 December. Reuters reported the post on Wednesday, and Scientific American also covered the find."
+        },
+        {
+          "type": "p",
+          "text": "The search was run by Nolan Koblischke, a PhD student in astrophysics at the University of Toronto who studies galaxies and had never searched for a dwarf planet. According to the post, he gave a newly released Claude model the open-ended task of looking for the hypothetical Planet 9 in public datasets, or at least a bright new dwarf planet candidate. In just under five hours, Claude came back with a candidate."
+        },
+        {
+          "type": "h2",
+          "text": "How the search worked"
+        },
+        {
+          "type": "p",
+          "text": "Anthropic says Claude wrote its own \"shift and stack\" software, which adds up many images along a guessed path of motion so that an object too faint to see in any single frame stands out. It spent most of its effort removing starlight, because leftover stars can line up by chance and mimic a moving object. It then chose to search the northern part of the Milky Way's band, a crowded region that large surveys have tended to avoid, and tried up to 25,000 possible paths per patch of sky."
+        },
+        {
+          "type": "p",
+          "text": "The object first appeared in NASA TESS images from December 2019. Claude then found it again in TESS data from 2022 and 2023, in the Zwicky Transient Facility survey, and at predicted positions in Pan-STARRS images from 2010 to 2014. An image from the Subaru telescope in Hawaii, which had not been used to fit the orbit, showed the object exactly where predicted. Koblischke has submitted the measurements to the Minor Planet Center, the International Astronomical Union's clearinghouse, so the object is still a candidate."
+        },
+        {
+          "type": "p",
+          "text": "Based on its brightness and distance, the team estimates it is 700 to 900 kilometres across, about one-third the diameter of Pluto. At its farthest from the Sun it is nearly twice as far out as Pluto. Koblischke says that would put it around 20th by estimated size among known dwarf planets and candidates."
+        },
+        {
+          "type": "h2",
+          "text": "An independent find at MIT"
+        },
+        {
+          "type": "p",
+          "text": "A team at MIT led by Te Han found the same object independently in a broader search of eight years of TESS images. The team reported 11 new trans-Neptunian objects in an arXiv preprint and listed this one as TESS TNO-2. Anthropic says the MIT team used Claude models and OpenAI's Codex to help with analysis code but did not have AI drive the search. Combining Koblischke's extra observations with the MIT data gave an orbit fit about four times more precise, and he was invited to join the paper as a co-author."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The result adds to a run of claims this year that frontier models can do real scientific work, from mathematics to astronomy. Anthropic notes that the prompt was simple enough for a non-specialist to write, and that amateurs have recently used Claude and OpenAI models to find exoplanet candidates. The open question, the post says, is how many significant discoveries are sitting in public archives that no one has searched thoroughly."
+        }
+      ]
     }
   ];
 })();
