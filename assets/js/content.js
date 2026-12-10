@@ -4842,6 +4842,111 @@
           "text": "TSMC will publish December revenue in early January, which will show whether it met its fourth-quarter guidance. Full quarterly results and the company's first outlook for 2027 are expected at its January earnings call."
         }
       ]
+    },
+    /* ---- published 2026-12-10T06:47:56Z ---- */
+    {
+      "slug": "ai-attacks-unemployment-systems-17-states-portals-offline-cisa",
+      "title": "AI attacks hit unemployment systems in 17 US states, forcing at least 7 to take portals offline",
+      "dek": "AI-driven attacks have hit at least 17 US states' unemployment insurance systems since 4 December; the Labor Department has opened a criminal probe.",
+      "category": "ai-policy",
+      "subcat": "Security",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-10T06:47:56Z",
+      "readMins": 3,
+      "tags": [
+        "AI cyberattacks",
+        "Unemployment insurance",
+        "US Department of Labor",
+        "CISA",
+        "Agentic AI",
+        "Maryland",
+        "Texas"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "CNN on X: AI attacks hit at least 17 states' unemployment systems",
+          "url": "https://x.com/CNN/status/2130905399104565714"
+        },
+        {
+          "name": "AP: AI attacks hit at least 17 states' unemployment systems and 7 take portals offline",
+          "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+        },
+        {
+          "name": "CNBC: Unemployment insurance websites down in several US states after suspected cyberattack",
+          "url": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html"
+        },
+        {
+          "name": "USA Today: Unemployment portals offline in at least 8 states; feds launch criminal probe",
+          "url": "https://www.usatoday.com/story/money/2026/12/09/unemployment-portals-offline-in-at-least-8-states-feds-launch-criminal-probe/93169248007/"
+        },
+        {
+          "name": "Washington Post: Unemployment sites in more than a dozen states hit by major cyberattacks",
+          "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Artificial intelligence-driven attacks have hit the unemployment insurance systems of at least 17 US states since 4 December, and at least seven states have taken their benefit portals offline in response, a government official told The Associated Press on Wednesday. The Washington Post first reported the figures, citing a call the federal Department of Labor held with state officials, CNBC reported."
+        },
+        {
+          "type": "h2",
+          "text": "Which states are affected"
+        },
+        {
+          "type": "p",
+          "text": "By late Wednesday, unemployment benefit portals were unavailable in at least eight states: Kansas, Maryland, Missouri, New Jersey, South Carolina, South Dakota, Texas and Wisconsin, USA Today found. CNBC listed Pennsylvania among the states with systems down. Notices on several sites cited emergency maintenance or technical incidents, and some told claimants to file by other means."
+        },
+        {
+          "type": "p",
+          "text": "Maryland was the most explicit. Dinah Winnick, communications director for the Maryland Department of Labor, said the state's BEACON unemployment system was \"temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system,\" according to CNBC. Governor Wes Moore said on social media that \"multiple states across the country\" were managing outages, USA Today reported."
+        },
+        {
+          "type": "p",
+          "text": "USA Today noted that it was not yet clear whether every outage was linked to the reported attacks."
+        },
+        {
+          "type": "h2",
+          "text": "Fraud signals and a criminal probe"
+        },
+        {
+          "type": "p",
+          "text": "The US Department of Labor told USA Today that there is an open criminal investigation and referred questions to its inspector general."
+        },
+        {
+          "type": "p",
+          "text": "According to the Washington Post, as cited by USA Today, an analysis by an interstate fraud-prevention group found a spike in benefit applications carrying \"deceased claimant indicators\" and unusual changes to claimants' bank details and email addresses. The affected states use different software vendors, the Post reported, which points away from a single compromised supplier."
+        },
+        {
+          "type": "h2",
+          "text": "Why AI is in the frame"
+        },
+        {
+          "type": "p",
+          "text": "The incident follows a 30 November alert from the Cybersecurity and Infrastructure Security Agency (CISA) warning of a rise in hackers using \"agentic offensive frameworks\" (AOFs), CNBC reported. CISA describes AOFs as large language model-driven tools that automate stages of an intrusion, increasing its speed and scale compared with traditional campaigns."
+        },
+        {
+          "type": "p",
+          "text": "\"As of November 2026, CISA has observed and responded to numerous incidents involving AOFs\" across federal civilian agencies, state and local governments and critical infrastructure, the alert said, according to CNBC."
+        },
+        {
+          "type": "p",
+          "text": "Unemployment systems are a long-standing fraud target because they pay out money quickly against identity data. Automated agents that can fill in forms, test stolen identities and change account details at scale make that kind of attack cheaper to run against many states at once."
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "CISA, the FBI and the Labor Department did not immediately respond to CNBC's requests for comment. States are expected to bring portals back online as they finish their reviews, and the inspector general's investigation may show whether the attacks were coordinated and how much money, if any, was paid out fraudulently."
+        }
+      ]
     }
   ];
 })();
