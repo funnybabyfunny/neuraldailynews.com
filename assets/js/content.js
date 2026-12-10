@@ -4393,6 +4393,94 @@
           "text": "Axios Local launched in 2021 and has more than 2 million free email subscribers, according to the outlet. Alesse said the business is still in growth and investment mode, though its most mature markets are profitable. The 14 new newsrooms are due to open over the coming year."
         }
       ]
+    },
+    /* ---- published 2026-12-10T00:46:58Z ---- */
+    {
+      "slug": "openai-chatgpt-codex-query-water-electricity-use-study",
+      "title": "OpenAI says a median ChatGPT query uses 0.33 watt-hours and a sesame seed of water",
+      "dek": "OpenAI's first study of ChatGPT and Codex resource use puts a typical query at 0.33 Wh and 0.002 ml of data-centre water, with averages far higher.",
+      "category": "ai-business",
+      "subcat": "Energy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-10T00:46:58Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "AI energy use",
+        "Data centers",
+        "Water use"
+      ],
+      "imageUrl": "assets/img/news/openai-chatgpt-codex-query-water-electricity-use-study.jpg",
+      "imageAlt": "OpenAI graphic summarising water and electricity use per AI query",
+      "imageCaption": "OpenAI's summary of its ChatGPT and Codex water and electricity estimates.",
+      "imageCredit": "Chart: OpenAI via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "ChatGPT on X: How much water and electricity does AI use?",
+          "url": "https://x.com/ChatGPT/status/2130822681620893944"
+        },
+        {
+          "name": "OpenAI: How much water and electricity does AI use?",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+        },
+        {
+          "name": "OpenAI technical report: Inference water and energy use",
+          "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI on 9 December published its own estimate of how much electricity and water it takes to answer a query in ChatGPT and Codex, saying a typical, or median, request in July 2026 used 0.33 watt-hours of electricity and 0.002 millilitres of water at the data centre. The company shared the findings in a blog post and a technical report, and promoted them from the ChatGPT account on X."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI said the estimates are based on real requests and records from the data centres that handled them, and described the work as what it believes is the first industry study to report both the water consumed at data centres and the water consumed to generate the electricity used to answer AI queries."
+        },
+        {
+          "type": "h2",
+          "text": "Median, average and heavy queries"
+        },
+        {
+          "type": "p",
+          "text": "The company reported three figures for each measure. For electricity, the median query used 0.33 Wh, which OpenAI compared with about 15 seconds of TV; the average was 2.9 Wh and the 90th percentile 2.7 Wh. OpenAI said the average sits above the 90th percentile because a small share of long, demanding jobs, such as complex Codex tasks, use far more power than typical queries."
+        },
+        {
+          "type": "p",
+          "text": "Water consumed at the data centre came to 0.002 ml for the median query, 0.97 ml on average and 1.0 ml at the 90th percentile. Counting water used to generate the electricity, at US sites only, the median was 0.91 ml and the average 11 ml. Emissions at US sites were 0.15 grams of CO2 equivalent for the median query and 1.5 grams on average, based on the local grid."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI said a query includes every step needed to answer one request, including web searches, images and audio, plus cooling and spare equipment. It added that a hypothetical one billion queries with the same mix would use less than 3% of the electricity that TVs in US homes use on an average day."
+        },
+        {
+          "type": "h2",
+          "text": "Why estimates have varied"
+        },
+        {
+          "type": "p",
+          "text": "The post noted that earlier public estimates ranged from a bottle of water for a 100-word email to a few drops per prompt, and argued that studies differ on whether they count only direct data-centre use or also indirect use at power plants, as well as on location and energy sources. Water use varies widely between sites partly because some use closed-loop cooling and others evaporative cooling."
+        },
+        {
+          "type": "h2",
+          "text": "Limits of the study"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI listed several caveats. The data covers just over a quarter of its inference capacity, grid water and emissions figures are US-only, emissions do not reflect clean-energy purchases, and the results are a snapshot of a single month. The company said counting renewable energy bought by providers at Google sites would lower emissions there by 89%."
+        },
+        {
+          "type": "p",
+          "text": "The disclosure comes as AI companies face growing scrutiny over the power and water demands of their data-centre build-outs. The full methodology is set out in OpenAI's technical report."
+        }
+      ]
     }
   ];
 })();
