@@ -5192,6 +5192,95 @@
           "text": "The Qwen team has shipped a steady run of open models over the past two years, including the Qwen-Omni family of speech-and-vision models. Qwen-SVG takes a different route from those systems: rather than building a bigger multimodal network, it changes what the model outputs."
         }
       ]
+    },
+    /* ---- published 2026-12-10T11:55:27Z ---- */
+    {
+      "slug": "deepseek-ipo-250-billion-valuation-shanghai-star-market-filing-february",
+      "title": "DeepSeek targets $250 billion valuation in Shanghai IPO, aims to file by early February",
+      "dek": "Chinese AI lab DeepSeek is seeking a valuation of about $250 billion in a planned Shanghai STAR Market listing, nearly triple its October funding-round value, Reuters reported.",
+      "category": "ai-business",
+      "subcat": "Funding",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "HANGZHOU",
+      "dateISO": "2026-12-10T11:55:27Z",
+      "readMins": 3,
+      "tags": [
+        "DeepSeek",
+        "IPO",
+        "STAR Market",
+        "Shanghai Stock Exchange",
+        "High-Flyer",
+        "Liang Wenfeng",
+        "China AI"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg (@business) on X: DeepSeek planning IPO at around $250 billion valuation, Reuters reported",
+          "url": "https://x.com/business/status/2130993442071159104"
+        },
+        {
+          "name": "Reuters via Investing.com: DeepSeek weighs $250 billion IPO valuation, filing by early February",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482"
+        },
+        {
+          "name": "Bloomberg: DeepSeek plans IPO at $250 billion valuation, report says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports"
+        },
+        {
+          "name": "NDTV Profit: DeepSeek was worth $90 billion in October, now it wants a $250 billion IPO",
+          "url": "https://www.ndtvprofit.com/markets/deepseek-was-worth-90-billion-in-october-now-it-wants-a-250-billion-ipo-12444320"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "DeepSeek, the Hangzhou-based developer behind the R1 and V4 model families, is aiming for a valuation of roughly $250 billion in a planned initial public offering in Shanghai, Reuters reported on Thursday, citing two people with knowledge of the matter. Bloomberg relayed the report shortly afterwards."
+        },
+        {
+          "type": "p",
+          "text": "According to Reuters, the company intends to file its listing documents by 6 February 2027, around the start of the Lunar New Year holiday. The people expect the application to go through a faster regulatory review, which would put a debut on Shanghai's Nasdaq-style STAR Market at around the middle of 2027. Reuters said neither the timetable nor the valuation is final, and both could change with market conditions. DeepSeek did not respond to Reuters' request for comment."
+        },
+        {
+          "type": "h2",
+          "text": "A near-threefold jump in two months"
+        },
+        {
+          "type": "p",
+          "text": "The target would mark a steep rise from DeepSeek's most recent private pricing. Reuters, citing several people, said the company was valued at more than 600 billion yuan, about $90 billion, after a funding round of more than 100 billion yuan that closed in October. In June, filings by two of its Chinese investors put its value at 350.88 billion yuan, around $52 billion, in its first external round of $7.4 billion."
+        },
+        {
+          "type": "p",
+          "text": "It is not clear how DeepSeek expects to justify the higher figure, and its financial details have not been made public. One of Reuters' sources said the company expects revenue to get a significant lift from price increases and wider institutional adoption of its models. In August DeepSeek formally released V4 Pro, priced several times above its V4 Flash model, in a move to turn stronger benchmark results into a premium product."
+        },
+        {
+          "type": "h2",
+          "text": "Chips and distillation pressure"
+        },
+        {
+          "type": "p",
+          "text": "The plan comes against a difficult backdrop for Chinese AI. New US export restrictions on advanced chips, together with Washington's crackdown on distillation (training models on the outputs of more capable systems), have weighed on Chinese developers. Reuters reported in late November that the rules had caused at least one company to delay a new model. Analysts have said firms including DeepSeek increasingly have to rely on domestic chips, and listed Chinese tech companies have seen valuations fall over demand and access concerns."
+        },
+        {
+          "type": "p",
+          "text": "DeepSeek is controlled by the hedge fund Zhejiang High-Flyer Asset Management, NDTV Profit reported. Its backers include Tencent, CATL and the state-backed National Artificial Intelligence Industry Investment Fund."
+        },
+        {
+          "type": "p",
+          "text": "The company rose to global prominence in January 2025, when it released R1 and said the model matched or beat leading US systems on some tests at a fraction of the training cost, a claim that briefly shook chip and technology stocks worldwide."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "If DeepSeek files on schedule, its prospectus would give the first detailed public look at its revenue, costs and compute spending. A listing near $250 billion would rank among the largest Chinese market debuts in years and set a benchmark for other Chinese AI labs weighing a move to public markets."
+        }
+      ]
     }
   ];
 })();
