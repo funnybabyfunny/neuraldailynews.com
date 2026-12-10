@@ -4481,6 +4481,104 @@
           "text": "The disclosure comes as AI companies face growing scrutiny over the power and water demands of their data-centre build-outs. The full methodology is set out in OpenAI's technical report."
         }
       ]
+    },
+    /* ---- published 2026-12-10T02:18:23Z ---- */
+    {
+      "slug": "fed-warsh-ai-cyberattack-risk-financial-system-white-house-roundtable",
+      "title": "Fed's Kevin Warsh warns AI-powered attacks threaten US financial system as White House meets bank CEOs",
+      "dek": "Fed Chair Kevin Warsh said bad actors are using AI to disrupt the US financial system, on the day Trump's AI task force met Jamie Dimon and other CEOs on AI hacks.",
+      "category": "ai-policy",
+      "subcat": "Security",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-10T02:18:23Z",
+      "readMins": 3,
+      "tags": [
+        "Kevin Warsh",
+        "Federal Reserve",
+        "AI cybersecurity",
+        "Jamie Dimon",
+        "David Solomon",
+        "White House",
+        "Critical infrastructure"
+      ],
+      "imageUrl": "assets/img/news/fed-warsh-ai-cyberattack-risk-financial-system-white-house-roundtable.jpg",
+      "imageAlt": "Official portrait of Kevin Warsh",
+      "imageCaption": "File photo: Kevin Warsh in an official Federal Reserve portrait.",
+      "imageCredit": "Federal Reserve via Wikimedia Commons (Public domain)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Fed Chair Kevin Warsh says the Fed is working to shore up the financial system against AI risks",
+          "url": "https://x.com/Reuters/status/2130847467906412681"
+        },
+        {
+          "name": "Bloomberg on X: Dimon and Solomon stress cooperation with government at Trump AI task force meeting",
+          "url": "https://x.com/business/status/2130846222281839071"
+        },
+        {
+          "name": "The Washington Post: AI-powered cyber attacks threaten the financial system, Fed chief says",
+          "url": "https://www.washingtonpost.com/business/2026/12/09/fed-chair-warsh-worries-ai-cyberattacks-could-disrupt-financial-system/"
+        },
+        {
+          "name": "Reuters via Investing.com: Trump meets with AI advisers, corporate executives about AI-powered hacks",
+          "url": "https://www.investing.com/news/stock-market-news/trump-meets-with-ai-advisers-corporate-executives-about-aipowered-hacks-5077737"
+        },
+        {
+          "name": "CBS News: Fed Chair Kevin Warsh press conference, full video",
+          "url": "https://www.youtube.com/watch?v=Z9TCbLHz17Q"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Federal Reserve Chair Kevin Warsh used his news conference on Wednesday to warn that advanced artificial intelligence is being turned against the US financial system, saying the central bank is working with other agencies to harden defences. The remarks came in his opening statement after the Fed raised interest rates by a quarter of a percentage point, and on the same day President Donald Trump met bank and infrastructure chief executives to discuss AI-driven hacking."
+        },
+        {
+          "type": "h2",
+          "text": "What Warsh said"
+        },
+        {
+          "type": "p",
+          "text": "Warsh said advances in what he called super intelligence were having a significant effect on the US economy and on the economies of its largest trading partners, and that the technology holds great promise."
+        },
+        {
+          "type": "quote",
+          "text": "We're right to be concerned that bad actors are using these new technologies to disrupt the US financial system. At the Fed, we're alert to these risks.",
+          "cite": "Kevin Warsh, Federal Reserve chair, December 9 press conference"
+        },
+        {
+          "type": "p",
+          "text": "He said the Fed was working with counterparts across the government to address vulnerabilities and defend infrastructure and critical systems, and that, as a supervisor of thousands of banks, it was pushing institutions to improve both preparedness and resilience. Asked by a Fox Business reporter about the risk of an attack spreading from a bank to the Fed itself, Warsh said that when the Fed speaks to banks about the economy, they immediately turn the discussion to cyber, adding that the issue is top of mind for the central bank too. \"We're on the case,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "The Washington Post described the comments as a high-profile alert about a risk that US central bankers have been flagging all year. Reuters also highlighted Warsh's remarks in a post on X."
+        },
+        {
+          "type": "h2",
+          "text": "White House roundtable with CEOs"
+        },
+        {
+          "type": "p",
+          "text": "Hours earlier, Trump met his AI advisers and private-sector executives to discuss AI-driven cybersecurity risks, Reuters reported, citing a White House statement. Attendees included Vice President JD Vance, JPMorgan Chase chief executive Jamie Dimon, Goldman Sachs chief executive David Solomon and Southern Co chief executive Chris Womack."
+        },
+        {
+          "type": "p",
+          "text": "According to Reuters, the group discussed how to reduce AI threats to critical infrastructure, the sectors such as banking, energy and emergency services whose disruption could cause widespread harm. The White House statement said officials urged the companies to tell the government about cyberattacks. Bloomberg reported that executives including Dimon and Solomon stressed the need for close cooperation with the US government to protect critical infrastructure. No new mandatory rules were announced, according to reports of the meeting."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The two events put AI-enabled cyber risk at the centre of US economic policy on a day otherwise dominated by the Fed's rate decision. Reuters said the administration faces mounting pressure to act after a rise in hacks attributed to increasingly automated tools. Neither the Fed nor the White House set out specific new requirements for banks or infrastructure operators on Wednesday, leaving supervision and voluntary information-sharing as the main tools for now."
+        }
+      ]
     }
   ];
 })();
