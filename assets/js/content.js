@@ -4738,6 +4738,110 @@
           "text": "For the AI industry, the episode is a test of how far debt-funded data center buildouts can stretch as frontier labs sign multi-year compute contracts worth tens of billions of dollars. CoinDesk reported that news of the pause weighed on risk markets late on Wednesday. The next milestone is the February financing deadline reported by the FT, and whether Anthropic keeps the contract in place while construction is on hold."
         }
       ]
+    },
+    /* ---- published 2026-12-10T05:47:04Z ---- */
+    {
+      "slug": "tsmc-november-2026-revenue-63-percent-ai-chip-demand",
+      "title": "TSMC November revenue jumps 63.5% to NT$561.9 billion as AI chip demand holds",
+      "dek": "TSMC's November 2026 sales rose 63.5% year on year to NT$561.91 billion, its second-best month ever, with January–November revenue up 45.3%.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "HSINCHU",
+      "dateISO": "2026-12-10T05:47:04Z",
+      "readMins": 2,
+      "tags": [
+        "TSMC",
+        "Taiwan Semiconductor",
+        "AI chips",
+        "Semiconductors",
+        "Monthly revenue",
+        "C.C. Wei"
+      ],
+      "imageUrl": "assets/img/news/tsmc-november-2026-revenue-63-percent-ai-chip-demand.jpg",
+      "imageAlt": "TSMC Fab 12A building in Hsinchu",
+      "imageCaption": "File photo: TSMC's Fab 12A in Hsinchu, Taiwan.",
+      "imageCredit": "曾 成訓 via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "TSMC: November 2026 Revenue Report",
+          "url": "https://pr.tsmc.com/english/news/3361"
+        },
+        {
+          "name": "FirstSquawk on X: TSMC November sales up 63.5%",
+          "url": "https://x.com/FirstSquawk/status/2130898287612072299"
+        },
+        {
+          "name": "ETtoday: TSMC November revenue second-highest on record",
+          "url": "https://finance.ettoday.net/news/3286566"
+        },
+        {
+          "name": "Bloomberg on X: Fitch warns on AI debt boom",
+          "url": "https://x.com/business/status/2130900331529740555"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "TSMC reported consolidated revenue of about NT$561.91 billion for November 2026, up 63.5% from a year earlier, the contract chipmaker said in its monthly revenue report on Wednesday, 10 December. The figure was 4.3% below October but, according to Taiwan's ETtoday, still the second-highest monthly total in the company's history."
+        },
+        {
+          "type": "h2",
+          "text": "The numbers"
+        },
+        {
+          "type": "p",
+          "text": "Revenue for January through November reached NT$5,047.52 billion, up 45.3% from the same period of 2025, TSMC said. That puts the company above NT$5 trillion in cumulative sales with one month of the year still to report."
+        },
+        {
+          "type": "p",
+          "text": "October remains the record month at roughly NT$586.89 billion, ETtoday reported. Taken together, October and November brought in about NT$1.149 trillion, which the outlet said shows that demand for advanced process technology continues to support fourth-quarter results."
+        },
+        {
+          "type": "p",
+          "text": "The headline growth figure was first flagged on X by the markets account FirstSquawk shortly after the release."
+        },
+        {
+          "type": "h2",
+          "text": "What it means for the quarter"
+        },
+        {
+          "type": "p",
+          "text": "At its most recent earnings call, TSMC guided fourth-quarter revenue to between US$52.3 billion and US$54.3 billion. ETtoday calculated that, at the company's stated exchange-rate assumption of NT$31.8 to the dollar, that range equals roughly NT$1.663 trillion to NT$1.727 trillion. On that basis, December revenue would need to reach about NT$514.3 billion for the quarter to hit the low end of guidance in Taiwan-dollar terms."
+        },
+        {
+          "type": "p",
+          "text": "The company has previously forecast US-dollar revenue growth of about 44% for full-year 2026, ETtoday said."
+        },
+        {
+          "type": "h2",
+          "text": "AI demand versus consumer softness"
+        },
+        {
+          "type": "p",
+          "text": "TSMC manufactures most of the world's leading-edge AI accelerators and data-centre processors, which makes its monthly sales one of the earliest hard data points on spending for AI infrastructure. According to ETtoday, chairman C.C. Wei said at the last earnings call that AI-related demand remains strong and that advanced-node customers have shown no sign of slowing."
+        },
+        {
+          "type": "p",
+          "text": "Wei also pointed to pressure in consumer and price-sensitive markets, where rising component costs and macroeconomic uncertainty are weighing on demand, and said the company is taking a cautious approach to planning for 2027, the outlet reported."
+        },
+        {
+          "type": "p",
+          "text": "The release comes as investors grow more watchful of how the AI build-out is funded. On the same day, Bloomberg reported that ratings agency Fitch warned the fast growth of debt financing for AI infrastructure is increasing the risk of losses spreading across financial markets."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "TSMC will publish December revenue in early January, which will show whether it met its fourth-quarter guidance. Full quarterly results and the company's first outlook for 2027 are expected at its January earnings call."
+        }
+      ]
     }
   ];
 })();
