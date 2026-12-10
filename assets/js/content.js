@@ -5035,6 +5035,78 @@
           "text": "The findings land as AI companies expand data center construction and push AI tools into classrooms and workplaces, two areas where public concern has risen fastest in Pew's data. The results add to pressure on lawmakers debating how far to regulate the technology. Pew's full report and topline data are available on its website."
         }
       ]
+    },
+    /* ---- published 2026-12-10T09:43:39Z ---- */
+    {
+      "slug": "chatgpt-down-openai-investigating-web-conversation-errors-december-10",
+      "title": "ChatGPT down? OpenAI investigating errors loading ChatGPT conversations on the web",
+      "dek": "OpenAI's status page reports elevated errors loading ChatGPT conversations on the web and Dots chatrooms, plus setup failures in ChatGPT Work, from 09:32 GMT.",
+      "category": "ai-tools",
+      "subcat": "ChatGPT",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-10T09:43:39Z",
+      "readMins": 2,
+      "tags": [
+        "ChatGPT",
+        "OpenAI",
+        "ChatGPT outage",
+        "ChatGPT Work",
+        "Dots",
+        "Status page"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "OpenAI status: Elevated errors with ChatGPT web conversations, Dots chatrooms and ChatGPT Work",
+          "url": "https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN"
+        },
+        {
+          "name": "First Squawk on X: OpenAI investigating errors preventing ChatGPT conversations from loading on the web",
+          "url": "https://x.com/FirstSquawk/status/2130961284271346022"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI said on Thursday it was investigating errors that are preventing some ChatGPT conversations from loading on the web, according to an incident posted on the company's official status page."
+        },
+        {
+          "type": "p",
+          "text": "The incident, titled \"Elevated errors with ChatGPT web conversations, Dots chatrooms and ChatGPT Work\", was opened at 09:32 GMT on December 10. In its first update, OpenAI wrote: \"We are investigating errors loading ChatGPT conversations on the web and Dots chatrooms, along with setup failures in ChatGPT Work.\" The status page classed the incident's impact as minor at the time of its first update."
+        },
+        {
+          "type": "p",
+          "text": "The problem was also flagged on X by the market news account First Squawk, which reported that OpenAI was investigating errors preventing ChatGPT conversations from loading on the web."
+        },
+        {
+          "type": "h2",
+          "text": "What is affected"
+        },
+        {
+          "type": "p",
+          "text": "According to the status page, the issue covers three areas: loading existing ChatGPT conversations in the web version of the service, Dots chatrooms, and the setup of ChatGPT Work. OpenAI has not said what caused the errors, how many users are affected or when it expects a fix. Its update did not mention the ChatGPT mobile apps or the API."
+        },
+        {
+          "type": "h2",
+          "text": "Second disruption this week"
+        },
+        {
+          "type": "p",
+          "text": "It is the second ChatGPT incident on OpenAI's status page this week. On December 8, the company reported elevated errors with ChatGPT conversations; that incident was marked identified at 07:00 GMT, and OpenAI said at 07:04 GMT that all affected services were operating normally again. Earlier in the month, OpenAI also logged intermittent errors when starting or resuming Codex Cloud tasks, an incident that opened on December 4 and was marked resolved on December 7."
+        },
+        {
+          "type": "h2",
+          "text": "What users can do"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI posts updates on incidents at status.openai.com, which is the most reliable place to check whether a problem is on the company's side. Neural Daily News will update this story when OpenAI reports that the issue has been identified or resolved."
+        }
+      ]
     }
   ];
 })();
