@@ -4947,6 +4947,94 @@
           "text": "CISA, the FBI and the Labor Department did not immediately respond to CNBC's requests for comment. States are expected to bring portals back online as they finish their reviews, and the inspector general's investigation may show whether the attacks were coordinated and how much money, if any, was paid out fraudulently."
         }
       ]
+    },
+    /* ---- published 2026-12-10T08:41:29Z ---- */
+    {
+      "slug": "pew-survey-americans-ai-views-more-negative-2026",
+      "title": "Pew survey: Americans' views of AI turn more negative in 2026, 72% say AI is moving too fast",
+      "dek": "A Pew Research Center survey of 5,273 US adults finds 52% now expect AI to harm the environment, up from 25% in 2024, with young adults driving the shift.",
+      "category": "ai-policy",
+      "subcat": "Surveys",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-10T08:41:29Z",
+      "readMins": 2,
+      "tags": [
+        "Pew Research Center",
+        "AI public opinion",
+        "AI regulation",
+        "AI environment",
+        "United States",
+        "Survey"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Pew Research Center: Americans' Views of AI Turned More Negative in 2026",
+          "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+        },
+        {
+          "name": "Pew Research Center: survey topline (PDF)",
+          "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PI_2026.12.09_AI-Attitudes_TOPLINE.pdf"
+        },
+        {
+          "name": "NDTV on X: AI backlash grows in US, Pew survey",
+          "url": "https://x.com/ndtv/status/2130945581363396775"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Americans have grown markedly more pessimistic about artificial intelligence over the past two years, according to a Pew Research Center survey published on December 9. The study of 5,273 US adults, conducted from October 12 to 18, found rising concern about AI's effect on the environment, schools, the economy and society at large."
+        },
+        {
+          "type": "h2",
+          "text": "Environment and education concerns jump"
+        },
+        {
+          "type": "p",
+          "text": "The sharpest change is on the environment. Pew found that 52% of US adults now expect AI to have a negative impact on the environment over the next 20 years, up from 25% in 2024. The share expecting AI to hurt K-12 education rose from 34% to 51% over the same period."
+        },
+        {
+          "type": "p",
+          "text": "Negative expectations also grew for arts and entertainment (39% to 52%), the economy (31% to 44%), personal relationships (47% to 56%) and how people do their jobs (36% to 44%). Medical care remains the only area where Pew says Americans expect AI to help more than harm, though negative views there edged up from 19% to 25%. Views on AI's role in news and elections were already skeptical and changed little."
+        },
+        {
+          "type": "h2",
+          "text": "Young adults drive the shift"
+        },
+        {
+          "type": "p",
+          "text": "Adults under 30 became more negative in all ten areas Pew asked about. Among 18- to 29-year-olds, the share expecting AI to harm the environment nearly tripled, from 27% to 74%, compared with 35% of those 65 and older. Some 54% of under-30s say AI will affect society negatively, against 39% of people 65 and over."
+        },
+        {
+          "type": "p",
+          "text": "Across all ages, 45% now expect AI to have a negative impact on society over the next two decades, up from 40% in February 2026, while 36% expect it to affect them personally in a bad way, up from 31%."
+        },
+        {
+          "type": "h2",
+          "text": "Pace, harm and regulation"
+        },
+        {
+          "type": "p",
+          "text": "The survey found that 72% of Americans think AI is advancing too quickly, up from 63% in February. Only 2% say it is moving too slowly. About 42% now say it is extremely or very likely that AI will cause major harm to humans in the next 20 years, up from 35% in 2024."
+        },
+        {
+          "type": "p",
+          "text": "On control, 51% say they have little or no say over whether AI is used in their lives, down from 59% in 2024, and 60% want more control. On policy, 62% say their bigger worry is that the US government will not go far enough in regulating AI, up from 58% in 2024."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The findings land as AI companies expand data center construction and push AI tools into classrooms and workplaces, two areas where public concern has risen fastest in Pew's data. The results add to pressure on lawmakers debating how far to regulate the technology. Pew's full report and topline data are available on its website."
+        }
+      ]
     }
   ];
 })();
