@@ -4661,6 +4661,83 @@
           "text": "The debate now moves to US operators and lawmakers. Some China hawks want American data centers barred from serving Chinese customers, while people in the data-center industry say those customers bring in significant revenue, the Journal reported. Operators may also decide on their own to refuse Chinese clients or limit what they can do with advanced Nvidia hardware."
         }
       ]
+    },
+    /* ---- published 2026-12-10T04:39:33Z ---- */
+    {
+      "slug": "nscale-pauses-anthropic-45-billion-monarch-data-center-west-virginia-financing",
+      "title": "Nscale pauses Anthropic's $45 billion Monarch data center in West Virginia as financing stalls",
+      "dek": "Nvidia-backed Nscale is ramping down construction at its Monarch Compute Campus, the site behind a $45 billion Anthropic deal, until financing closes in early 2027.",
+      "category": "ai-business",
+      "subcat": "Data centers",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "LONDON",
+      "dateISO": "2026-12-10T04:39:33Z",
+      "readMins": 2,
+      "tags": [
+        "Nscale",
+        "Anthropic",
+        "Monarch Compute Campus",
+        "West Virginia",
+        "Nvidia",
+        "AI data centers",
+        "Anyscale"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "First Squawk on X: Nscale halts development of $45 billion data centre project for Anthropic, FT reports",
+          "url": "https://x.com/FirstSquawk/status/2130872235787440153"
+        },
+        {
+          "name": "Investing.com (Reuters): Nscale to temporarily pause construction of Anthropic data centre",
+          "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-construction-of-anthropic-data-centre-5078012"
+        },
+        {
+          "name": "CoinDesk: UK's Nscale pauses construction on $45 billion Anthropic data center",
+          "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "UK-based AI infrastructure company Nscale is temporarily pausing construction of its Monarch Compute Campus in West Virginia, the flagship site meant to supply computing capacity to Anthropic under a $45 billion contract, the company confirmed after the Financial Times and Bloomberg reported the move."
+        },
+        {
+          "type": "p",
+          "text": "An Nscale spokesperson said in a statement posted on Facebook that the company was beginning a managed ramp-down of work at the campus, according to Reuters reporting carried by Investing.com. The pause will happen in stages rather than as an immediate sitewide shutdown, and critical crews will stay on site to maintain safety and compliance, the spokesperson said."
+        },
+        {
+          "type": "h2",
+          "text": "Financing not yet secured"
+        },
+        {
+          "type": "p",
+          "text": "Nscale said full financing for the project had not yet been secured and that current market conditions were stretching out the process. It expects financing to close in the first quarter of 2027, when it intends to resume construction, CoinDesk and Reuters reported. The company said it had already invested substantially in Monarch and that the build had moved at an accelerated pace."
+        },
+        {
+          "type": "p",
+          "text": "According to the Financial Times, Nscale has until February to secure financing for construction and for buying graphics processing units, and is in talks with Nvidia about a potential credit backstop. The FT reported that Nscale told investors it expects to spend about $10.5 billion on power and the shell of the campus's first facility, plus up to $22 billion on the chips and servers needed to fulfil the Anthropic contract."
+        },
+        {
+          "type": "h2",
+          "text": "Risk to the Anthropic deal"
+        },
+        {
+          "type": "p",
+          "text": "The delay creates uncertainty around the agreement with Anthropic. Nscale has previously disclosed that Anthropic can terminate the contract if financing or delivery deadlines are missed, and the FT reported that Anthropic's exclusivity period over a second building at the site has expired."
+        },
+        {
+          "type": "p",
+          "text": "The pause follows other signs of strain. Nscale recently delayed a planned $35 billion initial public offering into next year, the FT reported, and on Wednesday walked away from a previously agreed $1.65 billion acquisition of software platform Anyscale, CoinDesk reported. Nscale has also slowed hiring and cut spending in recent months, according to the Reuters report."
+        },
+        {
+          "type": "p",
+          "text": "For the AI industry, the episode is a test of how far debt-funded data center buildouts can stretch as frontier labs sign multi-year compute contracts worth tens of billions of dollars. CoinDesk reported that news of the pause weighed on risk markets late on Wednesday. The next milestone is the February financing deadline reported by the FT, and whether Anthropic keeps the contract in place while construction is on hold."
+        }
+      ]
     }
   ];
 })();
