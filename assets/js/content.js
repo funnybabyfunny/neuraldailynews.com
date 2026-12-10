@@ -5107,6 +5107,91 @@
           "text": "OpenAI posts updates on incidents at status.openai.com, which is the most reliable place to check whether a problem is on the company's side. Neural Daily News will update this story when OpenAI reports that the issue has been identified or resolved."
         }
       ]
+    },
+    /* ---- published 2026-12-10T10:53:12Z ---- */
+    {
+      "slug": "alibaba-qwen-svg-code-based-multimodal-generation-image-video-audio",
+      "title": "Alibaba's Qwen unveils Qwen-SVG, generating images, video, text and audio entirely as code",
+      "dek": "Alibaba's Qwen team introduced Qwen-SVG, a research approach that represents pictures, motion, text and sound as readable, editable SVG and JavaScript code.",
+      "category": "ai-models",
+      "subcat": "Multimodal",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "HANGZHOU",
+      "dateISO": "2026-12-10T10:53:12Z",
+      "readMins": 3,
+      "tags": [
+        "Qwen",
+        "Alibaba",
+        "Qwen-SVG",
+        "SVG",
+        "Multimodal AI",
+        "Audio generation",
+        "Code generation"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Qwen (@Alibaba_Qwen) on X: Introducing Qwen-SVG",
+          "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007"
+        },
+        {
+          "name": "QwenLM/Qwen-SVG on GitHub: README and technical report",
+          "url": "https://github.com/QwenLM/Qwen-SVG"
+        },
+        {
+          "name": "Qwen official Weibo statement (via Sina)",
+          "url": "https://www.sina.cn/news/detail/5374640039921132.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Alibaba's Qwen team on Thursday introduced Qwen-SVG, a research project that generates images, video, typography and audio as plain code rather than as pixels or waveforms. The team announced it in a post on X and in a matching statement on its official Weibo account, describing it as its \"first take on unifying vision, language, and audio generation, all in pure code.\""
+        },
+        {
+          "type": "p",
+          "text": "Instead of having a model produce an opaque grid of pixels or a raw audio signal, Qwen-SVG writes its output as SVG markup that a web browser renders directly. According to the project's GitHub README, the system is split into four parts that share a single file format."
+        },
+        {
+          "type": "h2",
+          "text": "Four modes in one representation"
+        },
+        {
+          "type": "p",
+          "text": "CodeImage draws objects from paths and basic shapes, using gradients for lighting and materials and grouping elements by object or part, so that individual pieces of a picture can be located and edited afterwards. CodeVideo adds motion by attaching timed transforms or CSS keyframes that move, rotate and scale those objects. CodeLanguage handles text in two ways: as editable multilingual typesetting controlled by font, position and spacing, or as vector paths that trace letterforms and calligraphy."
+        },
+        {
+          "type": "p",
+          "text": "The audio component, CodeAudio, is the part the team singled out as new. It stores sound as quantized cosine coefficients plus a low-level noise envelope and gain parameters. A JavaScript decoder in the browser reads those values, synthesises each window of the waveform and overlaps the windows to produce playable speech, sound effects or music. \"That's the new part: images, video, and voice now share one representation,\" the Qwen account wrote."
+        },
+        {
+          "type": "p",
+          "text": "The README shows a single SVG file in which all four modes work together: an animated cartoon scene where the drawing, its movement, on-screen subtitles and the character's voice are all encoded in the same document."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Most image, video and speech generators work in hidden latent spaces, which makes their outputs hard to inspect or adjust after the fact. The Qwen team argues that writing every modality as explicit code makes results \"readable, editable, executable,\" and frames the work as a move from \"perceptual realism\" towards \"semantic unity\" and from black-box sampling to controllable creation. In its Weibo statement the team said it hopes the approach can be linked to reasoning, tool use and interaction with environments."
+        },
+        {
+          "type": "p",
+          "text": "The trade-off is fidelity. Vector code is well suited to illustrations, diagrams, animation and lightweight audio, but it is not designed to match the photorealism of pixel-based diffusion models, and the team itself calls Qwen-SVG \"just a starting point.\""
+        },
+        {
+          "type": "p",
+          "text": "The release includes a project homepage, a blog post, a technical report and a public GitHub repository under the QwenLM organisation. The repository was created on 8 December. The announcement does not say whether trained model weights or an API will be made available, or how Qwen-SVG compares with existing systems on benchmarks."
+        },
+        {
+          "type": "p",
+          "text": "The Qwen team has shipped a steady run of open models over the past two years, including the Qwen-Omni family of speech-and-vision models. Qwen-SVG takes a different route from those systems: rather than building a bigger multimodal network, it changes what the model outputs."
+        }
+      ]
     }
   ];
 })();
