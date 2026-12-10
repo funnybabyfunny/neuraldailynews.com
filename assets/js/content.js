@@ -4579,6 +4579,88 @@
           "text": "The two events put AI-enabled cyber risk at the centre of US economic policy on a day otherwise dominated by the Fed's rate decision. Reuters said the administration faces mounting pressure to act after a rise in hacks attributed to increasingly automated tools. Neither the Fed nor the White House set out specific new requirements for banks or infrastructure operators on Wednesday, leaving supervision and voluntary information-sharing as the main tools for now."
         }
       ]
+    },
+    /* ---- published 2026-12-10T03:38:06Z ---- */
+    {
+      "slug": "chinese-ai-firms-rent-nvidia-chips-us-data-centers-export-controls-wsj",
+      "title": "Chinese AI firms look to rent Nvidia chips in US data centers as export rules tighten, WSJ reports",
+      "dek": "New US licensing rules on remote access in Southeast Asia are pushing some Chinese AI companies to seek Nvidia computing power inside America, the Wall Street Journal reported.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-10T03:38:06Z",
+      "readMins": 3,
+      "tags": [
+        "Nvidia",
+        "China",
+        "Export controls",
+        "AI chips",
+        "Data centers",
+        "Huawei",
+        "Malaysia"
+      ],
+      "imageUrl": "assets/img/news/chinese-ai-firms-rent-nvidia-chips-us-data-centers-export-controls-wsj.jpg",
+      "imageAlt": "Nvidia keynote stage at CES 2025 showing Blackwell GPUs",
+      "imageCaption": "File photo: Nvidia presents its Blackwell-generation GPUs at CES 2025 in Las Vegas.",
+      "imageCredit": "Pronoia via Wikimedia Commons (CC0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "First Squawk on X: WSJ reports Chinese firms seek Nvidia chip access in America",
+          "url": "https://x.com/FirstSquawk/status/2130869285274914993"
+        },
+        {
+          "name": "Wall Street Journal via Dow Jones: Chinese tech is trying to access Nvidia chips in America to skirt export controls",
+          "url": "https://www.itiger.com/news/2690839102"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Some Chinese artificial-intelligence companies are trying to rent access to Nvidia chips in US data centers after Washington made it harder to reach that computing power through facilities in Southeast Asia, the Wall Street Journal reported on Thursday."
+        },
+        {
+          "type": "p",
+          "text": "The report describes a Beijing-based executive, Lydia Zhang, whose company builds AI video-generation models, spending a week in Silicon Valley in late November to test whether such an arrangement could work. According to the Journal, her company had signed a contract in August with a data center in Malaysia to use Nvidia computing power, a deal now at risk under US rules introduced in November."
+        },
+        {
+          "type": "h2",
+          "text": "What changed in November"
+        },
+        {
+          "type": "p",
+          "text": "The November rules require many Chinese companies to obtain a license for remote-access arrangements, and they single out Malaysia and three other Southeast Asian countries for stricter treatment, the Journal reported. Leasing computing capacity inside the United States remains generally legal under current rules, the paper said, but many Chinese customers had preferred Southeast Asia because it is closer and cheaper."
+        },
+        {
+          "type": "quote",
+          "text": "If we could get enough computing power at home, I would never come to the U.S. for it",
+          "cite": "Lydia Zhang, Chinese AI executive, to the Wall Street Journal"
+        },
+        {
+          "type": "p",
+          "text": "The Journal also reported that Southeast Asia has served as a route for smuggling Nvidia's most advanced chips into China, citing industry executives and criminal indictments. It said traders have looked as far as Europe and South America, and cited shipping documents showing a Norway-based exporter sent four servers, each with eight Nvidia Blackwell B300 chips, from the Czech Republic to Hong Kong in September, before they went on to a reseller in Shenzhen. That channel later closed after European partners pulled out in light of the new US rules, according to the reseller quoted by the paper."
+        },
+        {
+          "type": "h2",
+          "text": "Huawei gap and supply squeeze"
+        },
+        {
+          "type": "p",
+          "text": "Domestic alternatives remain limited. The report said Chinese firms are using Huawei's Ascend 950DT for inference, and that data released by DeepSeek put the chip at roughly 30% to 40% of the inference efficiency of one of Nvidia's advanced Blackwell parts. Companies are compensating by building larger Huawei clusters, but supply is tight and new orders could take up to a year to fill, people familiar with the matter told the paper."
+        },
+        {
+          "type": "p",
+          "text": "Antonia Hmaidi, head of program at the Mercator Institute for China Studies in Berlin, told the Journal that \"export controls are porous but not meaningless.\" Erich Grunewald, a senior researcher at the Institute for AI Policy and Strategy, said renting US capacity likely lets Chinese firms redirect chips already in China to other work."
+        },
+        {
+          "type": "p",
+          "text": "The debate now moves to US operators and lawmakers. Some China hawks want American data centers barred from serving Chinese customers, while people in the data-center industry say those customers bring in significant revenue, the Journal reported. Operators may also decide on their own to refuse Chinese clients or limit what they can do with advanced Nvidia hardware."
+        }
+      ]
     }
   ];
 })();
