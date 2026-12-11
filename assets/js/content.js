@@ -5680,6 +5680,108 @@
           "text": "Competition among proactive AI agents has intensified in recent months, Moneycontrol noted, pointing to the launch of OpenAI's Dots, Anthropic's Claude Duet and Google's Tasks alongside Meta's Muse. With the December 14 deadline approaching, affected Instinct users in the US, India and other restricted markets have until then to move to one of the startup's other channels."
         }
       ]
+    },
+    /* ---- published 2026-12-11T08:21:59Z ---- */
+    {
+      "slug": "dario-amodei-time-2026-person-of-the-year-anthropic",
+      "title": "Dario Amodei named TIME's 2026 Person of the Year for leading the AI race",
+      "dek": "TIME named Anthropic co-founder and CEO Dario Amodei its 2026 Person of the Year, citing his role in AI's rapid rise and the debate over its promise and risks.",
+      "category": "ai-business",
+      "subcat": "People",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "NEW YORK",
+      "dateISO": "2026-12-11T08:21:59Z",
+      "readMins": 3,
+      "tags": [
+        "Dario Amodei",
+        "TIME Person of the Year",
+        "Anthropic",
+        "Claude",
+        "artificial intelligence",
+        "Sam Jacobs",
+        "Billy Perrigo"
+      ],
+      "imageUrl": "assets/img/news/dario-amodei-time-2026-person-of-the-year-anthropic.jpg",
+      "imageAlt": "Dario Amodei speaking on stage at TechCrunch Disrupt 2023",
+      "imageCaption": "File photo: Dario Amodei, co-founder and CEO of Anthropic, at TechCrunch Disrupt 2023.",
+      "imageCredit": "TechCrunch via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Al Arabiya English on X: Anthropic CEO Dario Amodei is TIME's 2026 Person of the Year",
+          "url": "https://x.com/AlArabiya_Eng/status/2131302370499756352"
+        },
+        {
+          "name": "TIME via PR Newswire: TIME Names the 2026 TIME Person of the Year: Dario Amodei",
+          "url": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+        },
+        {
+          "name": "The Next Web: Time names Anthropic's Dario Amodei its 2026 Person of the Year",
+          "url": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "TIME has named Anthropic co-founder and chief executive Dario Amodei its 2026 Person of the Year, recognising his role in the rapid advance of artificial intelligence and in the global race to develop it. The magazine announced the choice on Thursday, December 10, in a statement distributed by PR Newswire."
+        },
+        {
+          "type": "p",
+          "text": "Al Arabiya English reported the selection in a post on X on Friday, describing Amodei as having been recognised \"for his role in advancing artificial intelligence and shaping the global race to develop the technology,\" while noting both its potential benefits and risks."
+        },
+        {
+          "type": "h2",
+          "text": "Why TIME chose Amodei"
+        },
+        {
+          "type": "p",
+          "text": "In his letter to readers, TIME editor-in-chief Sam Jacobs wrote that it is \"increasingly certain\" that AI \"will change us all.\" He added: \"Again and again, the biggest stories of the year led back to AI's exploding capabilities and, remarkably often, to Amodei himself… More than anyone else, Amodei is the author of this dizzying moment.\""
+        },
+        {
+          "type": "quote",
+          "text": "For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-defining race, Dario Amodei is TIME's 2026 Person of the Year.",
+          "cite": "Sam Jacobs, TIME editor-in-chief, in his letter on the choice"
+        },
+        {
+          "type": "p",
+          "text": "TIME chief executive Jessica Sibley said the selection \"reflects AI's profound impact\" and builds on the magazine's reporting on how the technology is reshaping the world. TIME notes that since 1927 its editors have named a Person of the Year to recognise the person or group with the greatest influence on the events of the year, for better or worse, and that the title is not an honour or an award."
+        },
+        {
+          "type": "h2",
+          "text": "Inside the cover story"
+        },
+        {
+          "type": "p",
+          "text": "The cover story, written by TIME correspondent Billy Perrigo, describes Anthropic as having gone from \"an oddball upstart\" to \"the pacesetter in a race with civilizational stakes.\" It puts Amodei's fortune at about $28 billion, while saying that appears to matter far less to him than having \"his hands on the steering wheel of a technology poised to transform the planet.\""
+        },
+        {
+          "type": "p",
+          "text": "The profile draws on two in-depth interviews with Amodei, including an hour-long conversation at Anthropic's San Francisco headquarters on November 30, and on dozens of hours of interviews with more than 40 people, including co-founders and competitors, current and former colleagues, investors, researchers, AI-safety experts and senior US government officials, TIME said."
+        },
+        {
+          "type": "p",
+          "text": "The Next Web reported that Amodei appeared on TIME's cover a year earlier as one of the \"Architects of AI,\" and that the magazine called the 43-year-old \"a prophet of the AI age.\" It said he is the eighth solo business leader to receive the title, a group that includes Intel's Andy Grove, Amazon's Jeff Bezos, Facebook's Mark Zuckerberg and SpaceX's Elon Musk."
+        },
+        {
+          "type": "p",
+          "text": "According to The Next Web's account of the profile, the story also covers Anthropic's disputes with the Pentagon over limits on military use of Claude, its decision to withhold a model now called Mythos after internal testing found it could find flaws in widely used browsers and operating systems, and Amodei's November 30 announcement that Anthropic had paused its next training run for at least six weeks. The outlet also noted that the choice came three weeks after Anthropic's $1.5 trillion stock market debut."
+        },
+        {
+          "type": "p",
+          "text": "The Next Web quoted Amodei telling TIME: \"I would guess that things will get worse for a bit. But if we can get to the other side of it, we have a world that's fundamentally better and a world that's fundamentally more safe.\""
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "The December 28, 2026 Person of the Year issue of TIME will be available on newsstands from Friday, December 18. Alongside Amodei, TIME named Bad Bunny its Icon of the Year, Jalen Brunson its Athlete of the Year, Nathan Fielder its Entertainer of the Year and Sienna Spiro its Breakthrough of the Year."
+        }
+      ]
     }
   ];
 })();
