@@ -6176,6 +6176,103 @@
           "text": "PSIVal arrives as Meta pushes its Muse models into consumer products and frames \"personal superintelligence\" as MSL's core mission. Meta calls this version \"a humble first step toward simulating months and eventually years of human life.\" The scores come from simulations, not real users, so they do not show how reliable an assistant would be in everyday use. They do give Meta, and rivals building long-running agents, a clear measure of how far there is to go."
         }
       ]
+    },
+    /* ---- published 2026-12-11T19:11:08Z ---- */
+    {
+      "slug": "openai-gpt-6-3-astra-launch-native-audio-video-api-pricing",
+      "title": "OpenAI launches GPT-6.3 Astra with native audio and video understanding, 3x ChatGPT usage",
+      "dek": "OpenAI's new flagship GPT-6.3 Astra is rolling out in the API and ChatGPT a month after GPT-6.2 Astra disappointed users. It perceives sound and motion directly and keeps the same per-token prices.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-11T19:11:08Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "ChatGPT",
+        "Sam Altman",
+        "OpenAI API",
+        "Claude",
+        "Gemini 4 Neon"
+      ],
+      "imageUrl": "assets/img/news/openai-gpt-6-3-astra-launch-native-audio-video-api-pricing.jpg",
+      "imageAlt": "Sam Altman speaking on stage",
+      "imageCaption": "File photo: OpenAI chief executive Sam Altman.",
+      "imageCredit": "TechCrunch via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": true,
+      "sources": [
+        {
+          "name": "OpenAI: Introducing GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "OpenAI API: GPT-6.3 Astra model page",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+        },
+        {
+          "name": "CNBC: OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+        },
+        {
+          "name": "First Squawk on X: GPT-6.3 Astra rolling out in API, prices unchanged",
+          "url": "https://x.com/FirstSquawk/status/2131464698914873693"
+        },
+        {
+          "name": "VentureBeat: OpenAI launches GPT-6.3 Astra with native audio-video perception",
+          "url": "https://venturebeat.com/ai/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI on Friday released GPT-6.3 Astra, its new flagship model, which it describes as \"smarter, faster, and a better collaborator.\" The launch comes about a month after GPT-6.2 Astra got a lukewarm reception from users. The model is rolling out in the API from today as gpt-6.3-astra. Per-token prices are unchanged from GPT-6.2 Astra, market news services reported."
+        },
+        {
+          "type": "p",
+          "text": "\"Clearly, there was stuff people didn't like about 6.2,\" OpenAI chief executive Sam Altman told reporters at a briefing on Friday, CNBC reported. \"There were things people liked, which is that it had really spiky brilliance, but there were things people missed, that they wanted it to be easy to work with, to write more clearly, to have better intent understanding, and we worked very hard to address that feedback.\""
+        },
+        {
+          "type": "h2",
+          "text": "Sound and motion, natively"
+        },
+        {
+          "type": "p",
+          "text": "The biggest technical change is perception. OpenAI says earlier models used tools to handle recordings, for example transcribing speech or pulling still frames out of a video. GPT-6.3 Astra instead takes in sound directly as tokens, as it does text and images. According to the company, that lets it notice changes in a speaker's tone, background noise and movements too subtle to see in still frames. The model can also encode video frames together, which uses fewer tokens, and can go back over a few seconds of a long video at a higher frame rate."
+        },
+        {
+          "type": "p",
+          "text": "The API documentation lists video understanding, computer use, a hosted shell and code interpreter among the supported tools. It also describes a persistent reasoning option that lets developers give the model a goal to work toward across tool calls, instead of setting a fixed reasoning effort."
+        },
+        {
+          "type": "h2",
+          "text": "Benchmarks and pricing"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI's announcement claims a new high of 89.6% on the Vals AI Code Migration benchmark. It also reports 67.3% on Terminal-Bench 4.1 for agentic coding, ahead of the 65.8% it lists for both Anthropic's Claude Opus 5.5 and Claude Fable 5.2 and the 61.2% for Google's Gemini 4 Neon. On the Artificial Analysis Intelligence Index, OpenAI's own table puts Astra at 64.0, just behind Claude Fable 5.2 at 64.8. All of these figures come from OpenAI and have not been independently checked."
+        },
+        {
+          "type": "p",
+          "text": "The company says ChatGPT Plus, Pro and Business users get three times as much GPT-6.3 Astra usage as they had with GPT-6.2 Astra, at no extra cost. In the API, it says standard and fast serving speeds are up 25%, making this its fastest frontier model so far. According to the model page, prompts above 272,000 input tokens are billed at long-context rates of $16 per million input tokens and $60 per million output tokens."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The release lands at a high-stakes moment for OpenAI. The company is widely expected to go public next year, and its chief rival Anthropic completed the largest IPO on record last month, CNBC noted. \"We're doing this because really we want people to experience this and use this as a daily driver,\" Thibault Sottiaux, OpenAI's head of core products and platform, said of the higher usage limits, according to CNBC."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI also quoted early testers, including AMD and Datadog. A Datadog engineer said the model used \"almost half the tokens\" of comparable frontier models to reach the same or better results. Independent leaderboards and developers will now test those claims."
+        }
+      ]
     }
   ];
 })();
