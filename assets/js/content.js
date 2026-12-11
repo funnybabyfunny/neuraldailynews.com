@@ -6079,6 +6079,103 @@
           "text": "Details such as the size of the stake and the timing of the transfer had not been disclosed in the reports available on Friday. Axios noted that Anthropic CEO Dario Amodei and his co-founders have committed to donate 80% of their equity to philanthropic causes."
         }
       ]
+    },
+    /* ---- published 2026-12-11T18:10:13Z ---- */
+    {
+      "slug": "meta-psival-benchmark-personal-superintelligence-muse-27-6-percent",
+      "title": "Meta unveils PSIVal benchmark for personal AI agents; best Muse model passes 27.6% of runs",
+      "dek": "Meta Superintelligence Labs' new PSIVal test simulates weeks or months of a user's life. Its strongest Muse model, Muse Wonder Full, passed just 27.6% of runs.",
+      "category": "machine-learning",
+      "subcat": "Benchmarks",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MENLO PARK",
+      "dateISO": "2026-12-11T18:10:13Z",
+      "readMins": 3,
+      "tags": [
+        "Meta",
+        "PSIVal",
+        "Muse",
+        "Meta Superintelligence Labs",
+        "AI agents",
+        "Benchmarks",
+        "Personal superintelligence"
+      ],
+      "imageUrl": "assets/img/news/meta-psival-benchmark-personal-superintelligence-muse-27-6-percent.jpg",
+      "imageAlt": "Chart from Meta showing PSIVal evaluation findings for Muse models",
+      "imageCaption": "Meta's chart of PSIVal findings for its Muse models.",
+      "imageCredit": "Chart: AI at Meta via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "AI at Meta on X: introducing PSIVal",
+          "url": "https://x.com/AIatMeta/status/2131450635992412449"
+        },
+        {
+          "name": "AI at Meta on X: PSIVal findings and training separation",
+          "url": "https://x.com/AIatMeta/status/2131450641734332588"
+        },
+        {
+          "name": "Meta AI research blog: PSIVal: Measuring Personal Superintelligence Over Long Horizons",
+          "url": "https://research.meta.ai/blog/psival"
+        },
+        {
+          "name": "Superpower Daily: Meta introduces long-horizon AI benchmark, with a best pass rate of 27.6%",
+          "url": "https://superpowerdaily.com/posts/meta-introduces-long-horizon-ai-benchmark-with-a-best-pass-rate-of-27-6"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Meta on Thursday introduced PSIVal, a benchmark that tests whether personal AI agents can carry out a person's goals over weeks or months, not just finish a single task. The company calls it its \"North Star\" for measuring personal superintelligence and its Muse models. Its first results show even Meta's best system falling well short: the top model passed 27.6% of runs."
+        },
+        {
+          "type": "p",
+          "text": "\"AI can solve incredibly hard math problems, yet struggles with real-life goals over weeks or months,\" Meta's AI account said in a post on X announcing the benchmark. A research blog post from Meta Superintelligence Labs (MSL) set out the details."
+        },
+        {
+          "type": "h2",
+          "text": "How PSIVal works"
+        },
+        {
+          "type": "p",
+          "text": "Most agent benchmarks grade one isolated task. PSIVal instead drops an agent into a simulated world that runs on a shared clock across workspaces, messaging apps, browsers and connected devices such as home automation, wearables and smart sensors. Events unfold with realistic delays. In one example from Meta, a cancelled flight first shows up in the airline's system, and the email alert arrives minutes later."
+        },
+        {
+          "type": "p",
+          "text": "Each scenario also includes independent simulated people and businesses, such as relatives, doctors' offices, contractors and insurers, with their own schedules, channels and limited view of what is going on. One scenario Meta describes has an agent managing an under-9 soccer team's logistics for 14 households over three months, working through WhatsApp, email, spreadsheets, Venmo and a league portal while games move and the coach is injured."
+        },
+        {
+          "type": "p",
+          "text": "The first version has 37 scenarios, each run five times per model. Meta says it drew them from its annotators' own goals and experiences and from sources such as U.S. Census and American Time Use Survey data. Runs are long. Even with a 256,000-token context window, models averaged one to four context compactions per rollout, and up to 38 on the longest scenarios."
+        },
+        {
+          "type": "h2",
+          "text": "The results"
+        },
+        {
+          "type": "p",
+          "text": "Muse Wonder Full at its maximum setting scored highest, passing 27.6% of runs at an average list-price cost of about $23 per rollout. Muse Wonder (max) passed 17.8% at $20, and Muse Spark 1.3 (max) passed 16.8% at $13. The low-cost Muse Ember 1.1 (max) passed 10.9% at about $0.25 per rollout, ahead of Muse Spark 1.3 at its xhigh setting, which passed 9.7%."
+        },
+        {
+          "type": "p",
+          "text": "According to Meta, failures came more from judgment than from raw capability: models rarely got maths or facts wrong but struggled in other ways. The company also said stronger models learned on their own to manage their compute, finding that \"sometimes doing less today means achieving more tomorrow.\" Scoring considers outcomes along with privacy, authority boundaries, cost and how much the agent interrupts the user."
+        },
+        {
+          "type": "p",
+          "text": "To stop the benchmark being gamed, Meta said it keeps the entire PSIVal pipeline separate from model training, even inside the company. Training teams cannot use its scenarios, simulated worlds, graders or rollout logs. Every evaluation run is also checked for signs that the model has realised it is in a simulation."
+        },
+        {
+          "type": "h2",
+          "text": "What it means"
+        },
+        {
+          "type": "p",
+          "text": "PSIVal arrives as Meta pushes its Muse models into consumer products and frames \"personal superintelligence\" as MSL's core mission. Meta calls this version \"a humble first step toward simulating months and eventually years of human life.\" The scores come from simulations, not real users, so they do not show how reliable an assistant would be in everyday use. They do give Meta, and rivals building long-running agents, a clear measure of how far there is to go."
+        }
+      ]
     }
   ];
 })();
