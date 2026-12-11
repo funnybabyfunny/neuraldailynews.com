@@ -5378,6 +5378,101 @@
           "text": "Anthropic urged every frontier lab to report on risks from its models, including internal ones, and said it plans to publish its next full Risk Report in the coming months."
         }
       ]
+    },
+    /* ---- published 2026-12-11T02:32:50Z ---- */
+    {
+      "slug": "ercot-disqualifies-18-texas-data-center-projects-11-gw-abbott-audit",
+      "title": "ERCOT disqualifies 18 Texas data center projects totaling 11.2 GW after Abbott-ordered audit",
+      "dek": "Texas' grid operator cleared 234 of 252 large-load projects in its Batch Zero queue and will resume its interconnection study in January.",
+      "category": "ai-hardware",
+      "subcat": "Data centers",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "AUSTIN",
+      "dateISO": "2026-12-11T02:32:50Z",
+      "readMins": 3,
+      "tags": [
+        "ERCOT",
+        "Texas",
+        "Data centers",
+        "Greg Abbott",
+        "PUCT",
+        "Batch Zero",
+        "AI infrastructure",
+        "Power grid"
+      ],
+      "imageUrl": "assets/img/news/ercot-disqualifies-18-texas-data-center-projects-11-gw-abbott-audit.jpg",
+      "imageAlt": "File photo: a data center in Dallas, Texas.",
+      "imageCaption": "File photo: a data center in Dallas, Texas.",
+      "imageCredit": "Z22 via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: ERCOT delayed 18 AI-related developments after Abbott-ordered audit",
+          "url": "https://x.com/business/status/2131214926484021276"
+        },
+        {
+          "name": "ERCOT: Data Center State and Community Impact Report and Batch Zero Eligibility Verification Report",
+          "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data"
+        },
+        {
+          "name": "Office of the Texas Governor: Governor Abbott directs comprehensive data center audit",
+          "url": "https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit"
+        },
+        {
+          "name": "Bloomberg Law: Texas grid's delay of 18 projects risks adding to AI fears",
+          "url": "https://news.bloomberglaw.com/artificial-intelligence/texas-delays-18-ai-projects-fueling-data-center-worry-correct"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "The Electric Reliability Council of Texas (ERCOT) has ruled 18 proposed large-load projects, most of them tied to AI data centers, ineligible for its first batch interconnection study, after an audit ordered by Texas Governor Greg Abbott. The grid operator published the findings on Thursday, December 10, and Bloomberg reported that the decision delays 18 AI-related developments."
+        },
+        {
+          "type": "h2",
+          "text": "What the audit found"
+        },
+        {
+          "type": "p",
+          "text": "According to ERCOT's Batch Zero Eligibility Verification Report, 234 of the 252 large-load facilities in the Batch Zero process met the criteria for their chosen interconnection path. Those 234 projects total 155,555 MW of peak demand, out of 166,798 MW for the full group, meaning the 18 disqualified projects account for roughly 11.2 GW."
+        },
+        {
+          "type": "p",
+          "text": "Reports on the findings said the most common shortfalls were developers being unable to show control of their site, proof that long-lead equipment such as transformers had been ordered and would arrive in time, or a binding agreement with an end customer where one was required. The failures related to eligibility paperwork rather than grid-engineering problems."
+        },
+        {
+          "type": "p",
+          "text": "ERCOT also released a Data Center State and Community Impact Report, built on nearly 56,000 data points from developers of more than 400 data centers and crypto-mining facilities. It covers power and water use, public financial support, foreign ownership and local effects such as noise, light and traffic."
+        },
+        {
+          "type": "quote",
+          "text": "The Batch Zero Eligibility Verification process has provided valuable confirmation that the vast majority of large-load project developers have taken concrete development steps, allowing ERCOT to focus on the most urgent needs as we plan the grid of the future.",
+          "cite": "Jeff Billo, ERCOT Vice President of Interconnection and Grid Analysis"
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters for AI"
+        },
+        {
+          "type": "p",
+          "text": "Texas has become one of the main destinations for AI compute build-outs. When Abbott issued his directive on August 3, 2026, ERCOT was weighing more than 474 GW of requests to connect to its grid, more than five times the state's record peak demand, and about 90% of new requests were data centers, according to the governor's office. Abbott ordered that the audit be completed before any data center project moved forward, and ERCOT paused its Batch Zero study and new energizations of data centers and crypto-mining sites of 75 MW or more in response."
+        },
+        {
+          "type": "p",
+          "text": "Large loads are defined by ERCOT as one or more facilities at a single site with an aggregate peak demand of 75 MW or more. The batch-study framework, approved by the Public Utility Commission of Texas (PUCT) in June 2026, groups such projects for joint grid analysis instead of studying them one by one."
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "ERCOT will discuss both reports with the PUCT at its December 17 open meeting and plans to resume work on the Batch Zero study in January. The operator said it is also working with stakeholders on a framework to run batch studies on an annual cadence. The 18 disqualified projects are excluded from Batch Zero; the names of the affected developers were not included in ERCOT's announcement."
+        }
+      ]
     }
   ];
 })();
