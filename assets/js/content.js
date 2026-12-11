@@ -5473,6 +5473,107 @@
           "text": "ERCOT will discuss both reports with the PUCT at its December 17 open meeting and plans to resume work on the Batch Zero study in January. The operator said it is also working with stakeholders on a framework to run batch studies on an annual cadence. The 18 disqualified projects are excluded from Batch Zero; the names of the affected developers were not included in ERCOT's announcement."
         }
       ]
+    },
+    /* ---- published 2026-12-11T03:48:42Z ---- */
+    {
+      "slug": "claude-duet-out-of-research-preview-anthropic-proactive-agent-150-countries",
+      "title": "Claude Duet leaves research preview: Anthropic's proactive agent opens to paid plans in 150+ countries",
+      "dek": "Anthropic's Claude Duet, a proactive work agent that checks email and calendars and picks up tasks on its own, is now available with no waitlist on Pro, Max, Ultra and Team plans.",
+      "category": "ai-tools",
+      "subcat": "Agents",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-11T03:48:42Z",
+      "readMins": 3,
+      "tags": [
+        "Claude Duet",
+        "Anthropic",
+        "Claude",
+        "AI agents",
+        "Claude Opus 5.5",
+        "Proactive AI",
+        "Productivity"
+      ],
+      "imageUrl": "assets/img/news/claude-duet-out-of-research-preview-anthropic-proactive-agent-150-countries.jpg",
+      "imageAlt": "Dario Amodei speaking on stage",
+      "imageCaption": "File photo: Anthropic CEO Dario Amodei at TechCrunch Disrupt 2023.",
+      "imageCredit": "TechCrunch via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Anthropic: Work has a new rhythm with Claude Duet",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+        },
+        {
+          "name": "Claude changelog: Claude Duet is out of research preview (Dec 10, 2026)",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic has taken Claude Duet, its proactive agent for work, out of research preview and made it available with no waitlist to Pro, Max, Ultra and Team subscribers in more than 150 countries, the company said in an announcement and a changelog entry dated December 10, 2026. The agent is not yet available in the European Economic Area, the UK or Switzerland, where Anthropic says it is working to add support."
+        },
+        {
+          "type": "h2",
+          "text": "What Claude Duet does"
+        },
+        {
+          "type": "p",
+          "text": "Claude Duet is a standalone app that Anthropic describes as a proactive agent for work. According to the company, it checks connected tools such as email and calendars throughout the day and picks up tasks without waiting to be asked. Anthropic gives examples such as proposing a time for a client call, building a slide deck or prototyping a website update from a meeting transcript, with drafts prepared in the apps people already use."
+        },
+        {
+          "type": "p",
+          "text": "The agent runs on Claude Opus 5.5 by default and has its own computer and browser in the cloud, so it can keep working while the user is away, Anthropic said. Each morning it sends a short brief that may include priorities, overnight updates and preparation for the day's meetings. Users can message it in one ongoing conversation and hand it objectives rather than single tasks."
+        },
+        {
+          "type": "p",
+          "text": "It is available on iOS, Android, Mac and the web. Anthropic's changelog says that on Team plans Claude Duet turns on December 17, 2026, although owners can switch it on sooner or keep it off. Enterprise customers can request private beta access through their account team or a sales form."
+        },
+        {
+          "type": "h2",
+          "text": "What changed since the preview"
+        },
+        {
+          "type": "p",
+          "text": "Anthropic said the research preview began with startups, founders and small businesses. The company said the version rolling out now finishes more of the work, interrupts users less often, integrates more deeply with other Claude products and shows more of what it is doing."
+        },
+        {
+          "type": "p",
+          "text": "According to Anthropic, Claude Duet now asks about a third less often before starting email, calendar and document-related work, and includes a recommendation when it does need a decision. Users can set standing rules, such as allowing it to post updates in a particular Slack channel without asking first. It is still designed to ask for approval before higher-risk actions such as payments and deletions, the company said."
+        },
+        {
+          "type": "p",
+          "text": "Claude Duet connects to more than 15,000 connectors and plugins in the Claude Marketplace and can use its own remote browser for sites without a connector, according to Anthropic. Users can now watch its browser, take over at any time and hand control back. In eligible countries it can sign in to sites using logins saved in 1Password, and Anthropic said it plans to add a built-in password manager. A new Tasks tab lists active, saved and past tasks in one place."
+        },
+        {
+          "type": "p",
+          "text": "Users can also start a project or a Claude Code session from the app, and Claude Duet can message those sessions and projects without a permission card each time, with Auto mode checking each one, Anthropic said."
+        },
+        {
+          "type": "h2",
+          "text": "Safeguards"
+        },
+        {
+          "type": "p",
+          "text": "Before important actions, a separate safety system called a classifier checks that what Claude Duet is about to do matches what the user asked for, the same safeguard used for Claude and Claude Code, according to Anthropic. Users can delete their history or reset what the agent remembers, and it asks before learning a user's writing style. Anthropic said it would share more about how it designed these protections in the coming days."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Claude Duet joins a growing field of always-on agents that act on a user's behalf rather than waiting for prompts. By removing the waitlist for its paid individual and Team tiers, Anthropic is putting that kind of proactive assistant in front of a much wider group of subscribers, while leaving Europe, the UK and Switzerland for a later rollout."
+        },
+        {
+          "type": "p",
+          "text": "Anthropic published customer testimonials alongside the launch. Curtis Salinas, head of business technology at Harvey, described Claude Duet as \"the closest thing I've had to a chief of staff who never clocks out,\" according to the company's announcement."
+        }
+      ]
     }
   ];
 })();
