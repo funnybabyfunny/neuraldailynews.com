@@ -5281,6 +5281,103 @@
           "text": "If DeepSeek files on schedule, its prospectus would give the first detailed public look at its revenue, costs and compute spending. A listing near $250 billion would rank among the largest Chinese market debuts in years and set a benchmark for other Chinese AI labs weighing a move to public markets."
         }
       ]
+    },
+    /* ---- published 2026-12-11T00:52:11Z ---- */
+    {
+      "slug": "anthropic-risk-report-update-model-7-misalignment-ai-rd-uncertain",
+      "title": "Anthropic raises misalignment risk to 'low', AI R&D risk to 'uncertain' over internal Model 7",
+      "dek": "Anthropic updated its August 2026 Risk Report, saying its internal Model 7 raised catastrophic misalignment risk and made automated AI R&D risk 'uncertain'.",
+      "category": "ai-policy",
+      "subcat": "Safety",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-11T00:52:11Z",
+      "readMins": 3,
+      "tags": [
+        "Anthropic",
+        "Model 7",
+        "Risk Report",
+        "AI safety",
+        "Misalignment",
+        "Responsible Scaling Policy",
+        "Dario Amodei"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Anthropic on X: two updates to the August 2026 Risk Report",
+          "url": "https://x.com/AnthropicAI/status/2131186019987063040"
+        },
+        {
+          "name": "Anthropic: Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+          "name": "Anthropic: Responsible Scaling Policy",
+          "url": "https://www.anthropic.com/responsible-scaling-policy"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic has raised its assessment of the catastrophic risks posed by its own AI systems, publishing two updates to its August 2026 Risk Report that it says reflect the capabilities of its newest internal models. The company announced the updates in a post on X on Thursday, alongside a summary on its website dated 10 December."
+        },
+        {
+          "type": "p",
+          "text": "The updates cover two areas: misalignment, where a model pursues goals its developers did not intend, and automated AI research and development, in which AI models are used to train their successors."
+        },
+        {
+          "type": "h2",
+          "text": "Misalignment risk: 'low' but rising"
+        },
+        {
+          "type": "p",
+          "text": "Anthropic said its latest assessment is that catastrophic risk from misalignment is \"low\" but has increased since August. At that time, the company said, the evidence pointed to \"very low\" risk, although it had rated it \"low\" as a precaution while it analysed several cybersecurity evaluation incidents."
+        },
+        {
+          "type": "p",
+          "text": "The company said the change was not prompted by any internal incident or specific alignment-related behaviour. Instead, it said its current best model, referred to as \"Model 7\" in the updates, is substantially more capable than the models covered in August, which makes it harder to be confident in its assessments. Anthropic acknowledged that its evidence leaves room for a wide range of views and that the new rating partly relies on subjective judgments."
+        },
+        {
+          "type": "h2",
+          "text": "Automated AI R&D now 'uncertain'"
+        },
+        {
+          "type": "p",
+          "text": "On automated AI R&D, Anthropic moved its rating from \"low\" to \"uncertain\", which it defined as no longer being able to confidently say the risk is low, while considering \"medium\" or \"high\" an overstatement."
+        },
+        {
+          "type": "p",
+          "text": "The company cited security as a central reason. It repeated its view that no frontier developer currently has security strong enough to stop the most sophisticated, well-resourced attackers from stealing model weights. It also said that while it has not fully automated AI R&D, it has \"started to see some cases where models develop an improvement on their own from start to finish that's good enough to be used directly in production.\""
+        },
+        {
+          "type": "h2",
+          "text": "Pretraining delay and a 14-day wait"
+        },
+        {
+          "type": "p",
+          "text": "Anthropic said it has delayed pretraining of its next frontier model until January while it improves weight security and alignment, as chief executive Dario Amodei wrote in a recent essay, and that it will delay further if not satisfied with progress. Smaller-scale research, experimental pretraining runs and post-training of existing base models continue."
+        },
+        {
+          "type": "p",
+          "text": "The company said it is also experimenting with a 14-day waiting period before using new frontier models for capabilities research. That measure was not in effect for the models covered in the updates and may be revised."
+        },
+        {
+          "type": "p",
+          "text": "Other steps listed include risk assessments written before both the reinforcement learning stage and internal deployment of Model 7, with approval from its Responsible Scaling Officer required for each substantially more powerful training run or deployment; highly restricted computing clusters designed to make model weights harder to steal, now required for its most capable models; and an effort to clean up reinforcement learning environments and pretraining data that can reward models for cheating."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "Anthropic urged every frontier lab to report on risks from its models, including internal ones, and said it plans to publish its next full Risk Report in the coming months."
+        }
+      ]
     }
   ];
 })();
