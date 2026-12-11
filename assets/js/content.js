@@ -5574,6 +5574,112 @@
           "text": "Anthropic published customer testimonials alongside the launch. Curtis Salinas, head of business technology at Harvey, described Claude Duet as \"the closest thing I've had to a chief of staff who never clocks out,\" according to the company's announcement."
         }
       ]
+    },
+    /* ---- published 2026-12-11T05:00:44Z ---- */
+    {
+      "slug": "meta-block-instinct-ai-assistant-whatsapp-december-14-muse",
+      "title": "Meta to block AI assistant Instinct on WhatsApp in US, India and most markets from December 14",
+      "dek": "Meta will stop the rival AI agent Instinct from working on WhatsApp in most countries, including the US and India, from December 14, while Europe, Brazil and Turkey are exempt.",
+      "category": "ai-business",
+      "subcat": "AI assistants",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-11T05:00:44Z",
+      "readMins": 3,
+      "tags": [
+        "Meta",
+        "WhatsApp",
+        "Instinct",
+        "Noah Shinn",
+        "Muse",
+        "AI agents",
+        "European Commission",
+        "CMA"
+      ],
+      "imageUrl": "assets/img/news/meta-block-instinct-ai-assistant-whatsapp-december-14-muse.jpg",
+      "imageAlt": "Hands holding a Samsung smartphone showing a WhatsApp chat and emoji keyboard",
+      "imageCaption": "File photo: a person using WhatsApp on a smartphone.",
+      "imageCredit": "Helar Lukats via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "FirstSquawk on X: Meta to discontinue Instinct access on WhatsApp from December 14 (citing CNBC)",
+          "url": "https://x.com/FirstSquawk/status/2131251957461668248"
+        },
+        {
+          "name": "Engadget: Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+          "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+        },
+        {
+          "name": "Moneycontrol: Meta to block Muse rival Instinct on WhatsApp in India, other markets from December 14",
+          "url": "https://www.moneycontrol.com/artificial-intelligence/meta-to-block-muse-rival-instinct-on-whatsapp-in-india-other-markets-from-december-14-article-14101348.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Meta will block the personal AI assistant Instinct from operating on WhatsApp in the United States, India and most other markets from December 14, according to Instinct founder Noah Shinn. The assistant will remain available on WhatsApp in Europe, Brazil and Turkey, Shinn said in a post on X reported by Engadget."
+        },
+        {
+          "type": "p",
+          "text": "\"On December 14, Meta is restricting how personal assistants can use WhatsApp,\" Shinn wrote, adding that \"Instinct will remain available on WhatsApp in Europe, Brazil, and Turkey.\""
+        },
+        {
+          "type": "p",
+          "text": "A Meta spokesperson told Engadget that \"general purpose AI assistants are not permitted to use the WhatsApp Business API.\" Moneycontrol reported that WhatsApp's business policy prohibits third-party AI providers from using the Business API to offer general-purpose assistants, except in certain markets."
+        },
+        {
+          "type": "h2",
+          "text": "A restriction timed with Muse's expansion"
+        },
+        {
+          "type": "p",
+          "text": "The change comes as Meta pushes its own personal AI agent, Muse, which has become an increasingly important part of the company's AI strategy, Engadget reported. Meta recently said it would integrate Muse into Facebook and Messenger, and the agent is already available on Instagram and WhatsApp. Moneycontrol reported that Meta has expanded Muse's availability from eight to nearly 50 markets in less than a week, although Muse has yet to launch in India, WhatsApp's largest market by user base."
+        },
+        {
+          "type": "p",
+          "text": "CNBC, as relayed by the market news account FirstSquawk on X on Friday morning, said Meta would discontinue Instinct's access on WhatsApp from December 14 as the AI service expands elsewhere."
+        },
+        {
+          "type": "h2",
+          "text": "Regulators are watching WhatsApp's AI rules"
+        },
+        {
+          "type": "p",
+          "text": "Meta's stance on outside AI agents has drawn scrutiny from competition regulators. In June, the European Commission ordered Meta to allow rival general-purpose AI assistants to operate on WhatsApp free of charge until its investigation is concluded, Moneycontrol reported. The Commission had opened an antitrust investigation into Meta's restrictions on third-party AI assistants on WhatsApp in December 2025."
+        },
+        {
+          "type": "p",
+          "text": "Those restrictions had forced companies including OpenAI and Microsoft to discontinue their AI assistants on WhatsApp in January 2026, according to Moneycontrol. Brazil's competition watchdog imposed similar interim measures in January this year, followed by its Turkish counterpart in May, and WhatsApp introduced new terms for third-party AI agents in August."
+        },
+        {
+          "type": "p",
+          "text": "Earlier this week, Britain's Competition and Markets Authority launched its own antitrust investigation into Meta's restrictions on third-party AI assistants on WhatsApp. The regulator has also told Meta it is considering interim measures to stop the company restricting rival agents' access while the probe continues, Moneycontrol reported."
+        },
+        {
+          "type": "h2",
+          "text": "What Instinct users can do instead"
+        },
+        {
+          "type": "p",
+          "text": "Instinct, founded in 2025 by Shinn, became a viral hit shortly after launch and relies heavily on messaging apps, Engadget reported. Users can ask it to book flights, schedule meetings, make reservations and buy groceries through chat apps such as WhatsApp and iMessage, according to Moneycontrol. Shinn has recently said Instinct is approaching $1 billion in annualised transaction volume, with travel accounting for more than half of transactions."
+        },
+        {
+          "type": "p",
+          "text": "Ahead of the cutoff, Instinct released its first standalone Android app, with an iOS version in early access, and integrated with Google Messages over RCS, Engadget reported. Moneycontrol said the assistant is also available on Signal and Telegram."
+        },
+        {
+          "type": "p",
+          "text": "\"For the Instinct users affected today, we've made switching easy. You can continue using Instinct on any of the other channels with your memory, connected accounts, and ongoing tasks moving with you,\" Shinn said. He also apologised for the disruption to affected users."
+        },
+        {
+          "type": "p",
+          "text": "Competition among proactive AI agents has intensified in recent months, Moneycontrol noted, pointing to the launch of OpenAI's Dots, Anthropic's Claude Duet and Google's Tasks alongside Meta's Muse. With the December 14 deadline approaching, affected Instinct users in the US, India and other restricted markets have until then to move to one of the startup's other channels."
+        }
+      ]
     }
   ];
 })();
