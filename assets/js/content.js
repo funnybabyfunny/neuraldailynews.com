@@ -5884,6 +5884,103 @@
           "text": "OpenAI has not announced a consumer device launch tied to the Shanghai unit, and the spokesman described its purpose only as supporting supply chain operations. The registration became public through Chinese corporate records and was reported on Friday. Whether the subsidiary signals a broader operational footprint in China, as opposed to a procurement and supply chain base, has not been spelled out by the company."
         }
       ]
+    },
+    /* ---- published 2026-12-11T15:12:21Z ---- */
+    {
+      "slug": "google-deepmind-canos-pst-canos-switch-power-grid-congestion",
+      "title": "Google DeepMind introduces CANOS-PST and CANOS-Switch AI models to ease power grid congestion",
+      "dek": "DeepMind's two physics-constrained models find ways to reroute electricity around grid bottlenecks in milliseconds, cutting line overloads in simulations of U.S. networks.",
+      "category": "machine-learning",
+      "subcat": "AI for science",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "LONDON",
+      "dateISO": "2026-12-11T15:12:21Z",
+      "readMins": 3,
+      "tags": [
+        "Google DeepMind",
+        "CANOS-PST",
+        "CANOS-Switch",
+        "power grid",
+        "graph neural network",
+        "AI for energy",
+        "grid congestion"
+      ],
+      "imageUrl": "assets/img/news/google-deepmind-canos-pst-canos-switch-power-grid-congestion.jpg",
+      "imageAlt": "Electricity transmission towers silhouetted against a sunset sky",
+      "imageCaption": "File photo: Transmission towers at sunset in East Texas.",
+      "imageCredit": "Matthew T Rader via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Google DeepMind on X: Meet CANOS-PST and CANOS-Switch",
+          "url": "https://x.com/GoogleDeepMind/status/2131403865073274908"
+        },
+        {
+          "name": "Google DeepMind blog: Easing power grid congestion with CANOS-PST and CANOS-Switch",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        },
+        {
+          "name": "arXiv: Fast, Data-driven Congestion Management using Phase-shifting Transformers",
+          "url": "https://arxiv.org/abs/2612.08029"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Google DeepMind on Friday, December 11, introduced two machine learning models, CANOS-PST and CANOS-Switch, that it says could help grid operators relieve power congestion in a fraction of the time traditional tools take. The lab announced the models in a post on X and in a blog post by its Energy Grids Team."
+        },
+        {
+          "type": "p",
+          "text": "Congestion happens when a grid has enough power to meet demand but not enough transmission capacity to route it where it is needed, DeepMind explained. Each power line can carry only a limited amount of electricity before it begins to overheat, and because a single overloaded line threatens the safety of the whole grid, operators must act, often by cutting or adjusting power plant output."
+        },
+        {
+          "type": "p",
+          "text": "Those actions are costly. DeepMind said U.S. grid congestion costs exceeded $17 billion in 2025, while European congestion management reached an estimated €8.9 billion in 2024, with consumers often bearing the cost through their bills or through premiums built into supply contracts."
+        },
+        {
+          "type": "h2",
+          "text": "Two ways to reroute power"
+        },
+        {
+          "type": "p",
+          "text": "Grids often have untapped capacity, with only a few lines overloaded while neighbouring lines still have headroom, the blog post said. Operators can move power onto those lines either through power flow control, which steers how much power travels along each line, or through topology optimization, which changes how the grid is connected."
+        },
+        {
+          "type": "p",
+          "text": "CANOS-PST targets phase-shifting transformers, the hardware used for power flow control. CANOS-Switch targets switches that open or close connections within substations. According to DeepMind, both models take a snapshot of the grid, including its layout and the demand and generation at particular points, and predict physically valid control settings. Each pairs a graph neural network with an embedded differentiable power flow solver so that it can model how power flows across the network."
+        },
+        {
+          "type": "h2",
+          "text": "Results in simulation"
+        },
+        {
+          "type": "p",
+          "text": "DeepMind said it tested both models on synthetic datasets modelled on realistic U.S. transmission networks and on data from the ARPA-E Grid Optimization Competition. On a synthetic network with over a thousand substations, thousands of lines and 29 phase-shifting transformers, CANOS-PST cut total line overloads by 31%, matching a traditional optimizer but running two to three orders of magnitude faster, the company said."
+        },
+        {
+          "type": "p",
+          "text": "On a similar network with 15 switches, CANOS-Switch cut overloads by 21%, more than double a fast approximate solver at 10% and on par with a slower, accurate optimizer at 20%, at similar speedups, according to the blog post."
+        },
+        {
+          "type": "p",
+          "text": "DeepMind said the speed could let operators study thousands of scenarios for transformer settings and network topologies that traditional optimizers are too slow to analyse. Related research papers describe CANOS-PST as a graph neural network for congestion management through transformer tap optimization, and CANOS-Switch as a method for neural switch optimization in power grids."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "The models build on DeepMind's earlier CANOS model, which optimizes generator dispatch to lower costs. In the longer term, the lab said, faster screening could help planners assess whether new solar or wind projects could be accommodated through careful control of transformers or switches rather than being turned down because of congestion."
+        },
+        {
+          "type": "p",
+          "text": "DeepMind cautioned that significant work remains before the research reaches live grid operations. The two models control transformers and switches separately, while real control rooms coordinate several types of equipment together, and before deployment either model must be evaluated by domain experts with rigorous offline testing and comparisons against live operations. The lab said it hopes to collaborate with transmission system operators, energy researchers and the wider power systems community."
+        }
+      ]
     }
   ];
 })();
