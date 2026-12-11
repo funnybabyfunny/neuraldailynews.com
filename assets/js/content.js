@@ -5782,6 +5782,108 @@
           "text": "The December 28, 2026 Person of the Year issue of TIME will be available on newsstands from Friday, December 18. Alongside Amodei, TIME named Bad Bunny its Icon of the Year, Jalen Brunson its Athlete of the Year, Nathan Fielder its Entertainer of the Year and Sienna Spiro its Breakthrough of the Year."
         }
       ]
+    },
+    /* ---- published 2026-12-11T10:14:10Z ---- */
+    {
+      "slug": "openai-first-mainland-china-subsidiary-shanghai-aolian-supply-chain-hardware",
+      "title": "OpenAI sets up first mainland China subsidiary in Shanghai to support hardware supply chain",
+      "dek": "OpenAI's first mainland China unit, Aolian (Shanghai) Supply Chain Management, was registered in October as the company builds consumer AI hardware. ChatGPT remains unavailable there.",
+      "category": "ai-business",
+      "subcat": "Hardware",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "BEIJING",
+      "dateISO": "2026-12-11T10:14:10Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "China",
+        "Shanghai",
+        "Aolian",
+        "AI hardware",
+        "Jony Ive",
+        "Luxshare",
+        "ChatGPT"
+      ],
+      "imageUrl": "assets/img/news/openai-first-mainland-china-subsidiary-shanghai-aolian-supply-chain-hardware.jpg",
+      "imageAlt": "Shanghai skyline along the Pudong waterfront",
+      "imageCaption": "File photo: the Shanghai skyline and Pudong waterfront. OpenAI registered its first mainland China subsidiary in Shanghai's free trade zone.",
+      "imageCredit": "Ermell via Wikimedia Commons (CC0)",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Straits Times on X: OpenAI sets up first mainland China subsidiary as it expands into consumer hardware",
+          "url": "https://x.com/straits_times/status/2131328716416381102"
+        },
+        {
+          "name": "Reuters via The Straits Times: OpenAI sets up first China subsidiary for hardware supply chain",
+          "url": "https://www.straitstimes.com/business/companies-markets/openai-sets-up-first-mainland-china-subsidiary-as-it-expands-into-consumer-hardware"
+        },
+        {
+          "name": "TechNode: OpenAI establishes first China subsidiary in Shanghai for supply chain and hardware business",
+          "url": "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI has established its first subsidiary in mainland China, a Shanghai company set up to support supply chain operations as the ChatGPT maker expands into consumer electronics, Reuters reported on Friday, December 11."
+        },
+        {
+          "type": "p",
+          "text": "An OpenAI spokesman told Reuters that the unit, Aolian (Shanghai) Supply Chain Management Co. Ltd., was established to support supply chain operations. The subsidiary was registered in Shanghai's free trade zone on October 12. Its listed business activities include software development, industrial design and the sale of electronic products and machinery, Reuters reported."
+        },
+        {
+          "type": "h2",
+          "text": "What the registry shows"
+        },
+        {
+          "type": "p",
+          "text": "According to corporate registration details reported by Chinese financial outlet Caijing and cited by TechNode, Aolian was incorporated on October 12 with registered capital of 500,000 yuan. It is wholly owned by US-based OAI International, Inc., which is part of OpenAI Group PBC. Stephen Anthony Bonovich, OpenAI's vice president of tax and trade, is listed as the company's legal representative, director and finance chief."
+        },
+        {
+          "type": "p",
+          "text": "TechNode reported that the registered business scope also covers supply chain management, imports and exports, and procurement services. That mix is more focused on hardware and manufacturing than the software commercialisation that has typically defined OpenAI's entities in other countries, the report said."
+        },
+        {
+          "type": "h2",
+          "text": "Why OpenAI needs a Chinese supply chain"
+        },
+        {
+          "type": "p",
+          "text": "Consumer electronics supply chains are heavily concentrated in China, Reuters noted, which helps explain a local corporate presence even though OpenAI does not offer its chatbot there."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI acquired io Products, a hardware start-up co-founded by former Apple design chief Jony Ive, in a $6.5 billion deal in 2025. It has also enlisted Chinese electronics manufacturer Luxshare to assemble a pocket-sized AI device and approached Goertek, another Chinese supplier to Apple, for components, according to The Information, which cited people familiar with the matter, as reported by Reuters."
+        },
+        {
+          "type": "p",
+          "text": "Caijing reported that OpenAI began approaching companies in Apple's Chinese supply chain in 2024 to explore hardware collaboration, TechNode said. The Shanghai entity gives those activities a local corporate presence."
+        },
+        {
+          "type": "h2",
+          "text": "A delicate relationship with China"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI has a long-standing policy of making its AI models and ChatGPT unavailable to users in mainland China and Hong Kong, Reuters reported. The new subsidiary does not change that: ChatGPT remains unavailable in mainland China."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI has also accused Chinese AI developers, including DeepSeek, of seeking to replicate the capabilities of its models through distillation, a technique that trains AI models on the responses generated by more powerful ones. In 2026, Reuters reported, the company backed stronger US chip export controls and legislation to sanction foreign actors that illicitly extract capabilities from American AI models."
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI has not announced a consumer device launch tied to the Shanghai unit, and the spokesman described its purpose only as supporting supply chain operations. The registration became public through Chinese corporate records and was reported on Friday. Whether the subsidiary signals a broader operational footprint in China, as opposed to a procurement and supply chain base, has not been spelled out by the company."
+        }
+      ]
     }
   ];
 })();
