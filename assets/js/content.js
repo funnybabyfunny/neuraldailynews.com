@@ -5981,6 +5981,104 @@
           "text": "DeepMind cautioned that significant work remains before the research reaches live grid operations. The two models control transformers and switches separately, while real control rooms coordinate several types of equipment together, and before deployment either model must be evaluated by domain experts with rigorous offline testing and comparisons against live operations. The lab said it hopes to collaborate with transmission system operators, energy researchers and the wider power systems community."
         }
       ]
+    },
+    /* ---- published 2026-12-11T16:16:47Z ---- */
+    {
+      "slug": "anthropic-tom-brown-wife-gift-shares-trump-accounts-children",
+      "title": "Anthropic co-founder Tom Brown and wife to gift personal Anthropic shares to 20 million US children",
+      "dek": "Anthropic co-founder and chief compute officer Tom Brown and his wife plan to give their personal Anthropic shares to about 20 million American children through Trump Accounts, Axios reported.",
+      "category": "ai-business",
+      "subcat": "Philanthropy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-11T16:16:47Z",
+      "readMins": 3,
+      "tags": [
+        "Anthropic",
+        "Tom Brown",
+        "Trump Accounts",
+        "IPO",
+        "Elon Musk",
+        "Scott Bessent",
+        "AI wealth"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Axios on X: Anthropic co-founder and his wife will gift personal Anthropic shares to some 20 million American children via Trump Accounts",
+          "url": "https://x.com/axios/status/2131409869026509082"
+        },
+        {
+          "name": "Axios: Anthropic co-founder gifts shares to U.S. children",
+          "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts"
+        },
+        {
+          "name": "Reuters: Anthropic's Tom Brown plans to donate to Trump's investment accounts for kids, source says (Nov 20, 2026)",
+          "url": "https://www.reuters.com/5f374b32b07b/world/us/anthropic-founder-make-large-gift-trump-accounts-bessent-says-2026-11-20/"
+        },
+        {
+          "name": "CNBC: Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+          "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic co-founder and Chief Compute Officer Tom Brown and his wife will gift their personal Anthropic shares to some 20 million American children through Trump Accounts, Axios reported on Friday, December 11."
+        },
+        {
+          "type": "p",
+          "text": "Axios described the gift as the latest addition to the accounts programme after SpaceX CEO Elon Musk pledged one share of his company for every account. The outlet said Brown's announcement follows Anthropic's record-breaking initial public offering. Axios labelled its report a breaking news story that would be updated, and it did not give a value for the shares or say when the transfer would take place."
+        },
+        {
+          "type": "p",
+          "text": "Brown said every child born between 2022 and 2026 would receive a gift share through their Trump Accounts, Axios reported. CNBC quoted his post on X: \"My wife Michelle (@_vltn) and I are honored to announce a gift of our personal Anthropic shares to nearly 20 million American children around the country.\""
+        },
+        {
+          "type": "quote",
+          "text": "We believe all Americans should benefit from this technology, which has the potential to grow the economy, cure diseases, and open new doors for the next generation of builders",
+          "cite": "Tom Brown, in a statement posted on X, as quoted by Axios"
+        },
+        {
+          "type": "p",
+          "text": "\"This is just the start of our giving, and we hope more leaders will join in,\" Brown added, according to Axios. Treasury Secretary Scott Bessent had previewed the gift last month, Axios said."
+        },
+        {
+          "type": "h2",
+          "text": "A pledge first reported in November"
+        },
+        {
+          "type": "p",
+          "text": "The plan was first reported on November 20, when Reuters, citing a source familiar with the donation, said Brown would donate to Trump Accounts, joining a number of wealthy individuals supporting the initiative. Anthropic had raised $93.5 billion in its IPO the day before, after underwriters exercised an option to buy additional shares, Reuters reported."
+        },
+        {
+          "type": "p",
+          "text": "At the time, US Treasury Secretary Scott Bessent said in an interview with CNBC that an Anthropic founder would donate to the programme \"over the next few weeks\", without naming Brown, according to Reuters. Reuters also reported that President Donald Trump said at a news conference that he had \"a lot of respect\" for Anthropic CEO Dario Amodei, which Reuters described as a sign that the president's relationship with the company was improving."
+        },
+        {
+          "type": "h2",
+          "text": "What Trump Accounts are"
+        },
+        {
+          "type": "p",
+          "text": "Trump Accounts provide government-funded investment accounts of $1,000 to US citizens born between 2025 and 2028, and the programme aims to promote investing and financial literacy from an early age, Reuters reported."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Friday's report adds detail to the November pledge by naming Brown's wife as a co-donor, identifying the gift as the couple's personal Anthropic shares, and putting the number of children who would benefit at about 20 million, according to Axios. It also ties a co-founder of one of the leading frontier AI labs to a government savings programme for children, coming weeks after the company's IPO."
+        },
+        {
+          "type": "p",
+          "text": "Details such as the size of the stake and the timing of the transfer had not been disclosed in the reports available on Friday. Axios noted that Anthropic CEO Dario Amodei and his co-founders have committed to donate 80% of their equity to philanthropic causes."
+        }
+      ]
     }
   ];
 })();
