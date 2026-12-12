@@ -7073,6 +7073,107 @@
           "text": "Encode co-sponsored California's SB 53, the 2025 frontier AI transparency law, and says it helped pass New York's RAISE Act. SB 27 sits alongside another California proposal, Assembly Bill 1, the ASSURE Act, which would require large frontier developers to host state-assigned safety evaluators and give the state emergency powers to halt training or deployment. Key numbers in SB 27, including the compute cap and the length of the waiting period, have not yet been set."
         }
       ]
+    },
+    /* ---- published 2026-12-12T19:32:38Z ---- */
+    {
+      "slug": "openai-math-repo-abc-conjecture-extended-riemann-hypothesis-schanuel-proofs",
+      "title": "OpenAI posts AI-written proofs claiming abc conjecture, extended Riemann hypothesis and Schanuel",
+      "dek": "OpenAI added 12 manuscripts by an unnamed internal model to its public math repository, claiming proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis.",
+      "category": "ai-models",
+      "subcat": "Reasoning",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-12T19:32:38Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "Riemann hypothesis",
+        "abc conjecture",
+        "Schanuel's conjecture",
+        "AI mathematics",
+        "Lean",
+        "Greg Brockman"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Dan Roberts (OpenAI) on X: transcendent update to our math repo",
+          "url": "https://x.com/danintheory/status/2131803672946630736"
+        },
+        {
+          "name": "Greg Brockman on X: we are in a discovery renaissance",
+          "url": "https://x.com/gdb/status/2131833816721612879"
+        },
+        {
+          "name": "OpenAI math repository: history (December 12, 2026)",
+          "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026"
+        },
+        {
+          "name": "OpenAI math repository: readme",
+          "url": "https://github.com/openai/math"
+        },
+        {
+          "name": "OpenAI math repository: overview of result families",
+          "url": "https://github.com/openai/math/blob/main/overview.tex"
+        },
+        {
+          "name": "oai-math-revised: community notes on the OpenAI math manuscripts",
+          "url": "https://mathcommunity.github.io/oai-math-revised/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI on Saturday added twelve new manuscripts to its public mathematics repository on GitHub. They include claimed proofs of some of the best-known open problems in number theory: the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis for Dedekind zeta functions. The repository says its papers are produced by an unnamed internal OpenAI model."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI scientist Dan Roberts flagged the release in a post on X, writing: \"We made a transcendent update to our math repo.\" OpenAI president Greg Brockman shared the post, adding: \"we are in a discovery renaissance.\""
+        },
+        {
+          "type": "h2",
+          "text": "What OpenAI is claiming"
+        },
+        {
+          "type": "p",
+          "text": "According to the repository's history file, the December 12 update has three groups of results. The first, on transcendence, contains eight manuscripts, including claimed proofs of Schanuel's conjecture and its p-adic analogue, the Mumford–Tate conjecture for abelian varieties, the algebraic independence of odd zeta values, and the conjectures of Leopoldt and Gross–Kuz'min. The repository's overview says that, among the consequences, e and π are algebraically independent."
+        },
+        {
+          "type": "p",
+          "text": "The second group, on Diophantine problems, gives an explicit bound for integer triples in the abc conjecture, along with effective results related to Vojta's conjecture and the Zilber–Pink conjecture. The third is a single manuscript asserting that, for every number field, the nontrivial zeros of its Dedekind zeta function lie on the critical line. The history file notes that the case of the rational numbers gives the classical Riemann hypothesis."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI says the work grew out of a theory of the \"Euclidean geometry of tensors\" that it published in the same repository on November 24. That theory, it says, developed into a framework of \"arithmetic tensor geometry\" that proved useful for studying transcendence."
+        },
+        {
+          "type": "h2",
+          "text": "Verification status"
+        },
+        {
+          "type": "p",
+          "text": "The repository is careful about its own status. Its readme says the collection \"includes results at different stages of verification,\" that not all results have Lean formalizations, and that \"some of the unformalized results could have issues.\" It describes the manuscripts as \"raw research data, rather than polished academic papers\" and says OpenAI defers \"to the math community completely on matters of credit, precedence, and concurrent work.\" According to the readme, about 42% of the collection's top-line results are formalized. The December 12 entry does not say whether the new papers come with Lean proofs."
+        },
+        {
+          "type": "p",
+          "text": "None of the new claims has been peer reviewed. A community-run site, oai-math-revised, collects notes and checks on the OpenAI manuscripts."
+        },
+        {
+          "type": "h2",
+          "text": "A race with Anthropic's Claude"
+        },
+        {
+          "type": "p",
+          "text": "The release follows a December 7 announcement by mathematician Levent Alpöge, who said he and a colleague had used Anthropic's Claude to obtain results on several of the same problems, sharing formal problem statements in Lean. OpenAI's history file acknowledges that announcement and says it \"wanted to share our own approach, especially the remarkable connection it reveals between number theory and the Euclidean geometry of tensors.\""
+        },
+        {
+          "type": "p",
+          "text": "The repository now lists 748 manuscripts in 379 families. Mathematicians are expected to scrutinise the new papers closely, given that the Riemann hypothesis is one of the Clay Mathematics Institute's Millennium Prize Problems."
+        }
+      ]
     }
   ];
 })();
