@@ -6815,6 +6815,94 @@
           "text": "Bessent and He are both expected to attend the G20 summit in Florida on December 18-19, which The Diplomat described as another chance to make progress on cooperation. Neither government has publicly commented on the state of the AI safety dialogue."
         }
       ]
+    },
+    /* ---- published 2026-12-12T15:21:00Z ---- */
+    {
+      "slug": "hugging-face-microduck-robot-starts-shipping-5000-december",
+      "title": "Hugging Face starts shipping Microduck robot, targets 5,000 in December and 50,000 by June",
+      "dek": "Hugging Face CEO Clem Delangue says the first $399 Microduck robots shipped this weekend, with output at 1,000 a week and 50,000 units targeted by June.",
+      "category": "robotics",
+      "subcat": "Consumer robots",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "PARIS",
+      "dateISO": "2026-12-12T15:21:00Z",
+      "readMins": 2,
+      "tags": [
+        "Hugging Face",
+        "Microduck",
+        "Pollen Robotics",
+        "Clem Delangue",
+        "open-source robotics",
+        "Reachy Mini"
+      ],
+      "imageUrl": "assets/img/news/hugging-face-microduck-robot-starts-shipping-5000-december.jpg",
+      "imageAlt": "Hugging Face Microduck robot",
+      "imageCaption": "Image shared by Hugging Face CEO Clem Delangue as the first Microduck robots began shipping.",
+      "imageCredit": "Photo: @ClementDelangue via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Clem Delangue on X: first Microducks shipping, 5,000 in December and 50,000 by June",
+          "url": "https://x.com/ClementDelangue/status/2131765690029723777"
+        },
+        {
+          "name": "Pollen Robotics: Microduck press kit and specifications",
+          "url": "https://pollen-robotics.com/microduck/press-kit/"
+        },
+        {
+          "name": "TechCrunch: Hugging Face is selling a cute $399 open source duck robot, Microduck",
+          "url": "https://techcrunch.com/2026/08/27/hugging-face-is-selling-a-cute-399-open-source-duck-robot-microduck/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Hugging Face has begun shipping its Microduck robot to customers, chief executive Clem Delangue said in a post on X on Saturday, meeting the company's promise to deliver the first units before Christmas."
+        },
+        {
+          "type": "p",
+          "text": "Delangue said the team had gone from announcing Microduck on 27 August to manufacturing 1,000 robots a week just 15 weeks later. He said production had been slowed after stress testing led the company to switch to more durable metal gearboxes."
+        },
+        {
+          "type": "h2",
+          "text": "Delivery targets"
+        },
+        {
+          "type": "p",
+          "text": "The company is targeting 5,000 robots shipped in December and 50,000 by June, according to Delangue. He apologised to buyers whose robots would not arrive in time for Christmas, saying the company had not expected Microduck to become \"the most popular robot of 2026\". He also cautioned that, as with any first version of a robot, owners should \"expect some bugs, rough edges & very few apps initially\"."
+        },
+        {
+          "type": "h2",
+          "text": "What Microduck is"
+        },
+        {
+          "type": "p",
+          "text": "Microduck is a 25-centimetre biped built by Pollen Robotics, the Bordeaux-based robotics team Hugging Face acquired in April 2025, according to the company's press kit and TechCrunch. It was announced at an introductory price of $399 before taxes and shipping, with pre-orders opening on 27 August for North America and Europe."
+        },
+        {
+          "type": "p",
+          "text": "The robot has 15 motors, a front camera, a compact lidar sensor and two inertial measurement units, and runs on a Rockchip RK3566 chip with an AI accelerator, the press kit says. It can waddle, sit, crouch, roller-skate, pick up objects with its beak and get back on its feet after common falls. A removable camera-style battery gives around an hour of runtime depending on use."
+        },
+        {
+          "type": "p",
+          "text": "Pollen Robotics says the open-source label covers the software stack rather than the hardware design. That stack includes an SDK, simulation environments and reinforcement-learning training tools, so developers can train new behaviours in simulation and deploy them to the robot. At launch, Delangue described it as an \"open-source robot you can teach new tricks with reinforcement learning\", TechCrunch reported."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Microduck is Pollen Robotics' second consumer robot after the Reachy Mini desktop robot, which sells for $499, alongside a $399 Lite version, according to TechCrunch. The shipments are a real-world test of whether Hugging Face, best known as a hub for open model weights, can turn its open-source approach into hardware made at volume."
+        },
+        {
+          "type": "p",
+          "text": "The next milestone is the December target of 5,000 units, followed by the ramp toward 50,000 by June."
+        }
+      ]
     }
   ];
 })();
