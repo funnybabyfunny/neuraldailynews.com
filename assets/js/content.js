@@ -6636,6 +6636,99 @@
           "text": "Nvidia has not published contract terms for the model. How many regional providers accept Nvidia-owned systems, and on what pricing, will show whether the plan works as a business as well as a compliance step."
         }
       ]
+    },
+    /* ---- published 2026-12-12T08:36:20Z ---- */
+    {
+      "slug": "openai-hardware-device-reveal-delayed-2027-jony-ive",
+      "title": "OpenAI delays first look at Jony Ive hardware device to 2027, Fortune reports",
+      "dek": "OpenAI confirmed it will not unveil its first consumer device, built with Jony Ive, in 2026 as planned. Sam Altman asked reporters not to write about leaks.",
+      "category": "ai-hardware",
+      "subcat": "Devices",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-12T08:36:20Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "Jony Ive",
+        "Sam Altman",
+        "AI hardware",
+        "io",
+        "Apple",
+        "Dots"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
+          "url": "https://x.com/Reuters/status/2131645375089963078"
+        },
+        {
+          "name": "Fortune: OpenAI will not reveal hardware device in 2026 as planned",
+          "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+        },
+        {
+          "name": "Reuters via Investing.com: OpenAI will not reveal hardware device in 2026 as planned",
+          "url": "https://www.investing.com/news/stock-market-news/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune-reports-5083120"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI will not reveal its first consumer hardware device until 2027, pushing back a first look that it had planned for this year, Fortune reported on Friday. OpenAI confirmed the change to the magazine but declined to comment on the reasons or on its wider plans for the device, which it is developing with former Apple designer Jony Ive. Reuters, which followed up the report, said OpenAI did not immediately respond to its request for comment."
+        },
+        {
+          "type": "p",
+          "text": "Sales of the device had already been expected sometime in 2027, so the change affects the unveiling rather than the shipping date. But it breaks the timeline OpenAI set out when it bought Ive's design firm io in May 2025 and said it looked forward to sharing its work the following year. As recently as July, Bloomberg reported that the company aimed to show the device in 2026 and start selling it in 2027, according to Fortune."
+        },
+        {
+          "type": "h2",
+          "text": "What Altman said"
+        },
+        {
+          "type": "p",
+          "text": "Chief executive Sam Altman touched on the device during a press call on Friday that was focused on the company's new GPT-6.3 Astra model, Fortune reported. \"It's not very often a fundamentally new form factor comes online,\" he said, according to the magazine."
+        },
+        {
+          "type": "p",
+          "text": "He then asked journalists not to report on any leaks. \"Please let us just surprise you,\" Altman said. \"I hope that if any of you see leaks, which could start to happen, you won't write about them.\""
+        },
+        {
+          "type": "h2",
+          "text": "What is known about the device"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI has disclosed almost nothing about the product. Fortune said the design of the first device, part of a planned family of devices, has been finalised since at least July. Bloomberg has reported that it will be a screen-free household speaker and that it will be built around Dots, OpenAI's agentic assistant, which launched for ChatGPT Pro subscribers in late September and was recently extended to ChatGPT Plus."
+        },
+        {
+          "type": "p",
+          "text": "The device is meant to give OpenAI a direct hardware channel to ChatGPT's 1.2 billion weekly users. Fortune noted that Meta has already started selling a handheld companion for its Muse assistant, the Muse Charm, starting at $299."
+        },
+        {
+          "type": "h2",
+          "text": "Apple dispute and supply chain"
+        },
+        {
+          "type": "p",
+          "text": "The delay comes as OpenAI fights a trade-secrets lawsuit brought by Apple over the hardware project. In a November 27 court filing responding to Apple, OpenAI claimed that one supplier stopped working with it for fear of losing Apple business, forcing it to find another manufacturer, and that another supplier moved OpenAI's work to a night shift. OpenAI accused Apple of pressing suppliers to raise its costs and narrow its options. Fortune said it was unclear whether those problems caused the delay."
+        },
+        {
+          "type": "p",
+          "text": "Fortune also pointed to other possible factors, including how OpenAI allocates compute to the compute-heavy Dots assistant and the company's lack of experience shipping hardware."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI has not given a new date for the reveal beyond 2027. The device is being closely watched as the company prepares for an initial public offering that Fortune said is expected next year."
+        }
+      ]
     }
   ];
 })();
