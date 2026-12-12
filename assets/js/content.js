@@ -6454,6 +6454,95 @@
           "text": "The changes take effect before the open on 21 December. Anthropic's entry puts a frontier AI lab directly into one of the most widely tracked equity benchmarks. Earlier this month, the company said it had delayed pretraining of its next frontier model until January to strengthen security and alignment work."
         }
       ]
+    },
+    /* ---- published 2026-12-12T05:07:47Z ---- */
+    {
+      "slug": "huawei-ascend-ai-chip-shipments-top-1-million-2026",
+      "title": "Huawei says Ascend AI chip shipments topped 1 million in 2026, forecasts tenfold growth in five years",
+      "dek": "Rotating chairman Xu Zhijun said Ascend shipments beat Huawei's own forecast, but warned that supply shortages are now the main brake on growth.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SHENZHEN",
+      "dateISO": "2026-12-12T05:07:47Z",
+      "readMins": 2,
+      "tags": [
+        "Huawei",
+        "Ascend",
+        "AI chips",
+        "Xu Zhijun",
+        "China",
+        "Semiconductors",
+        "Nvidia"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: Huawei says Ascend shipments topped 1 million, beat expectations",
+          "url": "https://x.com/business/status/2131616294474494076"
+        },
+        {
+          "name": "Bloomberg: Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations"
+        },
+        {
+          "name": "Yicai: Huawei Ascend shipments pass one million, tenfold growth expected in five years",
+          "url": "https://www.yicai.com/news/103479632.html"
+        },
+        {
+          "name": "EconoTimes: Huawei says 2026 revenue may top 1 trillion yuan as Ascend shipments surpass 1 million",
+          "url": "https://econotimes.com/Huawei-Says-2026-Revenue-May-Top-1-Trillion-Yuan-as-Ascend-Shipments-Surpass-1-Million-1785898"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Huawei shipped more than 1 million Ascend AI computing products in 2026, beating the company's own expectations at the start of the year, rotating chairman Xu Zhijun told suppliers, according to a speech posted on Huawei's internal Xinsheng community on Saturday and reported by Bloomberg and China's Yicai."
+        },
+        {
+          "type": "p",
+          "text": "Xu made the disclosure at Huawei's 2026 Global Core Suppliers Conference. Yicai reported that it was the first time the company had put a figure on annual Ascend shipments, although Huawei did not say which products or counting method the 1 million figure covers."
+        },
+        {
+          "type": "h2",
+          "text": "Tenfold growth target"
+        },
+        {
+          "type": "p",
+          "text": "Looking ahead, Xu said Ascend could grow tenfold over the next five years, with new chip generations arriving almost once a year and computing power roughly doubling each time, according to Yicai and EconoTimes. He also said Huawei's overall revenue this year was likely to exceed 1 trillion yuan for the first time, a projection rather than a reported result."
+        },
+        {
+          "type": "p",
+          "text": "The roadmap matches what Huawei laid out at its Connect conference in September, when it said the Ascend 960DT would be ready in the first quarter of 2027 and the Ascend 960PR in the third quarter, followed by the Ascend 970 and 980 in 2028 and 2029. Huawei also said then that more than 1,000 Ascend 910C supernodes had been deployed and that Ascend 950 supernodes were in commercial use, Yicai reported."
+        },
+        {
+          "type": "h2",
+          "text": "Supply is the bottleneck"
+        },
+        {
+          "type": "p",
+          "text": "Xu was blunt about the constraint. Yicai quoted him as saying the main weakness holding Huawei back over the next few years will be insufficient supply, as demand for key materials grows several-fold and global capacity in materials, advanced process nodes and equipment stays tight."
+        },
+        {
+          "type": "p",
+          "text": "He said Chinese chip manufacturing would remain behind for a considerable time because of restrictions on high-end processes, key equipment and raw materials, and that Huawei would try to compensate through joint innovation in architecture, materials and design with its suppliers. He asked partners to plan capacity early and prepare domestic substitutes."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The figure is one of the clearest data points yet on how far China's leading domestic AI accelerator has scaled while US export controls limit sales of Nvidia's most advanced chips into the country. Chinese cloud and internet groups have been shifting part of their AI hardware budgets toward domestic suppliers such as Huawei."
+        },
+        {
+          "type": "p",
+          "text": "Xu also flagged headwinds elsewhere in the business. Yicai reported he said HarmonyOS devices have passed 100 million units, but that the consumer device unit may face temporary difficulties over the next two years because of sharply higher memory prices and weak global demand. He added that AI data centre construction would lift demand for Huawei's networking and power products, including 800V direct-current power systems."
+        }
+      ]
     }
   ];
 })();
