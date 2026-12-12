@@ -6979,6 +6979,100 @@
           "text": "Ramp's data also suggests price matters less than expected at the top end. Frontier models, which Ramp defines as those priced above $15 per million output tokens, rise from 25.2% of a company's AI spend in its first month to 64% by month 21."
         }
       ]
+    },
+    /* ---- published 2026-12-12T18:19:37Z ---- */
+    {
+      "slug": "ex-openai-anthropic-safety-staff-encode-california-sb-27-recursive-self",
+      "title": "Ex-OpenAI and Anthropic safety staff join Encode to back California SB 27 limits on AI self-improvement",
+      "dek": "Gavin Weinberg and Jasmine Wang have joined Encode to push California's SB 27, which would let the state cap frontier AI compute and slow recursive self-improvement.",
+      "category": "ai-policy",
+      "subcat": "Policy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-12T18:19:37Z",
+      "readMins": 3,
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "Encode",
+        "SB 27",
+        "California",
+        "Recursive self-improvement",
+        "AI safety",
+        "Dario Amodei"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "TechCrunch on X: Former OpenAI and Anthropic safety employees push for legislation to slow frontier AI",
+          "url": "https://x.com/TechCrunch/status/2131812097096921435"
+        },
+        {
+          "name": "TechCrunch: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        },
+        {
+          "name": "Digital Democracy (CalMatters): SB 27, Very large frontier developers: research and development reports",
+          "url": "https://calmatters.digitaldemocracy.org/bills/b-400672"
+        },
+        {
+          "name": "Keeping Human Control of AI Act: bill text and explainers",
+          "url": "https://humancontrolact.org/text/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Two former AI safety staff, one from Anthropic and one from OpenAI, have joined the nonprofit Encode to lobby for laws that would let governments slow frontier AI development, TechCrunch reported on Saturday."
+        },
+        {
+          "type": "p",
+          "text": "Gavin Weinberg, who resigned from Anthropic this week, and Jasmine Wang, a former OpenAI safety employee who told TechCrunch she was fired under what she called \"suspicious circumstances\", will advise Encode on the technical side of AI policymaking."
+        },
+        {
+          "type": "h2",
+          "text": "California's SB 27 targets recursive self-improvement"
+        },
+        {
+          "type": "p",
+          "text": "Encode is co-sponsoring California Senate Bill 27, which its backers call the Keeping Human Control of AI Act. According to TechCrunch, the bill would give the state escalating ways to force a slowdown, including limits on the compute used for frontier AI research and development, such as recursive self-improvement (RSI), where AI systems are used to build better AI systems. It would also require developers to wait an as-yet-unspecified period after last changing a frontier model's weights before using that model to advance frontier development."
+        },
+        {
+          "type": "p",
+          "text": "The version introduced on December 7 would require a \"very large frontier developer\" to publish a monthly frontier visibility report by May 5, 2027, according to the California legislature's bill summary published by Digital Democracy. The reports would include an assessment of the developer's most capable model, an employee survey on how much frontier models change their research productivity, and the total computing power used, broken down by category. From October 1, 2028, the reports would need independent verification. The bill may be acted on from January 7."
+        },
+        {
+          "type": "p",
+          "text": "\"Ultimately, what limiting RSI looks like is limiting the inputs to AI development and the AI cycle,\" Wang told TechCrunch."
+        },
+        {
+          "type": "h2",
+          "text": "Criticism of former employers"
+        },
+        {
+          "type": "p",
+          "text": "Weinberg said that when he joined Anthropic in February, the company's Claude model was leading about 1% of its research and development, and that by August the figure was about 26%. \"Anthropic is explicitly, intentionally racing toward recursive self-improvement,\" he said. \"These companies feel like they're locked in this race … and they aren't doing enough to get out of it. Policy solving this collective action problem is the most important thing.\""
+        },
+        {
+          "type": "p",
+          "text": "Both described cultures at their former employers in which most staff work on products, sales and capabilities rather than safety and alignment. OpenAI pushed back, pointing to leadership decisions to pause frontier training twice and to delay GPT-6.1 Astra because it did not meet its safety standards. \"Those decisions were made at a real competitive cost and were made by leadership,\" an OpenAI spokesperson told TechCrunch."
+        },
+        {
+          "type": "p",
+          "text": "Anthropic CEO Dario Amodei has argued in a recent essay for legislation that would block the training or deployment of models that reach certain capability thresholds without matching safety improvements, according to TechCrunch. He said Anthropic had introduced a 14-day waiting period before using significantly more capable models to advance future ones and had delayed pre-training of its next model by at least six weeks."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "Encode co-sponsored California's SB 53, the 2025 frontier AI transparency law, and says it helped pass New York's RAISE Act. SB 27 sits alongside another California proposal, Assembly Bill 1, the ASSURE Act, which would require large frontier developers to host state-assigned safety evaluators and give the state emergency powers to halt training or deployment. Key numbers in SB 27, including the compute cap and the length of the waiting period, have not yet been set."
+        }
+      ]
     }
   ];
 })();
