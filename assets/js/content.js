@@ -6273,6 +6273,91 @@
           "text": "OpenAI also quoted early testers, including AMD and Datadog. A Datadog engineer said the model used \"almost half the tokens\" of comparable frontier models to reach the same or better results. Independent leaderboards and developers will now test those claims."
         }
       ]
+    },
+    /* ---- published 2026-12-12T02:50:04Z ---- */
+    {
+      "slug": "openai-misses-q4-revenue-targets-enterprise-42-percent-gpt-6-2-astra-wsj",
+      "title": "OpenAI missed Q4 revenue targets, business product 42% behind plan after GPT-6.2 Astra, WSJ reports",
+      "dek": "OpenAI fell short of Q4 revenue goals across most units in November, with its business product 42% behind target after a weak GPT-6.2 Astra launch, WSJ reported.",
+      "category": "ai-business",
+      "subcat": "Revenue",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-12T02:50:04Z",
+      "readMins": 2,
+      "tags": [
+        "OpenAI",
+        "GPT-6.2 Astra",
+        "GPT-6.3 Astra",
+        "ChatGPT",
+        "OpenAI revenue",
+        "OpenRouter",
+        "Gemini 4 Neon"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: OpenAI lagged on Q4 revenue goals, enterprise target missed by 42%",
+          "url": "https://x.com/business/status/2131578547374334394"
+        },
+        {
+          "name": "Investing.com: OpenAI misses revenue targets as new AI model disappoints (WSJ)",
+          "url": "https://www.investing.com/news/company-news/openai-misses-revenue-targets-as-new-ai-model-disappoints--wsj-5082961"
+        },
+        {
+          "name": "Moneycontrol/Bloomberg: OpenAI misses product revenue goal by 42%, report says",
+          "url": "https://www.moneycontrol.com/news/business/openai-misses-product-revenue-goal-by-42-report-says-14102106.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI fell short of its fourth-quarter revenue targets across nearly all of its business segments in November, after a disappointing reception for its GPT-6.2 Astra model, The Wall Street Journal reported on Friday. Revenue for its business product was running 42% behind the company's internal quarterly target, according to the report, as several large corporate customers cut their spending sharply."
+        },
+        {
+          "type": "h2",
+          "text": "What the numbers show"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI's overall revenue grew just 3% from October to November, the Journal reported, as summarised by Investing.com and Bloomberg. Corporate sales rose 1% and consumer revenue 6%, a marked slowdown from earlier months. Earlier price cuts also weighed on growth."
+        },
+        {
+          "type": "p",
+          "text": "The report said GitHub, Jane Street and OpenRouter together spent 95% less on GPT-6.2 Astra nearly two weeks after its release than they had spent on its predecessor at the same point after launch. That drop accounted for roughly half of the model's revenue shortfall. OpenRouter data also suggested OpenAI lost market share to Google after the release of Gemini 4 Neon."
+        },
+        {
+          "type": "p",
+          "text": "Advertising was also lagging: ad revenue was running almost 20% below its quarterly target in November, the Journal reported, reflecting difficulty converting large advertising budgets into spending and keeping smaller advertisers."
+        },
+        {
+          "type": "p",
+          "text": "Enterprise business, mostly API sales, made up about half of November revenue. ChatGPT Plus subscriptions accounted for more than half of consumer revenue, according to the report."
+        },
+        {
+          "type": "h2",
+          "text": "GPT-6.3 Astra as the fix"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI released GPT-6.3 Astra on Friday, a model meant to address customer frustration with its predecessor and revive sales growth. ChatGPT Plus, Pro and Business subscribers get three times the usage allowance for the new model at no extra cost, according to the reports. Some early users had described GPT-6.2 Astra as \"uneven and weird\", Bloomberg reported, citing the Journal."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The slowdown comes as OpenAI carries roughly $750 billion in computing contract commitments through the end of the decade, raising questions about how it will fund its infrastructure build-out. The company is preparing for a possible initial public offering as early as the first half of 2027, and the weak quarter complicates its effort to keep pace with rival Anthropic heading into that listing, Bloomberg noted."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI had not publicly commented on the Journal's figures at the time of publication. The company's next test is whether GPT-6.3 Astra wins back the large API customers whose pullback drove much of November's shortfall."
+        }
+      ]
     }
   ];
 })();
