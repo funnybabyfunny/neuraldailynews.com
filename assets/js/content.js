@@ -6358,6 +6358,102 @@
           "text": "OpenAI had not publicly commented on the Journal's figures at the time of publication. The company's next test is whether GPT-6.3 Astra wins back the large API customers whose pullback drove much of November's shortfall."
         }
       ]
+    },
+    /* ---- published 2026-12-12T03:51:07Z ---- */
+    {
+      "slug": "anthropic-joins-nasdaq-100-december-21-coreweave-removed",
+      "title": "Anthropic joins Nasdaq-100 on December 21 as CoreWeave is dropped in annual reshuffle",
+      "dek": "Nasdaq confirmed Anthropic (ANT) will enter the Nasdaq-100 before the open on 21 December under Fast Entry rules, while AI cloud firm CoreWeave exits.",
+      "category": "ai-business",
+      "subcat": "Markets",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "NEW YORK",
+      "dateISO": "2026-12-12T03:51:07Z",
+      "readMins": 2,
+      "tags": [
+        "Anthropic",
+        "Nasdaq-100",
+        "CoreWeave",
+        "ANT",
+        "AI stocks",
+        "Index funds"
+      ],
+      "imageUrl": "assets/img/news/anthropic-joins-nasdaq-100-december-21-coreweave-removed.jpg",
+      "imageAlt": "Interior of a Nasdaq studio with market screens",
+      "imageCaption": "File photo: a Nasdaq broadcast studio.",
+      "imageCredit": "Luis Villa del Campo from Madrid, Spain via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: Anthropic and four other companies set to join the Nasdaq 100",
+          "url": "https://x.com/business/status/2131589884364067151"
+        },
+        {
+          "name": "Nasdaq: Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+        },
+        {
+          "name": "Nasdaq: Anthropic, PBC to Join the Nasdaq-100 Index (3 December)",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+        },
+        {
+          "name": "Chip Dispatch: Anthropic joins Nasdaq-100 as CoreWeave exits after six months",
+          "url": "https://chipdispatch.com/articles/anthropic-joins-nasdaq-100-as-coreweave-exits-after-six-months"
+        },
+        {
+          "name": "Anthropic: Updating the alignment and AI R&D risk assessments",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic will join the Nasdaq-100 index before the market opens on Monday, 21 December, Nasdaq confirmed on Friday as it published the results of the benchmark's annual reconstitution. AI cloud provider CoreWeave is among five companies being removed."
+        },
+        {
+          "type": "h2",
+          "text": "Who is in and who is out"
+        },
+        {
+          "type": "p",
+          "text": "According to Nasdaq's announcement, released at 8pm ET on 11 December, the five additions are Anthropic, PBC (Nasdaq: ANT), General Motors, Hilton Worldwide, Kimberly-Clark and Medline. The five companies leaving are Alnylam Pharmaceuticals, CoreWeave, DexCom, Microchip Technology and Old Dominion Freight Line."
+        },
+        {
+          "type": "p",
+          "text": "Bloomberg also reported the reshuffle on Friday, saying Anthropic and four other companies were set to join the index."
+        },
+        {
+          "type": "h2",
+          "text": "Fast Entry for a new listing"
+        },
+        {
+          "type": "p",
+          "text": "Anthropic's place was flagged in advance. On 3 December, Nasdaq said the Claude developer would become a component as part of the December reconstitution under the Fast Entry provisions of the index methodology, which set out an accelerated inclusion process for newly listed companies that meet the eligibility requirements. Anthropic listed on Nasdaq in November."
+        },
+        {
+          "type": "p",
+          "text": "Index inclusion matters because the Nasdaq-100 is tracked by more than 200 investment products with over $800 billion in assets under management, according to Nasdaq. Funds that track the index typically buy shares of new members around the effective date. Chip Dispatch reported that JPMorgan had estimated about $12.7 billion of index-fund buying of Anthropic stock, a bank estimate rather than a confirmed figure."
+        },
+        {
+          "type": "h2",
+          "text": "CoreWeave's short stay"
+        },
+        {
+          "type": "p",
+          "text": "CoreWeave, whose data centres rent out Nvidia GPUs for AI training and inference, is leaving roughly six months after it was added in the June 2026 quarterly change, Chip Dispatch reported. The annual reconstitution ranks eligible companies by market value each December. The removal of Microchip Technology also takes a semiconductor name out of the tech-heavy benchmark."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "The changes take effect before the open on 21 December. Anthropic's entry puts a frontier AI lab directly into one of the most widely tracked equity benchmarks. Earlier this month, the company said it had delayed pretraining of its next frontier model until January to strengthen security and alignment work."
+        }
+      ]
     }
   ];
 })();
