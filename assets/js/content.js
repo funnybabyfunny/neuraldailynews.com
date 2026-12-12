@@ -6903,6 +6903,82 @@
           "text": "The next milestone is the December target of 5,000 units, followed by the ramp toward 50,000 by June."
         }
       ]
+    },
+    /* ---- published 2026-12-12T16:21:23Z ---- */
+    {
+      "slug": "anthropic-overtakes-openai-business-ai-spending-opus-5-5-openrouter-ramp",
+      "title": "Anthropic widens lead over OpenAI in business AI spending after Opus 5.5, OpenRouter and Ramp data show",
+      "dek": "OpenRouter customers spent nearly twice as much on Anthropic as OpenAI models in November, and Ramp data shows OpenAI spend down 6.2% while Anthropic rose 5.5%.",
+      "category": "ai-business",
+      "subcat": "Market share",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-12T16:21:23Z",
+      "readMins": 3,
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "Claude Opus 5.5",
+        "OpenRouter",
+        "Ramp AI Index",
+        "enterprise AI"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Information on X: Anthropic reversed OpenAI's September lead after Opus 5.5",
+          "url": "https://x.com/theinformation/status/2131781174993252694"
+        },
+        {
+          "name": "The Information (via Benzinga): Customers Can Switch Models Easily. They're Choosing Anthropic Anyway",
+          "url": "https://www.benzinga.com/content/64056073/customers-can-switch-models-easily-they-re-choosing-anthropic-anyway"
+        },
+        {
+          "name": "Ramp: December 2026 Ramp AI Index",
+          "url": "https://ramp.com/data/ai-index-dec-2026"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic has pulled further ahead of OpenAI in business spending on AI models, according to usage data from several firms that track how companies buy access to models. OpenAI's discounting briefly helped it overtake Anthropic among some business customers in September, but that reversed after Anthropic released Claude Opus 5.5, The Information reported."
+        },
+        {
+          "type": "h2",
+          "text": "What the data shows"
+        },
+        {
+          "type": "p",
+          "text": "OpenRouter, which lets customers route requests to many models from one account and was acquired by Stripe this summer, told The Information that its customers spent nearly twice as much on Anthropic models as on OpenAI models in November. Spending on OpenAI had briefly moved ahead among OpenRouter customers in September, which the report attributed to OpenAI's aggressive sales tactics and discounting. Anthropic's release of Opus 5.5 more than reversed that, according to the report."
+        },
+        {
+          "type": "p",
+          "text": "Separate figures from Arcade, which sells software that lets businesses control the AI they use, showed 57% of its customers set Claude as their preferred tool in November, up from 50% in October. OpenAI's share fell to 22% from 26% over the same period, according to Arcade chief executive Alex Salazar. Training company DataCamp said Anthropic's share of its spending on models for software engineering rose to about 68% in November from 59% in October, while OpenAI's fell to 10% from 17%."
+        },
+        {
+          "type": "p",
+          "text": "Ramp, which tracks corporate card and bill-pay spending, reported a similar split in its December AI Index. For November, Ramp measured a 6.2% month-on-month fall in business spending on OpenAI and a 5.5% rise for Anthropic, while AI spending across all model providers grew 0.6%. Ramp lead economist Ara Kharazian described the two companies' performance as \"meaningfully bifurcating\"."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The shift is happening even as switching between models gets easier. Companies are increasingly using so-called harnesses, software that gives a model tools and context and lets customers swap providers, The Information reported. That makes market share more fluid: OpenRouter customers were at one point recently spending more on Google's models than on OpenAI's or Anthropic's before Anthropic regained the lead, according to OpenRouter's head of insights, Peter Walker."
+        },
+        {
+          "type": "p",
+          "text": "The figures cover only part of the market. OpenRouter handles several billion dollars a year in model spending, a small slice of a market in which Anthropic alone is expected to generate at least $50 billion in revenue this year, according to The Information. OpenAI is also still growing and has told investors it expects about $35 billion in revenue this year, around 16% more than it projected earlier in the year, the outlet reported."
+        },
+        {
+          "type": "p",
+          "text": "Ramp's data also suggests price matters less than expected at the top end. Frontier models, which Ramp defines as those priced above $15 per million output tokens, rise from 25.2% of a company's AI spend in its first month to 64% by month 21."
+        }
+      ]
     }
   ];
 })();
