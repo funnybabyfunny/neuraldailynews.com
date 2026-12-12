@@ -6729,6 +6729,92 @@
           "text": "OpenAI has not given a new date for the reveal beyond 2027. The device is being closely watched as the company prepares for an initial public offering that Fortune said is expected next year."
         }
       ]
+    },
+    /* ---- published 2026-12-12T10:52:06Z ---- */
+    {
+      "slug": "us-china-ai-safety-talks-stall-chip-export-curbs-nvidia-nikkei",
+      "title": "US-China AI safety talks stall amid new chip export curbs and Nvidia scrutiny, Nikkei reports",
+      "dek": "High-level US-China talks on AI safety have stalled as new US export controls and congressional scrutiny of Nvidia weigh on ties, Nikkei Asia reported.",
+      "category": "ai-policy",
+      "subcat": "Policy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "NEW YORK",
+      "dateISO": "2026-12-12T10:52:06Z",
+      "readMins": 2,
+      "tags": [
+        "US-China AI dialogue",
+        "AI safety",
+        "Export controls",
+        "Nvidia",
+        "Jensen Huang",
+        "Scott Bessent",
+        "He Lifeng",
+        "Megaspeed"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Nikkei Asia: US-China AI safety talks falter under fresh chip export curbs",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs"
+        },
+        {
+          "name": "Nikkei Asia on X",
+          "url": "https://x.com/NikkeiAsia/status/2131701868774425067"
+        },
+        {
+          "name": "The Diplomat: What Happened to the China-US AI Talks?",
+          "url": "https://thediplomat.com/2026/11/what-happened-to-the-china-us-ai-talks/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "High-level talks between the United States and China on artificial intelligence safety have stalled, Nikkei Asia reported on Saturday, citing unnamed sources. The report says the dialogue has been overshadowed by Washington's latest chip export controls and by US congressional scrutiny of Nvidia and its chief executive, Jensen Huang."
+        },
+        {
+          "type": "p",
+          "text": "According to Nikkei Asia, Beijing is wary of what it sees as a renewed attempt to slow its technology development, with the friction coming ahead of a planned meeting between President Donald Trump and Chinese President Xi Jinping in Miami."
+        },
+        {
+          "type": "h2",
+          "text": "What the two sides had agreed"
+        },
+        {
+          "type": "p",
+          "text": "The AI track grew out of economic talks between US Treasury Secretary Scott Bessent and Chinese Vice Premier He Lifeng. When the two met in New York in September, they agreed to formalise a \"U.S.-China AI Dialogues\" process, to set up an \"incident line\" for AI events with national security implications, and to start developing protocols for agreeing on the leading AI dangers, The Diplomat reported in November. A follow-up round had been widely expected in Shenzhen during November's APEC summit, but no such meeting took place."
+        },
+        {
+          "type": "p",
+          "text": "Since September, neither government has announced concrete steps to implement those three commitments, according to The Diplomat."
+        },
+        {
+          "type": "h2",
+          "text": "Export curbs on both sides"
+        },
+        {
+          "type": "p",
+          "text": "Instead, both capitals have tightened controls. In October, China's Ministry of Commerce and Ministry of Science and Technology published a draft revision of the country's catalogue of restricted technology exports that would add 23 AI technologies, covering large models, agents, compute clusters and information processing."
+        },
+        {
+          "type": "p",
+          "text": "On the US side, the Commerce Department's Bureau of Industry and Security issued an interim final rule shortly before the APEC summit to curb Chinese remote access to US-built chips housed in data centres in third countries. China's commerce ministry said the rule \"deviates from the important consensus reached by the two heads of state\" and that China was \"strongly dissatisfied with this and firmly opposes it\", The Diplomat reported."
+        },
+        {
+          "type": "p",
+          "text": "The talks have also been clouded by the scandal around Megaspeed, a Singapore-based Nvidia customer suspected of diverting advanced Nvidia chips to China, which has drawn US congressional hearings involving Huang."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "Bessent and He are both expected to attend the G20 summit in Florida on December 18-19, which The Diplomat described as another chance to make progress on cooperation. Neither government has publicly commented on the state of the AI safety dialogue."
+        }
+      ]
     }
   ];
 })();
