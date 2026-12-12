@@ -6543,6 +6543,99 @@
           "text": "Xu also flagged headwinds elsewhere in the business. Yicai reported he said HarmonyOS devices have passed 100 million units, but that the consumer device unit may face temporary difficulties over the next two years because of sharply higher memory prices and weak global demand. He added that AI data centre construction would lift demand for Huawei's networking and power products, including 800V direct-current power systems."
         }
       ]
+    },
+    /* ---- published 2026-12-12T06:15:09Z ---- */
+    {
+      "slug": "nvidia-rent-ai-chips-regional-cloud-providers-vera-rubin-ownership",
+      "title": "Nvidia to rent, not sell, Vera Rubin AI systems to overseas clouds as Huang tightens chip control",
+      "dek": "Jensen Huang says Nvidia will keep ownership of AI systems at regional cloud providers. Analysts say it trades sales for recurring revenue and ageing-hardware risk.",
+      "category": "ai-business",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SANTA CLARA",
+      "dateISO": "2026-12-12T06:15:09Z",
+      "readMins": 3,
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Vera Rubin",
+        "Neoclouds",
+        "Export controls",
+        "AI chips",
+        "Megaspeed"
+      ],
+      "imageUrl": "assets/img/news/nvidia-rent-ai-chips-regional-cloud-providers-vera-rubin-ownership.jpg",
+      "imageAlt": "Nvidia headquarters buildings in Santa Clara, California",
+      "imageCaption": "File photo: Nvidia headquarters on San Tomas Expressway in Santa Clara, California.",
+      "imageCredit": "Coolcaesar via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Nvidia trades chip sales for rentals, taking on risks of aging hardware",
+          "url": "https://x.com/Reuters/status/2131625105797112109"
+        },
+        {
+          "name": "Reuters analysis via Investing.com",
+          "url": "https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576"
+        },
+        {
+          "name": "TechTarget: Nvidia to retain ownership of AI systems sold to regional cloud providers",
+          "url": "https://www.techtarget.com/news/nvidia-to-retain-ownership-of-ai-systems-sold-to-regional-cloud-providers/877117/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Nvidia's plan to keep ownership of the AI systems it supplies to regional cloud providers, rather than selling them outright, could reshape how the world's most valuable chipmaker makes money, analysts told Reuters in an analysis published on Thursday. The model would swap one-time hardware sales for recurring rental-style revenue while leaving Nvidia holding hardware that loses value over time."
+        },
+        {
+          "type": "h2",
+          "text": "What Nvidia proposed"
+        },
+        {
+          "type": "p",
+          "text": "Chief executive Jensen Huang set out the plan in a prepared statement to the House Permanent Select Committee on Intelligence dated December 10, TechTarget reported. \"For regional cloud providers, we plan to adopt an end-to-end compliance business model for delivering Nvidia AI infrastructure,\" Huang said. Under it, Nvidia would supply complete, integrated systems and keep ownership of them for their whole useful life."
+        },
+        {
+          "type": "p",
+          "text": "\"A cloud provider cannot resell systems it does not own,\" Huang said, according to Reuters. Providers would face periodic physical inspections, and Nvidia would use its Fleet Intelligence software to check the identity and location of each GPU. Operators would have to disclose their end users to Nvidia and obtain any required US Commerce Department licenses before giving customers access. Nvidia's own intelligence team would share relevant information with the US government to help detect unauthorised use."
+        },
+        {
+          "type": "p",
+          "text": "Huang said Nvidia would start offering its Vera Rubin systems, which he described as already in volume production, to regional cloud providers under the arrangement immediately. He did not say which companies count as regional cloud providers, disclose pricing or leasing terms, or say whether the model would apply to the large US hyperscalers, TechTarget noted."
+        },
+        {
+          "type": "h2",
+          "text": "Control, not revenue"
+        },
+        {
+          "type": "p",
+          "text": "Analysts quoted by Reuters said the main motive is oversight of where chips end up. \"The trade-off works for Nvidia, but recurring revenue isn't the reason it's doing this. Control is,\" said Patrick Moorhead, chief executive of Moor Insights & Strategy. He added that Nvidia's yearly product cadence could erode the value of older hardware it would now carry, though strong demand has kept earlier generations in use."
+        },
+        {
+          "type": "p",
+          "text": "Nvidia gets about 40% of its revenue from overseas customers, according to Reuters, and ended its October quarter with about $97.7 billion in cash and marketable securities after generating nearly $44 billion in free cash flow. Some analysts said that gives it room to absorb the balance-sheet risk."
+        },
+        {
+          "type": "p",
+          "text": "For smaller \"neocloud\" operators, the shift cuts both ways. Dan Ives of Yorkville Ives told Reuters the model \"could help the neoclouds get through this financing storm,\" but warned that many customers \"want ownership rather than rentals.\" Stephen Sopko of HyperFrame Research told TechTarget that operators would become closer to tenants than owners, which could limit their ability to use equipment as loan collateral or capture its residual value."
+        },
+        {
+          "type": "h2",
+          "text": "Why now"
+        },
+        {
+          "type": "p",
+          "text": "The proposal comes as Nvidia faces mounting US scrutiny over its export-control compliance. On December 8 the Justice Department charged three people, including Super Micro co-founder Yih-Shyan Liaw, over an alleged scheme to divert about $2.5 billion worth of servers to China, with prosecutors linking one defendant to Singapore-based cloud provider Megaspeed, TechTarget reported. Huang has appeared at four congressional hearings, Reuters said, and Nvidia shares have nearly halved since their October highs."
+        },
+        {
+          "type": "p",
+          "text": "Nvidia has not published contract terms for the model. How many regional providers accept Nvidia-owned systems, and on what pricing, will show whether the plan works as a business as well as a compliance step."
+        }
+      ]
     }
   ];
 })();
