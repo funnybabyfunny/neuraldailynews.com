@@ -7263,6 +7263,91 @@
           "text": "The suspect has not entered a plea, and the charge against him remains an allegation."
         }
       ]
+    },
+    /* ---- published 2026-12-13T11:22:19Z ---- */
+    {
+      "slug": "openai-asia-pacific-head-kiran-mani-exits",
+      "title": "OpenAI Asia-Pacific head Kiran Mani exits less than six months after joining",
+      "dek": "Kiran Mani is leaving OpenAI's Asia-Pacific managing director role after under six months; Oliver Jay takes interim charge of the region.",
+      "category": "ai-business",
+      "subcat": "People",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MUMBAI",
+      "dateISO": "2026-12-13T11:22:19Z",
+      "readMins": 2,
+      "tags": [
+        "OpenAI",
+        "Kiran Mani",
+        "Asia Pacific",
+        "Oliver Jay",
+        "ChatGPT",
+        "AI talent"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Moneycontrol: Kiran Mani exits OpenAI less than six months after joining as APAC head",
+          "url": "https://www.moneycontrol.com/news/business/kiran-mani-exits-openai-less-than-six-months-after-joining-as-apac-head-14102437.html"
+        },
+        {
+          "name": "Exchange4media: Kiran Mani exits OpenAI as Managing Director for Asia-Pacific and Japan",
+          "url": "https://www.exchange4media.com/people-movement-news/e4mexclusive-kiran-mani-exits-openai-as-managing-director-for-asia-pacific-and-japan-161264.html"
+        },
+        {
+          "name": "The Times of India: OpenAI loses APAC head Kiran Mani within six months of joining",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/openai-loses-apac-head-kiran-mani-within-six-months-of-joining/articleshow/136683681.cms"
+        },
+        {
+          "name": "NDTV on X: OpenAI's Asia-Pacific head quits within 6 months",
+          "url": "https://x.com/ndtv/status/2132071252353540220"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Kiran Mani, OpenAI's managing director for Asia Pacific, is leaving the company less than six months after he joined, OpenAI confirmed to the Indian business outlet Moneycontrol on Saturday. The trade publication Exchange4media first reported the departure, and NDTV and The Times of India have also covered it. Mani has not said where he is going next."
+        },
+        {
+          "type": "quote",
+          "text": "We're extremely grateful for Kiran's leadership and for all he's done to lay the foundations for our continued growth across Asia Pacific. We wish him every success in what comes next.",
+          "cite": "OpenAI statement to Moneycontrol"
+        },
+        {
+          "type": "h2",
+          "text": "Who is running the region now"
+        },
+        {
+          "type": "p",
+          "text": "According to Moneycontrol, Oliver Jay is overseeing OpenAI's Asia-Pacific operations on an interim basis. Jay already leads the ChatGPT maker's international strategy and operations as managing director, International. OpenAI has not announced a permanent successor."
+        },
+        {
+          "type": "p",
+          "text": "Mani joined OpenAI in June 2026 to head the region. Before that he spent more than 25 years building and scaling digital platforms in consumer technology, mobile, cloud and media streaming, with stints at JioStar, Google, Microsoft and IBM, Moneycontrol reported. His LinkedIn profile still described his role as building AI for Asia Pacific and Japan in early December."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Asia Pacific is one of OpenAI's fastest-growing markets. The company has been building out regional leadership for both its consumer and enterprise businesses. Moneycontrol noted that former Zscaler executive Andreas Hartl joined OpenAI in October as vice president of sales for Asia Pacific and Japan, overseeing go-to-market efforts across the region. That role is unaffected by Mani's departure, according to the report."
+        },
+        {
+          "type": "p",
+          "text": "A senior regional exit this soon after a hire is unusual for a company still expanding its international footprint. It comes as OpenAI competes with Google, Anthropic and local players for enterprise customers and government partnerships across India, Japan, Southeast Asia and Australia."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI has not said when it will name a permanent Asia-Pacific head. Until then, the region reports through Jay's international organisation. Neither OpenAI nor Mani has given a reason for the departure."
+        }
+      ]
     }
   ];
 })();
