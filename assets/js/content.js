@@ -7348,6 +7348,104 @@
           "text": "OpenAI has not said when it will name a permanent Asia-Pacific head. Until then, the region reports through Jay's international organisation. Neither OpenAI nor Mani has given a reason for the departure."
         }
       ]
+    },
+    /* ---- published 2026-12-13T18:37:20Z ---- */
+    {
+      "slug": "ndaa-defense-bill-chinese-firms-rent-ai-chips-us-data-centers-cloud",
+      "title": "NDAA defense bill would bar Chinese firms from renting advanced AI chips in US data centers",
+      "dek": "A provision in the FY2027 defense bill would license remote and cloud access to advanced US AI chips by persons of concern, a shift cloud providers say could disrupt business.",
+      "category": "ai-policy",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-13T18:37:20Z",
+      "readMins": 3,
+      "tags": [
+        "NDAA",
+        "AI chips",
+        "Export controls",
+        "China",
+        "Cloud computing",
+        "Chip Security Act",
+        "BLADE Act",
+        "Congress"
+      ],
+      "imageUrl": "assets/img/news/ndaa-defense-bill-chinese-firms-rent-ai-chips-us-data-centers-cloud.jpg",
+      "imageAlt": "The United States Capitol building at dusk",
+      "imageCaption": "File photo: the US Capitol at dusk, seen from the east.",
+      "imageCredit": "Martin Falbisoner via Wikimedia Commons (CC BY-SA 3.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Information on X: Congress moves to stop Chinese firms renting AI chips in US data centers",
+          "url": "https://x.com/theinformation/status/2132181267420450856"
+        },
+        {
+          "name": "Squire Patton Boggs: Congress moves to tighten technology export controls",
+          "url": "https://www.squirepattonboggs.com/insights/publications/congress-moves-to-tighten-technology-export-controls/"
+        },
+        {
+          "name": "Times of AI: FY2027 NDAA compromise text includes Chip Security Act and BLADE Act",
+          "url": "https://timesof.ai/2026/12/fy2027-ndaa-compromise-includes-chip-security-act-blade-anti-distillation-and-chip-export-licensing"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Congress is moving to stop Chinese companies from renting advanced AI chips inside US data centers through a provision in the annual defense bill, The Information reported on Sunday. The outlet said one cloud executive warned the change could cause \"significant disruption\" for some US cloud providers."
+        },
+        {
+          "type": "p",
+          "text": "The measure sits in the Fiscal Year 2027 National Defense Authorization Act (NDAA), the compromise text of which was released on December 8. It is not yet law, and votes in both chambers are still pending."
+        },
+        {
+          "type": "h2",
+          "text": "What the provision does"
+        },
+        {
+          "type": "p",
+          "text": "According to an analysis of the text by the law firm Squire Patton Boggs, the House and Senate versions of the bill carry identical export-control provisions, reflecting bipartisan and bicameral agreement. Those provisions would codify and expand licensing restrictions on AI chips and impose new controls on remote access to advanced computing capabilities."
+        },
+        {
+          "type": "p",
+          "text": "A summary of the compromise text published by Times of AI says the chip-export licensing section would require a licence for exports of covered chips to countries of concern and, within 60 days of enactment, final rules licensing remote access by persons of concern. The text reaches access to US chips \"through a network connection, such as through the internet or a cloud computing service.\""
+        },
+        {
+          "type": "p",
+          "text": "That language targets an arrangement that has so far sat largely outside chip export rules: instead of importing restricted hardware, a company can rent time on it from a data center abroad or inside the United States."
+        },
+        {
+          "type": "h2",
+          "text": "Wider package of AI measures"
+        },
+        {
+          "type": "p",
+          "text": "The remote-access rule is one of several AI provisions in the bill. The Chip Security Act would require exported advanced chips to carry a security mechanism that allows verification of whether they have been diverted to destinations of concern, according to the Times of AI summary. The Blocking Large-Scale Adversarial Distillation Efforts (BLADE) Act would order a presidential assessment of foreign actors carrying out model extraction attacks on closed-source US AI models, and authorise sanctions on providers of fraudulent account networks."
+        },
+        {
+          "type": "p",
+          "text": "Squire Patton Boggs said the bill would also raise the base maximum civil penalty per export-control violation from $300,000 to $1.2 million and set a 10-year statute of limitations for export-control enforcement. The firm described the package as potentially one of the most consequential congressional interventions in US dual-use export controls since the Export Control Reform Act of 2018."
+        },
+        {
+          "type": "h2",
+          "text": "Context and next steps"
+        },
+        {
+          "type": "p",
+          "text": "The provision follows a Wall Street Journal report earlier this month that some Chinese AI companies were looking to rent Nvidia computing power inside US data centers as licensing rules on remote access in Southeast Asia tightened."
+        },
+        {
+          "type": "p",
+          "text": "The defense bill itself has faced procedural hurdles. On December 10, the House voted 197-224 against the rule governing debate on the NDAA and a FISA Section 702 renewal. If no NDAA is enacted before the current Congress ends on January 3, 2027, the process would start over, Times of AI noted, citing the tracker NDAA.AI."
+        },
+        {
+          "type": "p",
+          "text": "Squire Patton Boggs said similar, potentially more restrictive measures are likely to receive significant bipartisan support in 2027 whether or not they pass in this year's bill."
+        }
+      ]
     }
   ];
 })();
