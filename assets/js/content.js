@@ -7174,6 +7174,95 @@
           "text": "The repository now lists 748 manuscripts in 379 families. Mathematicians are expected to scrutinise the new papers closely, given that the Riemann hypothesis is one of the Clay Mathematics Institute's Millennium Prize Problems."
         }
       ]
+    },
+    /* ---- published 2026-12-13T08:01:42Z ---- */
+    {
+      "slug": "anthropic-claude-flags-san-antonio-synagogue-threat-arrest-fbi",
+      "title": "Anthropic's Claude flags San Antonio synagogue threat, leading to man's arrest after FBI referral",
+      "dek": "Anthropic banned the account and referred threats made to Claude to the FBI. San Antonio police then arrested a 25-year-old on a terroristic threat charge.",
+      "category": "ai-policy",
+      "subcat": "Safety",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN ANTONIO",
+      "dateISO": "2026-12-13T08:01:42Z",
+      "readMins": 2,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "FBI",
+        "San Antonio",
+        "AI safety",
+        "Jewish Federation of San Antonio"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Jerusalem Post on X: Texas man arrested after Anthropic alerted the FBI to threats sent to Claude",
+          "url": "https://x.com/Jerusalem_Post/status/2132022131454095696"
+        },
+        {
+          "name": "The Jerusalem Post: Texas man arrested after Claude AI chatbot flags threats to massacre Jews at synagogue",
+          "url": "https://www.jpost.com/diaspora/antisemitism/article-917981"
+        },
+        {
+          "name": "Texas Public Radio: AI company reports San Antonio synagogue shooting threat made via chatbot, leading to arrest",
+          "url": "https://www.tpr.org/criminal-justice/2026-12-11/ai-company-reports-san-antonio-synagogue-shooting-threat-made-via-chatbot-leading-to-arrest"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Police in San Antonio, Texas, have arrested a 25-year-old man accused of threatening a mass shooting at a local synagogue. The threats came to light after Anthropic flagged them in conversations with its Claude chatbot and reported them to the FBI, according to Texas Public Radio and The Jerusalem Post."
+        },
+        {
+          "type": "h2",
+          "text": "How the report reached police"
+        },
+        {
+          "type": "p",
+          "text": "According to an arrest affidavit obtained by the San Antonio Express-News, the man made the threats on Wednesday, 9 December, while using Claude. Anthropic referred the messages to the FBI. The FBI then notified the Southwest Texas Fusion Center, a multi-agency intelligence hub run by the San Antonio Police Department, Texas Public Radio (TPR) reported. The Jerusalem Post reported that investigators identified the user through his email and IP addresses."
+        },
+        {
+          "type": "p",
+          "text": "Police arrested the man on Thursday on a third-degree felony charge of making a terroristic threat. Bexar County court records cited by TPR show he was released the same day on a $60,000 bond. His conditions include full house arrest, GPS monitoring and a ban on possessing firearms. A pre-indictment court date is set for 17 May 2027."
+        },
+        {
+          "type": "quote",
+          "text": "We banned this account, consistent with our standard practice, and referred the case to law enforcement.",
+          "cite": "Anthropic, statement to Texas Public Radio"
+        },
+        {
+          "type": "p",
+          "text": "In its statement to TPR, Anthropic said Claude is trained to refuse requests involving the planning or incitement of violence. It said its automated safety systems are designed to detect and block such exchanges. The company has not said publicly whether this case was flagged by automated detection or by human review."
+        },
+        {
+          "type": "h2",
+          "text": "Community response"
+        },
+        {
+          "type": "p",
+          "text": "The Jewish Federation of San Antonio said it was alerted by the fusion center. Its security director then worked with local and federal law enforcement to notify every synagogue in the city. In a letter to community members, the federation's president and CEO thanked the police, the FBI and the fusion center. He also thanked Anthropic, \"which noticed the threatening messages and reported them to law enforcement immediately.\""
+        },
+        {
+          "type": "h2",
+          "text": "A second San Antonio case"
+        },
+        {
+          "type": "p",
+          "text": "This is the second San Antonio arrest in a few months to follow threats made to Claude. In August, a man was arrested after allegedly threatening a shooting at Serna Elementary School through the chatbot, TPR reported."
+        },
+        {
+          "type": "p",
+          "text": "The case adds to the debate over what AI companies should do when users disclose plans for violence. The Jerusalem Post noted that a lawsuit filed against OpenAI after a mass shooting in Canada alleges that the company had flagged and suspended the attacker's account months earlier but did not alert authorities. Privacy advocates and safety researchers have long disagreed over how far chatbot providers should monitor conversations and when they should go to the police."
+        },
+        {
+          "type": "p",
+          "text": "The suspect has not entered a plea, and the charge against him remains an allegation."
+        }
+      ]
     }
   ];
 })();
