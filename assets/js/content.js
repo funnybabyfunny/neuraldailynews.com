@@ -7446,6 +7446,103 @@
           "text": "Squire Patton Boggs said similar, potentially more restrictive measures are likely to receive significant bipartisan support in 2027 whether or not they pass in this year's bill."
         }
       ]
+    },
+    /* ---- published 2026-12-13T19:46:17Z ---- */
+    {
+      "slug": "jamieson-greer-ai-chip-export-controls-china-retaliation-g20",
+      "title": "USTR Jamieson Greer says US won't soften AI chip export controls over China retaliation threats",
+      "dek": "The US trade chief said Washington will tighten AI chip controls if needed, citing a new remote-access rule, ahead of a Trump-Xi dinner at the G20.",
+      "category": "ai-policy",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-13T19:46:17Z",
+      "readMins": 3,
+      "tags": [
+        "Jamieson Greer",
+        "Export controls",
+        "China",
+        "Nvidia",
+        "Megaspeed",
+        "Howard Lutnick",
+        "G20"
+      ],
+      "imageUrl": "assets/img/news/jamieson-greer-ai-chip-export-controls-china-retaliation-g20.jpg",
+      "imageAlt": "Jamieson Greer being sworn in as US Trade Representative",
+      "imageCaption": "File photo: Jamieson Greer is sworn in as US Trade Representative in 2025.",
+      "imageCredit": "Office of the United States Trade Representative via Wikimedia Commons (Public domain)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "First Squawk on X: US rejects China's retaliation threats over tighter chip export controls",
+          "url": "https://x.com/FirstSquawk/status/2132196684918845912"
+        },
+        {
+          "name": "Politico: Trump trade chief denies administration went soft on chips to maintain China truce",
+          "url": "https://www.politico.com/news/2026/12/13/trump-trade-chief-denies-administration-went-soft-on-chips-to-maintain-truce-with-china-01208837"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "US Trade Representative Jamieson Greer said on Sunday that Washington will not ease its export controls on advanced chips and AI technology to head off retaliation from Beijing, rejecting suggestions that the Trump administration has gone soft on enforcement to protect its trade truce with China."
+        },
+        {
+          "type": "p",
+          "text": "Speaking on ABC's \"This Week\", Greer said the administration tries to \"minimize instances of retaliation\" but must also protect US national security, Politico reported. \"China always likes to retaliate. Whenever any country does anything that they don't like,\" he said. \"Where we have sensitive goods like this, we're just going to control it. If you have to ratchet up export controls, you do.\""
+        },
+        {
+          "type": "h2",
+          "text": "Remote access rule cited as proof of resolve"
+        },
+        {
+          "type": "p",
+          "text": "Greer pointed to a recent Commerce Department rule that closes a loophole allowing Chinese companies to use US computing power remotely. He presented it as evidence that the administration is willing to confront Beijing on national security while still cooperating on less sensitive trade. \"We've gone ahead with these rules with respect to smuggling and remote access for the crown jewels of our AI stack,\" he said, according to Politico."
+        },
+        {
+          "type": "p",
+          "text": "Market news service First Squawk summarised the remarks in a post on X as the United States rejecting China's retaliation threats over tighter chip export controls, with the new restrictions aimed at advanced semiconductors and AI technology."
+        },
+        {
+          "type": "h2",
+          "text": "Pressure over the Megaspeed affair"
+        },
+        {
+          "type": "p",
+          "text": "The comments come as the administration faces growing scrutiny over how it has enforced existing curbs. Politico reported that Republican senators, including John Kennedy of Louisiana, are questioning whether Commerce Secretary Howard Lutnick adequately enforced US export law and plan to question him at a Senate Banking Committee hearing on Thursday."
+        },
+        {
+          "type": "p",
+          "text": "Treasury Secretary Scott Bessent has publicly criticised Lutnick for failing to act against Megaspeed, a Singapore-based company accused of helping smuggle advanced Nvidia chips to China. The case has drawn intense attention in Washington since Nvidia chief executive Jensen Huang acknowledged last month having an affair with a Megaspeed executive whom US intelligence believes was passing information to Beijing, Politico reported."
+        },
+        {
+          "type": "p",
+          "text": "Asked on \"Fox News Sunday\" whether he shared Bessent's concerns about Lutnick, Greer did not answer directly. \"All the agencies make their input,\" he said, adding that \"everyone is keying off the president.\""
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "China has responded to earlier US moves to restrict its access to advanced semiconductors by using its own trade leverage, particularly over rare earths used in US manufacturing. Any tightening of controls on AI chips therefore carries a risk of new disruption to supply chains that matter to chipmakers and AI infrastructure builders."
+        },
+        {
+          "type": "p",
+          "text": "The timing is sensitive. President Donald Trump and Chinese President Xi Jinping are scheduled to have dinner on Tuesday on the sidelines of the G20 leaders' summit in Florida, where the chip question is likely to sit in the background of wider trade talks."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "The Senate Banking Committee hearing with Lutnick on Thursday is the next test of how Congress views the administration's export enforcement. Greer also said Trump is expected to sign a trade deal with Vietnam at the G20 summit, while deals with Canada and Mexico are unlikely to be concluded there."
+        }
+      ]
     }
   ];
 })();
