@@ -7333,7 +7333,7 @@
         },
         {
           "type": "p",
-          "text": "Asia Pacific is one of OpenAI's fastest-growing markets. The company has been building out regional leadership for both its consumer and enterprise businesses. Moneycontrol noted that former Zscaler executive Andreas Hartl joined OpenAI in October as vice president of sales for Asia Pacific and Japan, overseeing go-to-market efforts across the region. That role is unaffected by Mani's departure, according to the report."
+          "text": "Asia Pacific is one of OpenAI's fastest-growing markets. The company has been building out regional leadership for both its consumer and enterprise businesses. Moneycontrol noted that former Zscaler executive Andreas Hartl joined OpenAI in October as vice president of sales for Asia Pacific and Japan, overseeing go-to-market efforts across the region."
         },
         {
           "type": "p",
