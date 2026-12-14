@@ -8399,6 +8399,103 @@
           "text": "The release puts Google in direct competition with agent products from rivals, which Ars Technica identified as Meta's Muse and OpenAI's Dots. Google is betting that its existing hold on users' email, calendars, files and saved logins gives its agent an advantage, since, as the company put it, those services \"already live securely under one Google roof\" and need no complicated setup."
         }
       ]
+    },
+    /* ---- published 2026-12-14T19:46:43Z ---- */
+    {
+      "slug": "openai-skydive-chatgpt-computer-use-mac-gpt-6-1-terra",
+      "title": "OpenAI launches Skydive, a real-time ChatGPT computer-use agent for Mac powered by GPT-6.1 Terra",
+      "dek": "OpenAI's Skydive lets ChatGPT operate a Mac by voice or text at up to 17x the speed of its earlier computer use, rolling out to Pro and Business Premium users.",
+      "category": "ai-tools",
+      "subcat": "Agents",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-14T19:46:43Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "Skydive",
+        "ChatGPT",
+        "computer use",
+        "GPT-6.1 Terra",
+        "AI agents",
+        "macOS"
+      ],
+      "imageUrl": "assets/img/news/openai-skydive-chatgpt-computer-use-mac-gpt-6-1-terra.jpg",
+      "imageAlt": "Screenshot of OpenAI's Skydive interface in the ChatGPT Mac app",
+      "imageCaption": "Skydive in the ChatGPT desktop app for macOS, in an image released by OpenAI.",
+      "imageCredit": "Photo: @OpenAI via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "OpenAI on X: Introducing Skydive in ChatGPT",
+          "url": "https://x.com/OpenAI/status/2132557293476823050"
+        },
+        {
+          "name": "OpenAI on X: Skydive availability",
+          "url": "https://x.com/OpenAI/status/2132557299093017008"
+        },
+        {
+          "name": "Greg Brockman on X",
+          "url": "https://x.com/gdb/status/2132558714838389209"
+        },
+        {
+          "name": "OpenAI: Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "name": "The Verge: OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI on Monday launched Skydive, a new interface in the ChatGPT desktop app for macOS that lets the assistant operate a user's computer in real time from spoken or typed instructions. The company announced the feature in a series of posts on X and a blog post titled \"Meet Skydive\", describing it as \"the fastest way for AI to operate your computer.\""
+        },
+        {
+          "type": "p",
+          "text": "Skydive is rolling out to ChatGPT Pro users outside the European Economic Area, the United Kingdom and Switzerland, and to Business Premium users worldwide. OpenAI said it is working to bring the feature to Pro users in the excluded regions, and to Windows, soon."
+        },
+        {
+          "type": "h2",
+          "text": "How fast is it?"
+        },
+        {
+          "type": "p",
+          "text": "According to OpenAI, Skydive sees what is on screen and clicks, types and navigates through desktop apps at speeds more than 10 times faster than ChatGPT's existing computer use. In the company's own response-time testing, Skydive was 17 times faster on its Default tier and 26 times faster on a new Fastest tier, compared with the same model running through the earlier computer-use setup (GPT-6.1 Terra on the Fast tier)."
+        },
+        {
+          "type": "p",
+          "text": "The Verge reported that on the OSWorld 2.1 desktop benchmark, Skydive completed a task in about two minutes, against 11 minutes for the previous setup. The outlet said that rather than interpreting a series of screenshots, GPT-6.1 Terra receives a live video feed of the screen while processing the user's voice directly. OpenAI credits \"recent advancements in computer use speed, accuracy, and alignment from the GPT-6 model family.\""
+        },
+        {
+          "type": "h2",
+          "text": "Overlays, voice and controls"
+        },
+        {
+          "type": "p",
+          "text": "Unlike ChatGPT's earlier computer-use mode, Skydive can draw on an overlay above the screen, using text, drawings and annotations to show what it is doing. OpenAI's example is teaching a user to apply layer masks in a photo editor by circling where to click. The agent can begin the first step of a task while the user is still describing it, and users can switch between voice and text in one session."
+        },
+        {
+          "type": "p",
+          "text": "Users can stop a session at any time with an on-screen stop button, by pressing Escape twice, or with the launch keyboard shortcut. The Verge reported that Skydive asks for permission before certain actions, such as sending a message or permanently deleting files, and that OpenAI says captured images, video and audio are never stored or retained, though transcripts or action records may be saved if safeguards flag a potentially unsafe action."
+        },
+        {
+          "type": "h2",
+          "text": "Pricing and usage limits"
+        },
+        {
+          "type": "p",
+          "text": "Skydive draws on existing ChatGPT and Codex usage limits while it acts or listens. OpenAI's published estimates for spending a full allowance on Skydive are 5 hours a week on Pro 100, 10 hours on Pro 200, 25 hours on Pro 500 at Default speed, 2.7 hours on Pro 500 at the Fastest setting, and 5 hours on Business Premium. The Fastest tier is limited to Pro 500 subscribers."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI president Greg Brockman wrote on X that Skydive \"feels like a human-first way of working with technology\" and was \"one of the most delightful AI moments\" for early testers. The launch puts OpenAI in more direct competition with computer-control features from Anthropic, Google, Microsoft and Perplexity, which The Verge noted have shipped similar tools over the past few years."
+        }
+      ]
     }
   ];
 })();
