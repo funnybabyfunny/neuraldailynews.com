@@ -8310,6 +8310,95 @@
           "text": "DeepSeek has not given a date for V4.1-Pro. For now, developers on the deepseek-flash endpoint are moved to the 1214 build automatically."
         }
       ]
+    },
+    /* ---- published 2026-12-14T18:38:06Z ---- */
+    {
+      "slug": "google-gemini-agent-free-rollout-us-canada-australia-south-korea",
+      "title": "Google rolls out free Gemini agent with proactive help in US, Canada, Australia and South Korea",
+      "dek": "Google's new Gemini agent runs errands across Gmail, Calendar and the web in one ongoing conversation, free for eligible users in four countries starting today.",
+      "category": "ai-tools",
+      "subcat": "Agents",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MOUNTAIN VIEW",
+      "dateISO": "2026-12-14T18:38:06Z",
+      "readMins": 3,
+      "tags": [
+        "Google",
+        "Gemini",
+        "Gemini agent",
+        "AI agents",
+        "Demis Hassabis",
+        "Personal Intelligence",
+        "Gemini Live"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Google Gemini on X: new Gemini agent rolling out free in US, Canada, Australia and South Korea",
+          "url": "https://x.com/GeminiApp/status/2132522689176973396"
+        },
+        {
+          "name": "Demis Hassabis on X",
+          "url": "https://x.com/demishassabis/status/2132537798754267231"
+        },
+        {
+          "name": "Google blog: Meet the new Gemini agent, built to stay steps ahead",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        },
+        {
+          "name": "Ars Technica: The free Gemini Agent begins rolling out in Gemini app today",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Google on Monday began rolling out a new Gemini agent, an assistant that handles quick questions, ongoing plans and background errands in a single continuous conversation. The feature is free for eligible users in the United States, Canada, Australia and South Korea and appears as a new \"Agent\" tab in the Gemini app, the company said in a post on X and a blog post by Josh Woodward, vice president for Labs, the Gemini app and AI Studio."
+        },
+        {
+          "type": "p",
+          "text": "Google said the rollout starts today and ramps up over the coming days. Google DeepMind chief executive Demis Hassabis called it a \"Big step towards the vision of a universal assistant!\" in a post on X."
+        },
+        {
+          "type": "h2",
+          "text": "What the agent does"
+        },
+        {
+          "type": "p",
+          "text": "According to Google's announcement, the agent keeps one ongoing thread that remembers where a user left off, rather than requiring separate chats or mode switches. It can organise a schedule in Google Calendar, stage draft replies in Gmail, compare prices on the web and call businesses for details. Each morning it posts a tailored rundown of priorities, schedule clashes and inbox updates, and during the day it is meant to stay quiet unless something needs attention, such as an unpaid invoice before a late fee or a double booking."
+        },
+        {
+          "type": "p",
+          "text": "The agent draws on Personal Intelligence, Google's opt-in feature that connects information across apps such as Gmail, Calendar, Drive and Photos. With the user's permission, it can sign in to websites through Google Password Manager without exposing passwords, and it can check out with Google Pay, including monitoring a product and buying when a price drops. Google said important actions such as sending messages or completing purchases require a voice or one-tap confirmation, and that background web work runs in hardware-isolated virtual machines on Google Cloud's Agent Compute Engine."
+        },
+        {
+          "type": "p",
+          "text": "The service is available on mobile, web, macOS and Windows. Google also said Gemini Live is gaining agentic capabilities globally across more than 70 languages, letting people speak, share a camera or screen and assign tasks hands-free."
+        },
+        {
+          "type": "h2",
+          "text": "Limits and availability"
+        },
+        {
+          "type": "p",
+          "text": "Ars Technica reported that the agent is available on every account tier, from free to Ultra, but shares the same compute limits as other Gemini features, so free and lower-tier users may hit daily or weekly caps on complex requests. The outlet also reported that the new Gemini Live background capabilities are not available in the UK or Europe for now, and that the agent's calling and Google Pay features are limited to the US."
+        },
+        {
+          "type": "p",
+          "text": "Ars Technica noted that the launch is something of a second attempt for Google, which earlier this year introduced an agent called Spark that was later folded into a \"Tasks\" section of the Gemini app. Google said in its post that regular chats remain available, and that chat and tasks will eventually come together so Gemini can infer from a prompt whether to answer or act."
+        },
+        {
+          "type": "h2",
+          "text": "Competitive context"
+        },
+        {
+          "type": "p",
+          "text": "The release puts Google in direct competition with agent products from rivals, which Ars Technica identified as Meta's Muse and OpenAI's Dots. Google is betting that its existing hold on users' email, calendars, files and saved logins gives its agent an advantage, since, as the company put it, those services \"already live securely under one Google roof\" and need no complicated setup."
+        }
+      ]
     }
   ];
 })();
