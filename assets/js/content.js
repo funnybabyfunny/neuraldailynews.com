@@ -7729,6 +7729,99 @@
           "text": "HappyWan is available through Alibaba Cloud Model Studio, and Artificial Analysis invited users to compare it on its public Video Arena, where rankings can shift as more votes and new rival models arrive."
         }
       ]
+    },
+    /* ---- published 2026-12-14T06:31:30Z ---- */
+    {
+      "slug": "merriam-webster-word-of-the-year-2026-agency-ai-agents",
+      "title": "Merriam-Webster names 'agency' its 2026 word of the year as AI agents reshape the debate over control",
+      "dek": "Merriam-Webster picked 'agency' as AI companies moved from chatbots to autonomous agents, citing both fears of losing control and a resolve to keep it.",
+      "category": "ai-policy",
+      "subcat": "Society",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SPRINGFIELD",
+      "dateISO": "2026-12-14T06:31:30Z",
+      "readMins": 2,
+      "tags": [
+        "Merriam-Webster",
+        "Word of the Year",
+        "Agency",
+        "AI agents",
+        "Agentic AI",
+        "Alignment"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "ABC News on X: Merriam-Webster has chosen its word of the year: agency",
+          "url": "https://x.com/ABC/status/2132360609664536672"
+        },
+        {
+          "name": "Merriam-Webster: Word of the Year 2026",
+          "url": "https://www.merriam-webster.com/wordplay/word-of-the-year"
+        },
+        {
+          "name": "Associated Press: Merriam-Webster declares 'agency' its word of the year",
+          "url": "https://apnews.com/article/merriam-webster-word-of-year-2026-agency-521f09e8a7aa486c13096bd8017b6b31"
+        },
+        {
+          "name": "The Times of Israel (AP): Amid AI fears, Merriam-Webster declares 'agency' its word of the year",
+          "url": "https://www.timesofisrael.com/liveblog_entry/amid-ai-fears-merriam-webster-declares-agency-its-word-of-the-year/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Merriam-Webster has chosen \"agency\" as its word of the year for 2026, saying the term captures both public anxiety about artificial intelligence acting on its own and a renewed determination by people to keep control over their lives. The dictionary publisher announced the pick on Monday, The Associated Press reported."
+        },
+        {
+          "type": "h2",
+          "text": "Why 'agency' won"
+        },
+        {
+          "type": "p",
+          "text": "Merriam-Webster said the word took on new weight as \"agentic AI systems grew more capable of acting independently\" and AI companies shifted their focus from chatbots to \"agents\", systems designed to make decisions and act by themselves. In its announcement, the dictionary said many people in 2026 \"grappled with the idea that agency is an ability we now share with machines we've created.\""
+        },
+        {
+          "type": "p",
+          "text": "The sense of the word behind the choice is the \"ability to create an effect or result through one's actions,\" and especially \"the ability and freedom to exert one's own will,\" according to Merriam-Webster's definition."
+        },
+        {
+          "type": "quote",
+          "text": "We are clearly living in a moment of cultural unease. This is a word that captures both fresh anxieties, and it contains a new resolve.",
+          "cite": "Peter Sokolowski, Merriam-Webster editor at large, to the AP"
+        },
+        {
+          "type": "p",
+          "text": "Sokolowski told the AP that people value their own agency, preferring human writing and human-made images to AI-generated ones, and that the word speaks to a \"fundamental understanding of what it means to be human.\""
+        },
+        {
+          "type": "h2",
+          "text": "Related lookups: alignment and 'human-made'"
+        },
+        {
+          "type": "p",
+          "text": "Merriam-Webster said other words that spiked in lookups this year touched on the same themes, including \"alignment\", the question of whether AI systems have the goals and values people want them to have, and phrases such as \"human-made\". The dictionary also noted that the phrase \"human agency\" gained importance as a counterweight to AI agency, while the tech-industry buzzword \"high agency\", used for people who get things done without being told, drew both popularity and pushback."
+        },
+        {
+          "type": "p",
+          "text": "The publisher quoted Fareed Zakaria's line in The Washington Post that \"the central AI problem is not consciousness; it is agency.\""
+        },
+        {
+          "type": "h2",
+          "text": "Second straight AI-themed pick"
+        },
+        {
+          "type": "p",
+          "text": "The choice follows Merriam-Webster's 2025 word of the year, \"slop\", which referred to low-quality content produced by AI, the AP noted. Earlier this month, Oxford University Press named \"slopaganda\" its word of the year for 2026, another sign that AI vocabulary is dominating the dictionaries' year-end lists."
+        },
+        {
+          "type": "p",
+          "text": "Other words on Merriam-Webster's 2026 list included \"trillionaire\", \"odyssey\" and \"rebuke\", reflecting lookup spikes tied to the year's news and culture."
+        }
+      ]
     }
   ];
 })();
