@@ -7628,6 +7628,107 @@
           "text": "Public statements by frontier-lab leaders on catastrophic risk are closely watched by policymakers weighing AI rules. Amodei's remarks pair a lower personal risk estimate with an explicit endorsement of regulation that would slow the pace of development, a position that sets him apart from industry voices opposed to new oversight. CBS News posted a clip of the exchange on X ahead of the broadcast."
         }
       ]
+    },
+    /* ---- published 2026-12-14T02:24:01Z ---- */
+    {
+      "slug": "alibaba-happywan-tops-artificial-analysis-video-leaderboards",
+      "title": "Alibaba's HappyWan video model tops all six Artificial Analysis video leaderboards",
+      "dek": "Independent benchmarker Artificial Analysis ranks Alibaba's HappyWan first in text-to-video, image-to-video and video editing, a week after its December 7 release.",
+      "category": "ai-models",
+      "subcat": "Benchmarks",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "HANGZHOU",
+      "dateISO": "2026-12-14T02:24:01Z",
+      "readMins": 3,
+      "tags": [
+        "Alibaba",
+        "HappyWan",
+        "Artificial Analysis",
+        "Wan 3.0",
+        "AI video generation",
+        "Seedance 2.5",
+        "Alibaba Cloud Model Studio"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Artificial Analysis on X: HappyWan ranks #1 on all six video leaderboards",
+          "url": "https://x.com/ArtificialAnlys/status/2132296942969614590"
+        },
+        {
+          "name": "Artificial Analysis on X: test settings and quality-price frontier",
+          "url": "https://x.com/ArtificialAnlys/status/2132296946362765780"
+        },
+        {
+          "name": "Artificial Analysis on X: multi-scene and narrative lead",
+          "url": "https://x.com/ArtificialAnlys/status/2132296959298064879"
+        },
+        {
+          "name": "Artificial Analysis on X: physics and world simulation in video editing",
+          "url": "https://x.com/ArtificialAnlys/status/2132296965153296470"
+        },
+        {
+          "name": "Alibaba Cloud Model Studio: happywan model information",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/happywan"
+        },
+        {
+          "name": "DataCamp: Happy Wan, Alibaba's video model, benchmarks and pricing",
+          "url": "https://www.datacamp.com/blog/happy-wan"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Alibaba's HappyWan video generation model now ranks first on all six of Artificial Analysis's video leaderboards, the independent benchmarking firm said in a thread on X early on December 14 (GMT). The result gives the model, released on December 7, its first top ranking from an outside evaluator after a week in which its standing rested largely on a single platform's arena."
+        },
+        {
+          "type": "h2",
+          "text": "What Artificial Analysis found"
+        },
+        {
+          "type": "p",
+          "text": "Artificial Analysis said it tested the standard version of HappyWan at 1080p, using 10-second outputs for its text-to-video and image-to-video boards, and that the model extends the quality-to-price frontier on all six boards. The firm's leaderboards cover text-to-video, image-to-video and video editing."
+        },
+        {
+          "type": "p",
+          "text": "The company singled out several categories. HappyWan's largest lead, it said, is in multi-scene and narrative prompts on text-to-video with audio, where a model must introduce a character and a prop from a written prompt and keep both recognisable across cuts. On video editing with audio, HappyWan took first place in physics and world simulation, up from second for its predecessor, Wan 3.0, which Artificial Analysis described as the model's biggest editing gain over Wan 3.0. The firm also listed complex composition and retail and e-commerce content as strengths on image-to-video, and retail and e-commerce as a frontier result on text-to-video with and without audio."
+        },
+        {
+          "type": "h2",
+          "text": "What the model does"
+        },
+        {
+          "type": "p",
+          "text": "According to Alibaba Cloud's Model Studio documentation, HappyWan is an all-in-one reference video model that supports text-to-video, image-to-video from a first frame, last frame or both, reference-to-video and video extension. It accepts text, image, video and audio inputs and outputs video at 480p, 720p or 1080p, with clips of up to 45 seconds. Artificial Analysis noted that it can also edit existing clips. HappyWan follows Alibaba's earlier Wan and HappyHorse video models, the benchmarker said."
+        },
+        {
+          "type": "p",
+          "text": "Alibaba Cloud's international list price for the model is $0.20 per second of generated video at 1080p, $0.10 at 720p and $0.05 at 480p, with input video billed at the same per-second rates, according to the documentation. Some other deployment regions list a lower rate of about $0.165 per second at 1080p."
+        },
+        {
+          "type": "h2",
+          "text": "Context"
+        },
+        {
+          "type": "p",
+          "text": "Before Artificial Analysis published its results, the main public comparison came from Higgsfield Arena, where the model first appeared anonymously under the name Black Falcon, DataCamp reported. On December 8, DataCamp said, HappyWan had an Arena score of 1193, 60 points ahead of ByteDance's Seedance 2.5, with a 66.9% win rate across 38,718 votes. DataCamp noted at the time that Arena is Higgsfield's own leaderboard and that no independent leaderboard had yet ranked the model."
+        },
+        {
+          "type": "p",
+          "text": "Compared with Wan 3.0, HappyWan raises the maximum clip length from 30 to 45 seconds and allows up to 70 references per generation instead of 20, according to DataCamp's comparison of Alibaba's API documentation."
+        },
+        {
+          "type": "h2",
+          "text": "What's next"
+        },
+        {
+          "type": "p",
+          "text": "HappyWan is available through Alibaba Cloud Model Studio, and Artificial Analysis invited users to compare it on its public Video Arena, where rankings can shift as more votes and new rival models arrive."
+        }
+      ]
     }
   ];
 })();
