@@ -8018,6 +8018,100 @@
           "text": "Washington is pressing businesses to upgrade their encryption. According to Axios, the NSA has held classified briefings with tech and cybersecurity firms, OpenAI and Anthropic have briefed House lawmakers, and some banks agreed to an accelerated four-month timeline to complete encryption upgrades. Neither lab has said whether it will change its cryptanalysis restrictions in response to the letter."
         }
       ]
+    },
+    /* ---- published 2026-12-14T11:23:36Z ---- */
+    {
+      "slug": "omantel-1-5-billion-ai-data-centre-salalah-nvidia-vera-rubin-radiant-brookfield",
+      "title": "Omantel-led consortium plans $1.5 billion Salalah AI data centre built for Nvidia Vera Rubin chips",
+      "dek": "Omantel, Brookfield's Radiant and OQ Alternative Energy plan a 150MW AI data centre in Salalah, Oman, with the first 50MW due online in the first half of 2028.",
+      "category": "ai-business",
+      "subcat": "Data centres",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "DUBAI",
+      "dateISO": "2026-12-14T11:23:36Z",
+      "readMins": 3,
+      "tags": [
+        "Omantel",
+        "Nvidia",
+        "Vera Rubin",
+        "Radiant",
+        "Brookfield",
+        "Oman",
+        "AI data centre",
+        "Gulf AI"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
+          "url": "https://x.com/Reuters/status/2132426649496866869"
+        },
+        {
+          "name": "Reuters (via Longbridge): Omantel-led consortium to build $1.5 billion AI data center",
+          "url": "https://longbridge.com/en/news/308631943.md"
+        },
+        {
+          "name": "The National: Omantel and Brookfield's Radiant team up to build $1.5bn data centre in Salalah",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/14/omantel-and-brookfields-radiant-team-up-to-build-15bn-data-centre-in-salalah/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Oman's largest telecom operator, Omantel, said on Monday it will lead a consortium expected to invest more than $1.5 billion in an artificial intelligence data centre in the southern city of Salalah, designed to run Nvidia's Vera Rubin chips, Reuters reported."
+        },
+        {
+          "type": "h2",
+          "text": "The project"
+        },
+        {
+          "type": "p",
+          "text": "The consortium includes Radiant, an AI infrastructure platform owned by Brookfield, and OQ Alternative Energy, according to Reuters and a joint statement reported by The National. An Omani sovereign fund will also take part, though it was not named."
+        },
+        {
+          "type": "p",
+          "text": "The site is planned at 150 megawatts, with a first 50MW phase due to enter service in the first half of 2028. Omantel gave no timeline for the remaining 100MW, but Chief Executive Aladdin Baitfadhil told Reuters the 150MW was an initial step and that the company would expand further. The facility will use a mix of conventional and renewable power, he said."
+        },
+        {
+          "type": "h2",
+          "text": "Chips and export licence"
+        },
+        {
+          "type": "p",
+          "text": "Baitfadhil told Reuters that Omantel is in talks with Nvidia to secure Vera Rubin chips and that the project will need a U.S. export licence. He said he was confident it would be granted, citing Muscat's close relations with Washington. Exports of advanced AI accelerators to the Gulf require U.S. government approval, which has become a gating factor for the region's data centre build-out."
+        },
+        {
+          "type": "h2",
+          "text": "Who it will serve"
+        },
+        {
+          "type": "p",
+          "text": "Omantel plans to sell computing capacity at home and abroad, building on the more than 15 subsea cables that land in Oman. \"We are the natural entrance to the region. We are very well positioned to serve other markets outside Oman, between Africa, India, Pakistan and the rest of GCC and some global customers as well,\" Baitfadhil told Reuters. He declined to name customers but said some demand had already been contracted."
+        },
+        {
+          "type": "p",
+          "text": "Reuters reported that Omantel will initially focus on providing compute rather than building its own models. The National, citing the companies, said the facility will host AI training and inference workloads and that Omantel intends to use it to develop AI models and agentic tools for enterprise and government clients over time."
+        },
+        {
+          "type": "h2",
+          "text": "Why Oman, and why now"
+        },
+        {
+          "type": "p",
+          "text": "The project adds to a wave of Gulf AI infrastructure spending led by Saudi Arabia and the United Arab Emirates. Baitfadhil said he did not see Oman as competing with its neighbours, arguing global demand is large enough for all of them. Reuters noted that Oman's long coastline outside the Strait of Hormuz has given it a relative advantage as the Iran war disrupts shipping through the waterway, and that the IMF projects Omani growth of 4.5% this year."
+        },
+        {
+          "type": "p",
+          "text": "\"Oman has created a strategic digital crossroads, linking Asia, Europe and Africa. AI infrastructure builds on that foundation,\" Radiant President and CEO Mahdi Yahya said, according to The National. The build-out also feeds Oman Vision 2040, the sultanate's plan to diversify away from oil."
+        },
+        {
+          "type": "p",
+          "text": "The next milestones are a supply agreement with Nvidia and the U.S. export licence, both needed before the first phase can be equipped."
+        }
+      ]
     }
   ];
 })();
