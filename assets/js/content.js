@@ -7912,6 +7912,112 @@
           "text": "The ministry will run an AI for Everyone public trial group from December 15 to 30. Its members will suggest improvements on the accuracy, bias, safety and usefulness of the service's answers and identify new ways to use it. Some tasks still finish on outside platforms, and the operators are expected to add capabilities as the trial feeds back."
         }
       ]
+    },
+    /* ---- published 2026-12-14T10:15:20Z ---- */
+    {
+      "slug": "nsa-delayed-openai-anthropic-encryption-warnings-cryptographers-open-letter",
+      "title": "NSA coordination delayed OpenAI and Anthropic encryption warnings by about six weeks, Axios reports",
+      "dek": "Government review held back industry briefings on AI-found weaknesses in encryption, Axios reports, as 200+ cryptographers urge the labs to lift research limits.",
+      "category": "ai-policy",
+      "subcat": "Security",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-14T10:15:20Z",
+      "readMins": 3,
+      "tags": [
+        "NSA",
+        "OpenAI",
+        "Anthropic",
+        "Encryption",
+        "Elliptic curve cryptography",
+        "Cryptography",
+        "AI security"
+      ],
+      "imageUrl": "assets/img/news/nsa-delayed-openai-anthropic-encryption-warnings-cryptographers-open-letter.jpg",
+      "imageAlt": "Aerial view of the NSA headquarters building at Fort Meade, Maryland",
+      "imageCaption": "File photo: National Security Agency headquarters at Fort Meade, Maryland.",
+      "imageCredit": "National Security Agency via Wikimedia Commons (Public domain)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Axios on X: NSA coordination delayed OpenAI and Anthropic's encryption warnings",
+          "url": "https://x.com/axios/status/2132418200323117105"
+        },
+        {
+          "name": "Axios: Cryptographers blast OpenAI, Anthropic over NSA encryption secrecy",
+          "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic"
+        },
+        {
+          "name": "A Statement from Cryptography Researchers (open letter)",
+          "url": "https://cryptography-letter.ai/"
+        },
+        {
+          "name": "The Star: How an encryption breakthrough by AI ignited a race to protect the Internet",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/how-an-encryption-breakthrough-by-ai-ignited-a-race-to-protect-the-internet"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "U.S. government involvement in OpenAI's and Anthropic's discoveries about weaknesses in encryption delayed the companies' ability to brief the wider industry by roughly six weeks, Axios reported on Monday, citing a person familiar with the discussions."
+        },
+        {
+          "type": "p",
+          "text": "The report lands as more than 200 cryptography and security researchers have signed an open letter, dated December 11, calling on the two AI labs to ease new restrictions on using their models to study weaknesses in encryption."
+        },
+        {
+          "type": "h2",
+          "text": "What the timeline shows"
+        },
+        {
+          "type": "p",
+          "text": "According to Axios, some outside experts did not begin learning about the labs' findings until November 23, the Monday before Thanksgiving. Representatives of several of the largest U.S. technology companies were then briefed on the encryption threats at a December 2 meeting at Anthropic's headquarters, the person said."
+        },
+        {
+          "type": "p",
+          "text": "The government took time to understand the discoveries before acting, Axios reported, but some worry the delay ate into the narrow window businesses have to prepare in case foreign adversaries independently find the same weaknesses. Anthropic CEO Dario Amodei said in a 60 Minutes interview on Sunday that Chinese labs were about six months behind, according to Axios."
+        },
+        {
+          "type": "p",
+          "text": "The NSA says its collaboration with AI companies is meant to protect American technological advances, not hinder them. In a statement shared with Axios, NSA Director Gen. Joshua Rudd said foreign intelligence services are actively targeting the companies' models, research and employees. OpenAI and Anthropic did not respond to Axios' request for comment, though both have said they consult closely with U.S. officials on what to disclose and when."
+        },
+        {
+          "type": "h2",
+          "text": "Background: an AI-found attack on elliptic curves"
+        },
+        {
+          "type": "p",
+          "text": "As reported by The Star on December 12, the concern began in October, when an unreleased Anthropic model devised a way to attack elliptic curve cryptography (ECC), a standard used in some banking transactions and communications platforms. OpenAI later produced similar results, and both labs alerted the government. The NSA asked the labs to restrict further work to a small team coordinating closely with the agency, and on December 2 it warned that AI labs had disclosed findings posing \"a significant threat to cryptographic systems,\" urging a swift move to newer technology."
+        },
+        {
+          "type": "h2",
+          "text": "Researchers push back"
+        },
+        {
+          "type": "p",
+          "text": "The open letter, whose signatories include Stanford's Dan Boneh, Harvard's Cynthia Dwork and Radboud University's Joan Daemen, asks the labs to give the cryptography community access to state-of-the-art models under narrow safeguards."
+        },
+        {
+          "type": "quote",
+          "text": "Because adversaries can use other models to look for the same vulnerabilities, restrictions that impede defenders can give attackers an advantage.",
+          "cite": "A Statement from Cryptography Researchers, December 11, 2026"
+        },
+        {
+          "type": "p",
+          "text": "Christopher Soghoian, a former privacy and security adviser to Sen. Ron Wyden, told Axios that the lack of actionable information has made it hard for businesses to assess the threat. \"The secrecy and the panic and the speculation is what made this worldwide news, not the actual findings,\" he said. Nicky Mouha, founder of KeyCryptic, placed the burden on the labs rather than the NSA: \"The real responsibility here is on OpenAI and Anthropic to make their results public, but unfortunately, they don't want to do that.\""
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "Washington is pressing businesses to upgrade their encryption. According to Axios, the NSA has held classified briefings with tech and cybersecurity firms, OpenAI and Anthropic have briefed House lawmakers, and some banks agreed to an accelerated four-month timeline to complete encryption upgrades. Neither lab has said whether it will change its cryptanalysis restrictions in response to the letter."
+        }
+      ]
     }
   ];
 })();
