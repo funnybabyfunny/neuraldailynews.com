@@ -8205,6 +8205,111 @@
           "text": "Despite the ratings, the shares traded lower before the US market opened, TipRanks reported, as investors looked ahead to a lockup expiry on 15 December that will make up to 303 million shares eligible for sale. Anthropic is also due to join the Nasdaq-100 index on 21 December."
         }
       ]
+    },
+    /* ---- published 2026-12-14T13:27:43Z ---- */
+    {
+      "slug": "deepseek-v4-1-flash-1214-release-computer-use-open-weights",
+      "title": "DeepSeek releases V4.1-Flash-1214 with stronger computer use and agents, open weights on Hugging Face",
+      "dek": "DeepSeek's V4.1-Flash-1214 update is live on its web, app and API at unchanged prices, with better computer use, parallel tool calls and open weights.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "HANGZHOU",
+      "dateISO": "2026-12-14T13:27:43Z",
+      "readMins": 2,
+      "tags": [
+        "DeepSeek",
+        "DeepSeek-V4.1-Flash",
+        "open-weight models",
+        "Hugging Face",
+        "computer use",
+        "AI agents",
+        "OpenRouter"
+      ],
+      "imageUrl": "assets/img/news/deepseek-v4-1-flash-1214-release-computer-use-open-weights.jpg",
+      "imageAlt": "DeepSeek chart comparing V4.1-Flash-1214 benchmark results",
+      "imageCaption": "Benchmark chart released by DeepSeek with the V4.1-Flash-1214 announcement.",
+      "imageCredit": "Chart: DeepSeek via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "DeepSeek on X: DeepSeek-V4.1-Flash-1214 announcement",
+          "url": "https://x.com/deepseek_ai/status/2132452693746864478"
+        },
+        {
+          "name": "DeepSeek on X: open weights on Hugging Face and ModelScope",
+          "url": "https://x.com/deepseek_ai/status/2132452707676094917"
+        },
+        {
+          "name": "DeepSeek on X: self-improvement benchmarks",
+          "url": "https://x.com/deepseek_ai/status/2132452704144458070"
+        },
+        {
+          "name": "OpenRouter on X: V4.1 Flash live",
+          "url": "https://x.com/OpenRouter/status/2132457802182578306"
+        },
+        {
+          "name": "DeepSeek API Docs: Change Log, 14 December 2026",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        {
+          "name": "DeepSeek: Introducing DeepSeek-V4.1-Flash (September 2026)",
+          "url": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Chinese AI lab DeepSeek released DeepSeek-V4.1-Flash-1214 on Monday, 14 December, an update to its V4.1-Flash model that the company says brings stronger agentic abilities and faster task completion. In a thread on X, DeepSeek said the model is now live across its web service, app and API, and that API calls remain unchanged."
+        },
+        {
+          "type": "p",
+          "text": "The weights are open. DeepSeek said the model is available on Hugging Face and ModelScope, adding \"Open source, as always.\" Within about 20 minutes of the announcement, the model router OpenRouter said in a post on X that the new V4.1 Flash was live on its platform."
+        },
+        {
+          "type": "h2",
+          "text": "Benchmarks and pricing"
+        },
+        {
+          "type": "p",
+          "text": "According to DeepSeek's API changelog, the update was jointly trained on NVIDIA and Huawei Ascend 950DT hardware. Developers keep using the existing deepseek-flash model name, and pricing is unchanged."
+        },
+        {
+          "type": "p",
+          "text": "Compared with the previous release, V4.1-Flash-1017, DeepSeek reports scores of 61.1 on Terminal Bench 4.1, 46.5 on Terminal Bench Science 0.1, 13.1 on SWE-sweep, 83.3 on OSWorld V2.1 and 65.7 on THU-ResearchMath. The company notes that its coding-agent scores were measured using the Claude Code framework, and that THU-ResearchMath is a private set of 65 research-level maths problems from Tsinghua University. These are the company's own figures and have not yet been independently reproduced."
+        },
+        {
+          "type": "p",
+          "text": "DeepSeek said total output length is similar to the previous version, but the model now uses parallel tool calls to cut the number of waits for tool results, which shortens end-to-end task time."
+        },
+        {
+          "type": "h2",
+          "text": "Computer use and self-improvement"
+        },
+        {
+          "type": "p",
+          "text": "The headline feature is long-horizon computer use. With an agent harness, the required permissions and clear instructions, the model can operate a computer in the background, read what is on screen and carry out a sequence of actions, according to the changelog. DeepSeek lists support in frameworks including its own DeepSeek Harness, Codex, Claude Code and OpenCode."
+        },
+        {
+          "type": "p",
+          "text": "The company also said the update is better at building complete projects from little prompting, including 3D modelling and reconstructing dynamic scenes from video. In a post framed as \"building towards recursive self-improvement\", DeepSeek said the model is stronger at skills needed for its own training, such as kernel development and framework design, and that it built two internal benchmarks to measure them."
+        },
+        {
+          "type": "h2",
+          "text": "Context"
+        },
+        {
+          "type": "p",
+          "text": "V4.1-Flash first launched in September as the smallest model in DeepSeek's new architecture family. The company described it then as a 552-billion-parameter mixture-of-experts model that uses 8 billion active parameters for input and 16 billion for output, with a much smaller KV cache than the previous generation. At that time DeepSeek began routing V4-Pro requests to V4.1-Flash, saying the cheaper model outperformed it, until a V4.1-Pro launches."
+        },
+        {
+          "type": "p",
+          "text": "DeepSeek has not given a date for V4.1-Pro. For now, developers on the deepseek-flash endpoint are moved to the 1214 build automatically."
+        }
+      ]
     }
   ];
 })();
