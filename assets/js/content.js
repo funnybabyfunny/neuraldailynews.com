@@ -8112,6 +8112,99 @@
           "text": "The next milestones are a supply agreement with Nvidia and the U.S. export licence, both needed before the first phase can be equipped."
         }
       ]
+    },
+    /* ---- published 2026-12-14T12:24:48Z ---- */
+    {
+      "slug": "anthropic-stock-analyst-buy-ratings-ipo-quiet-period-morgan-stanley-goldman",
+      "title": "Anthropic stock gets wave of buy ratings as IPO quiet period ends; Morgan Stanley sets $175 target",
+      "dek": "Morgan Stanley, Goldman Sachs, Deutsche Bank and others started coverage of Anthropic (ANT) with buy ratings and targets of $148 to $175.",
+      "category": "ai-business",
+      "subcat": "Markets",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "NEW YORK",
+      "dateISO": "2026-12-14T12:24:48Z",
+      "readMins": 2,
+      "tags": [
+        "Anthropic",
+        "ANT stock",
+        "Morgan Stanley",
+        "Goldman Sachs",
+        "Deutsche Bank",
+        "IPO",
+        "Claude"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Walter Bloomberg on X: Deutsche Bank initiates Anthropic at Buy, $170 target",
+          "url": "https://x.com/DeItaone/status/2132448279065485636"
+        },
+        {
+          "name": "Walter Bloomberg on X: StoneX initiates Anthropic at Buy, $150 target",
+          "url": "https://x.com/DeItaone/status/2132449289376788930"
+        },
+        {
+          "name": "Investing.com: Wall Street goes all-in on Anthropic as IPO quiet period ends",
+          "url": "https://www.investing.com/news/stock-market-news/wall-street-goes-allin-on-anthropic-as-ipo-quiet-period-ends-5084885"
+        },
+        {
+          "name": "TipRanks: Buy Anthropic stock, say Goldman Sachs and Morgan Stanley",
+          "url": "https://www.tipranks.com/news/buy-anthropic-stock-ant-say-goldman-sachs-and-morgan-stanley-heres-why-they-are-bullish"
+        },
+        {
+          "name": "Crypto Briefing: Deutsche Bank starts Anthropic coverage with buy rating and $170 target",
+          "url": "https://cryptobriefing.com/deutsche-bank-anthropic-buy-rating-170-target/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Wall Street analysts issued a wave of bullish ratings on Anthropic on Monday, 14 December, as the post-IPO quiet period for the banks that underwrote the Claude maker's November listing expired, allowing them to publish research on the stock for the first time."
+        },
+        {
+          "type": "p",
+          "text": "Investing.com counted 22 buy ratings and no sell recommendations by Monday morning. Morgan Stanley named Anthropic (ticker ANT) its top pick with an Overweight rating and a $175 price target, while Goldman Sachs started at Buy with a $164 target, according to Investing.com and TipRanks. Morgan Stanley and Goldman Sachs led the IPO."
+        },
+        {
+          "type": "h2",
+          "text": "Price targets from $148 to $175"
+        },
+        {
+          "type": "p",
+          "text": "Investing.com reported that TD Cowen matched Morgan Stanley's $175 target, UBS started at Buy with $160, RBC Capital Markets at Outperform with $154, and Barclays at Overweight with the lowest target in that group, $148. Deutsche Bank initiated at Buy with a $170 target, and StoneX began coverage at Buy with a $150 target, describing the company as a generational investment opportunity, according to posts on X by the market news account Walter Bloomberg."
+        },
+        {
+          "type": "p",
+          "text": "Crypto Briefing, citing the Deutsche Bank note, reported that the bank projects Anthropic's revenue rising from $52 billion in fiscal 2026 to as much as $273 billion by fiscal 2028, with near-term strength in its code and cyber segments. The bank also flagged risks including competition among model makers and free cash flow that it expects to remain negative until 2028."
+        },
+        {
+          "type": "h2",
+          "text": "What the analysts are betting on"
+        },
+        {
+          "type": "p",
+          "text": "In its initiation note, quoted by Investing.com, Morgan Stanley wrote that Anthropic \"will have the largest pool of compute among peers dedicated specifically to developing advanced models and applications for enterprises.\" TipRanks reported that Morgan Stanley analyst Brian Nowak expects Anthropic's data centre footprint to reach nearly 23 gigawatts by 2028."
+        },
+        {
+          "type": "p",
+          "text": "Goldman Sachs analyst Eric Sheridan pointed to an observable addressable market of $17 trillion in enterprise IT budgets and corporate expense bases, with more than $40 trillion of knowledge work as a longer-term opportunity, TipRanks reported. Barclays called the company a leading large language model provider but cited slower enterprise adoption, data centre capacity delays and intensifying competition as risks to profitability, according to Investing.com."
+        },
+        {
+          "type": "h2",
+          "text": "Stock context and what comes next"
+        },
+        {
+          "type": "p",
+          "text": "Anthropic priced its IPO at $83 per share in November in a listing that raised $119.5 billion, one of the largest US IPOs on record, Investing.com reported. The stock was trading more than 46% above its IPO price ahead of Monday's notes."
+        },
+        {
+          "type": "p",
+          "text": "Despite the ratings, the shares traded lower before the US market opened, TipRanks reported, as investors looked ahead to a lockup expiry on 15 December that will make up to 303 million shares eligible for sale. Anthropic is also due to join the Nasdaq-100 index on 21 December."
+        }
+      ]
     }
   ];
 })();
