@@ -7543,6 +7543,91 @@
           "text": "The Senate Banking Committee hearing with Lutnick on Thursday is the next test of how Congress views the administration's export enforcement. Greer also said Trump is expected to sign a trade deal with Vietnam at the G20 summit, while deals with Canada and Mexico are unlikely to be concluded there."
         }
       ]
+    },
+    /* ---- published 2026-12-14T00:13:53Z ---- */
+    {
+      "slug": "dario-amodei-60-minutes-ai-extinction-risk-much-lower-than-10-percent",
+      "title": "Anthropic CEO Dario Amodei says AI extinction risk is 'much lower' than 10% in 60 Minutes interview",
+      "dek": "On 60 Minutes, Anthropic's Dario Amodei rejected a 10% AI extinction estimate from his own researcher and called for a regulatory 'speed limit' on AI.",
+      "category": "ai-policy",
+      "subcat": "AI safety",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-14T00:13:53Z",
+      "readMins": 2,
+      "tags": [
+        "Dario Amodei",
+        "Anthropic",
+        "60 Minutes",
+        "AI safety",
+        "AI regulation",
+        "Evan Hubinger",
+        "CBS News"
+      ],
+      "imageUrl": "assets/img/news/dario-amodei-60-minutes-ai-extinction-risk-much-lower-than-10-percent.jpg",
+      "imageAlt": "Anthropic CEO Dario Amodei speaking on stage",
+      "imageCaption": "File photo: Dario Amodei at TechCrunch Disrupt in 2023.",
+      "imageCredit": "TechCrunch via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "CBS News on X: Dario Amodei says future AI models should have \"very close to a 0% chance\" of wiping out humanity",
+          "url": "https://x.com/CBSNews/status/2132267093022183776"
+        },
+        {
+          "name": "CBS News: Anthropic CEO Dario Amodei says AI extinction risk is \"much lower\" than 10%",
+          "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic chief executive Dario Amodei said the risk of artificial intelligence wiping out humanity is \"much lower\" than 10%, in an interview with CBS's 60 Minutes aired on Sunday, distancing himself from an estimate made earlier this year by one of the company's own researchers."
+        },
+        {
+          "type": "h2",
+          "text": "What Amodei said"
+        },
+        {
+          "type": "p",
+          "text": "Speaking to correspondent Ross Douthat at Anthropic's San Francisco headquarters, Amodei said: \"My view is the chance is much lower than that. And, two, I don't think probabilities are the right way to think about this,\" according to CBS News."
+        },
+        {
+          "type": "p",
+          "text": "He framed the question as a matter of decisions rather than odds. \"There's a series of decisions that we have to make, that the rest of the industry has to make,\" he said. \"And our job is to make sure at each step that we take we believe that step has very close to a zero percent chance of causing any catastrophe like that.\""
+        },
+        {
+          "type": "h2",
+          "text": "The 10% figure"
+        },
+        {
+          "type": "p",
+          "text": "The 10% benchmark came from Evan Hubinger, who leads Anthropic's alignment science team. In September he said he believed there was a greater than 10% chance that AI \"could kill all humans\" within the next decade, CBS News reported, a remark that drew wide attention to the views held inside one of the leading frontier labs."
+        },
+        {
+          "type": "h2",
+          "text": "A call for a 'speed limit'"
+        },
+        {
+          "type": "p",
+          "text": "Amodei also used the interview to argue for regulation, while acknowledging that not everyone in the AI industry supports stricter oversight. \"We need a speed limit on it, so that humans can see what's happening. We don't want AI to go by so fast it seems like an incomprehensible blur to humans,\" he said. \"We want it going at human speed where we can track it and understand it.\""
+        },
+        {
+          "type": "p",
+          "text": "The comments come at a high-profile moment for the company. CBS News noted that Anthropic last month staged the largest initial stock offering in history, and that it has at times slowed the development of some models for safety reasons."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Public statements by frontier-lab leaders on catastrophic risk are closely watched by policymakers weighing AI rules. Amodei's remarks pair a lower personal risk estimate with an explicit endorsement of regulation that would slow the pace of development, a position that sets him apart from industry voices opposed to new oversight. CBS News posted a clip of the exchange on X ahead of the broadcast."
+        }
+      ]
     }
   ];
 })();
