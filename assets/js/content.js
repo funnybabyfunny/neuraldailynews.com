@@ -7822,6 +7822,96 @@
           "text": "Other words on Merriam-Webster's 2026 list included \"trillionaire\", \"odyssey\" and \"rebuke\", reflecting lookup spikes tied to the year's news and culture."
         }
       ]
+    },
+    /* ---- published 2026-12-14T07:31:54Z ---- */
+    {
+      "slug": "south-korea-ai-for-everyone-moduai-free-national-ai-service-launch",
+      "title": "South Korea launches free national AI service 'AI for Everyone' with SK Telecom, KT and Kakao",
+      "dek": "South Korea's government-backed AI for Everyone, nicknamed Modu-ai, opens free to all citizens on December 15, built on Korean AI models from SK Telecom, KT and Kakao.",
+      "category": "ai-policy",
+      "subcat": "Policy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SEOUL",
+      "dateISO": "2026-12-14T07:31:54Z",
+      "readMins": 3,
+      "tags": [
+        "South Korea",
+        "AI for Everyone",
+        "Modu-ai",
+        "SK Telecom",
+        "KT",
+        "Kakao",
+        "Sovereign AI",
+        "Ministry of Science and ICT"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: South Korea's free government AI service launches December 15",
+          "url": "https://x.com/Reuters/status/2132363739873571268"
+        },
+        {
+          "name": "News1: 'AI for Everyone' to debut tomorrow",
+          "url": "https://www.news1.kr/en/industry/1000021709"
+        },
+        {
+          "name": "Aju Press: Korea's AI for All goes live",
+          "url": "https://www.ajupress.com/view/20261214141832012"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "South Korea's government-backed national AI service, AI for Everyone, goes live at 10 a.m. Korea time on Tuesday, December 15, offering a general-purpose AI chatbot free to all citizens without usage limits, according to the Ministry of Science and ICT. The ministry unveiled the service at an event in Seoul's Gwangjin District on Monday alongside the three operators, SK Telecom, KT and Kakao, News1 reported."
+        },
+        {
+          "type": "p",
+          "text": "The project is built on independent, Korean-developed AI models. Consortia led by the three companies will offer general-purpose chatbots, public-sector AI agents and specialized agents, with computing power funded by the government, according to reports by News1 and Aju Press."
+        },
+        {
+          "type": "h2",
+          "text": "Three services, three ways in"
+        },
+        {
+          "type": "p",
+          "text": "SK Telecom's A.dot All is an agent that users reach by phone call or text message, with no app or sign-up. It handles everyday tasks that the user approves, such as placing calls on the user's behalf, issuing public certificates and booking KTX rail tickets, and it requires user approval and identity verification before acting. Aju Press reported that SK Telecom said calls and texts mainly handle simple chatbot functions for now."
+        },
+        {
+          "type": "p",
+          "text": "KT's Ieum Cube connects users to specialized agents in seven areas of daily life, including real estate, finance, education, welfare and public administration, through phone, TV and mobile apps. Aju Press reported that it can solve photographed math and science problems and search property listings from Zigbang."
+        },
+        {
+          "type": "p",
+          "text": "Kakao's Toktok Doctor runs inside KakaoTalk without a separate download. It supports KTX searches and reservations, Korean-language document editing, certificate issuance and public facility bookings, and it proactively pushes information about benefits users might miss."
+        },
+        {
+          "type": "p",
+          "text": "Unlike private agents that sign in to websites on a user's behalf, the national service connects to partner systems such as KORAIL, Zigbang and Musinsa through official agreements, Aju Press reported."
+        },
+        {
+          "type": "h2",
+          "text": "A bet on sovereign AI"
+        },
+        {
+          "type": "p",
+          "text": "The government framed the launch as a step toward an independent AI ecosystem as the race between the United States and China accelerates. More than 300 people attended Monday's unveiling, including Deputy Prime Minister and Science Minister Bae Kyung-hoon and the chief executives of the three operators, according to News1."
+        },
+        {
+          "type": "p",
+          "text": "Bae gave the service an affectionate short name, Modu-ai, and asked citizens to help develop it. \"The more people use AI, the smarter it becomes,\" he said, according to News1's translation. President Lee Jae-myung had promoted the launch on X on December 12, urging the public to raise together an AI \"that does not depend on other countries,\" News1 reported."
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "The ministry will run an AI for Everyone public trial group from December 15 to 30. Its members will suggest improvements on the accuracy, bias, safety and usefulness of the service's answers and identify new ways to use it. Some tasks still finish on outside platforms, and the operators are expected to add capabilities as the trial feeds back."
+        }
+      ]
     }
   ];
 })();
