@@ -8496,6 +8496,95 @@
           "text": "OpenAI president Greg Brockman wrote on X that Skydive \"feels like a human-first way of working with technology\" and was \"one of the most delightful AI moments\" for early testers. The launch puts OpenAI in more direct competition with computer-control features from Anthropic, Google, Microsoft and Perplexity, which The Verge noted have shipped similar tools over the past few years."
         }
       ]
+    },
+    /* ---- published 2026-12-15T00:14:19Z ---- */
+    {
+      "slug": "openai-not-pursuing-full-recursive-self-improvement-rsi-team-research",
+      "title": "OpenAI says it won't pursue full recursive self-improvement, renames RSI team Research Intelligence",
+      "dek": "OpenAI says AI-driven research must stay under human direction, renames its RSI team, and wants benchmarks of human understanding to decide when to slow down.",
+      "category": "ai-policy",
+      "subcat": "Alignment",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-15T00:14:19Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "Recursive self-improvement",
+        "AI safety",
+        "Superintelligence",
+        "Kai Chen",
+        "Interpretability",
+        "Research Intelligence"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "OpenAI on X: sharing its thinking on the limits human understanding should place on AI capabilities",
+          "url": "https://x.com/OpenAI/status/2132612939320553826"
+        },
+        {
+          "name": "OpenAI: Preserving human understanding in the age of superintelligence",
+          "url": "https://openai.com/index/preserving-human-understanding/"
+        },
+        {
+          "name": "Jurelist: OpenAI says it is not pursuing full recursive self-improvement",
+          "url": "https://jurelist.com/news/openai-says-it-is-not-pursuing-full-recursive-self-improvement-a5bc3940"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI said on December 14 that it is not pursuing full recursive self-improvement, the scenario in which AI systems design, train and deploy their own successors with no humans reviewing the research or deciding which results to scale. The statement came in a post titled \"Preserving human understanding in the age of superintelligence,\" credited to Kai Chen, the company's head of alignment, and announced in a post on X from the official OpenAI account."
+        },
+        {
+          "type": "p",
+          "text": "As part of the clarification, OpenAI said it is renaming the internal team it had called \"RSI\". In a footnote, the company said the name had created confusion about whether it intended AI systems to build their successors without human direction or oversight, and that the team will now be called Research Intelligence."
+        },
+        {
+          "type": "h2",
+          "text": "What OpenAI is committing to"
+        },
+        {
+          "type": "p",
+          "text": "The company drew a line between full recursive self-improvement, which it defines as a closed loop with no human assessment, and automating experiments or synthetic-data generation inside limits that people set and review. The latter, OpenAI said, does not by itself count as full RSI, though it can still create significant risks and require pacing."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI said it still wants to train models that can run large-scale experiments and propose new approaches to AI development. But before a method is folded into large-scale training, a human research owner should present the experimental evidence and answer questions from researchers with relevant expertise. Decisions to train or deploy the resulting systems must be backed by safety cases that humans critically review."
+        },
+        {
+          "type": "p",
+          "text": "Under its current process, owners of a workload sign an attestation stating that they understand which jobs a safety case covers and the protections it mandates, and that jobs run under it in good faith will not cause safety incidents, including sandbox escape. If an incident occurs, those owners are responsible for investigating and fixing gaps in the case."
+        },
+        {
+          "type": "h2",
+          "text": "Measuring human understanding"
+        },
+        {
+          "type": "p",
+          "text": "The post sets out research priorities aimed at keeping model work legible: training under weaker supervision so that less capable AIs or humans can evaluate outputs, judging models on whether their explanations actually help people reason, keeping multi-agent and test-time compute scaling inspectable, interpretability and monitoring of model internals, and better tools for reviewing model-proposed code and training configurations. OpenAI acknowledged that its own researchers are already struggling with verbose model writing that makes work harder to evaluate."
+        },
+        {
+          "type": "p",
+          "text": "The company called for industry benchmarks that measure the gap between what AI systems can produce and what humans can understand or verify, and said those measurements should inform when development must slow or pause. It conceded that turning them into concrete limits remains an open question, and said it is developing quantitative metrics of researchers' understanding and control of AI-assisted research."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Recursive self-improvement is one of the most debated ideas in AI safety, because a lab that let models iterate on themselves could see capabilities grow faster than people can check them. OpenAI said pacing should be handled in lockstep across the industry and that it will work toward shared rules with other developers."
+        },
+        {
+          "type": "p",
+          "text": "The post closes by repeating an earlier pledge: OpenAI said it would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future, and called this a commitment every frontier lab should be willing to make. The company did not give a timeline for the benchmarks or say which other developers it is talking to."
+        }
+      ]
     }
   ];
 })();
