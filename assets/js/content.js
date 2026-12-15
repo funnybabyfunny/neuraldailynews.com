@@ -8861,6 +8861,87 @@
           "text": "It is not yet clear whether the G20 will adopt shared language on AI risk in its final communique. The UK's 10-year plan on Thursday should show how far London will go on binding rules, independent model evaluation and mandatory incident reporting."
         }
       ]
+    },
+    /* ---- published 2026-12-15T10:19:28Z ---- */
+    {
+      "slug": "nvidia-amazon-364-day-payment-terms-ai-chips-meta-90-days-ft",
+      "title": "Nvidia gives Amazon up to a year to pay for AI chips, Meta 90 days, FT reports",
+      "dek": "Nvidia agreed to let Amazon pay for tens of billions of dollars of GPUs within 364 days, and Meta within 90, the Financial Times reported.",
+      "category": "ai-business",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-15T10:19:28Z",
+      "readMins": 2,
+      "tags": [
+        "Nvidia",
+        "Amazon",
+        "Meta",
+        "AI chips",
+        "GPUs",
+        "Financial Times",
+        "AI capex"
+      ],
+      "imageUrl": "assets/img/news/nvidia-amazon-364-day-payment-terms-ai-chips-meta-90-days-ft.jpg",
+      "imageAlt": "Nvidia headquarters building in Santa Clara",
+      "imageCaption": "File photo: Nvidia headquarters in Santa Clara, California.",
+      "imageCredit": "Coolcaesar via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
+          "url": "https://x.com/Reuters/status/2132773957975625962"
+        },
+        {
+          "name": "Reuters via Investing.com: Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports-5086412"
+        },
+        {
+          "name": "Investing.com: Nvidia offers Amazon one-year payment window for AI chips",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-offers-amazon-oneyear-payment-window-for-ai-chips-ft-reports-5086436"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Nvidia has given Amazon up to a year to pay for tens of billions of dollars' worth of AI chips, the Financial Times reported on Tuesday, citing several people familiar with the deal. Reuters, which carried the report, said it could not immediately verify it."
+        },
+        {
+          "type": "p",
+          "text": "According to the FT, Nvidia signed a contract with Amazon earlier this year that gives it 364 days to pay for deliveries of Nvidia's most advanced graphics processing units. In a separate agreement, Meta got 90 days to pay, the newspaper reported. Nvidia, Amazon and Meta did not immediately respond to requests for comment outside regular business hours, Reuters said."
+        },
+        {
+          "type": "h2",
+          "text": "Longer than Nvidia's usual terms"
+        },
+        {
+          "type": "p",
+          "text": "The reported terms are much longer than Nvidia's standard arrangements. Its quarterly filings say customers generally pay shortly after delivery. Since July, however, those filings have also said that Nvidia has offered, and may offer again, some investment-grade customers between 90 days and a year to pay, to help them finance large data-centre builds."
+        },
+        {
+          "type": "p",
+          "text": "The FT said the contracts still let Nvidia book the sales as revenue for calendar 2026. It added that Nvidia's accounts receivable more than doubled between the end of January and the end of October, and that its days sales outstanding, the average time it takes to collect payment after a sale, rose to 64 days from 51."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The report lands as investors look harder at how the largest technology companies will pay for their AI build-outs. Microsoft, Alphabet, Amazon, Meta and Oracle are expected to spend more combined on capital expenditure than they generate in free cash flow by 2027, according to a Reuters analysis of LSEG consensus estimates. From 2025 to 2027, their capital spending is expected to rise by about $534 billion, against a gain of roughly $340 billion in operating cash flow."
+        },
+        {
+          "type": "p",
+          "text": "Extended payment windows let Nvidia keep demand high for its most expensive chips while easing the cash burden on its biggest buyers, Investing.com noted in its summary of the FT report. Amazon and Meta are also developing their own AI chips and looking at other suppliers to reduce their reliance on Nvidia."
+        },
+        {
+          "type": "p",
+          "text": "Vendor financing of this kind has drawn attention across the AI supply chain this year, as chipmakers, cloud providers and model developers sign ever-larger multi-year deals. Neither Nvidia nor Amazon has publicly confirmed the terms. Analysts and investors are likely to watch Nvidia's next quarterly filing for further detail on receivables and customer payment terms."
+        }
+      ]
     }
   ];
 })();
