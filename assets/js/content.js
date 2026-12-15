@@ -8585,6 +8585,104 @@
           "text": "The post closes by repeating an earlier pledge: OpenAI said it would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future, and called this a commitment every frontier lab should be willing to make. The company did not give a timeline for the benchmarks or say which other developers it is talking to."
         }
       ]
+    },
+    /* ---- published 2026-12-15T02:25:34Z ---- */
+    {
+      "slug": "oracle-resold-microsoft-gpu-cluster-12-percent-premium-earnings-fully-funded",
+      "title": "Oracle says it resold Microsoft's abandoned GPU cluster at 12% premium, claims AI build-out fully funded",
+      "dek": "Oracle confirmed Microsoft ended a big GPU contract, said a new customer took the cluster within hours, and posted $22.1B revenue.",
+      "category": "ai-business",
+      "subcat": "Cloud",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "AUSTIN",
+      "dateISO": "2026-12-15T02:25:34Z",
+      "readMins": 3,
+      "tags": [
+        "Oracle",
+        "Microsoft",
+        "GPU",
+        "Clay Magouyrk",
+        "OpenAI",
+        "AI data centers",
+        "Earnings"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "TechCrunch: Oracle said it immediately sold Microsoft's abandoned GPUs",
+          "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+        },
+        {
+          "name": "TechCrunch: Oracle says it's 'fully funded' through 2030 for its AI build-out",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+        },
+        {
+          "name": "TechCrunch on X: Oracle confirms Microsoft wound down cloud contract",
+          "url": "https://x.com/TechCrunch/status/2132644079469027566"
+        },
+        {
+          "name": "TechCrunch on X: Oracle remaining performance obligations",
+          "url": "https://x.com/TechCrunch/status/2132639040654487954"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Oracle said on Monday that Microsoft had wound down a large contract for GPU capacity on Oracle's cloud, but that the database and cloud company resold the cluster at a higher price within hours of getting it back, according to remarks on its fiscal second-quarter earnings call reported by TechCrunch."
+        },
+        {
+          "type": "p",
+          "text": "The disclosure confirmed a Bloomberg report from November that Microsoft was winding down the deal to rent AI cloud capacity from Oracle."
+        },
+        {
+          "type": "h2",
+          "text": "A cluster resold at a 12% premium"
+        },
+        {
+          "type": "p",
+          "text": "Oracle co-CEO Clay Magouyrk told analysts that Microsoft had contracted three years ago for what was then the largest cluster of GPUs, to support Bing, and had informed Oracle months ago that it would not renew."
+        },
+        {
+          "type": "quote",
+          "text": "Before the GPUs were even returned, we resold the cluster at a 12% premium to what Microsoft was paying us. The cluster was returned, securely re-provisioned, and in a new customer's hands in 6.5 hours.",
+          "cite": "Clay Magouyrk, Oracle co-CEO, on the company's earnings call"
+        },
+        {
+          "type": "p",
+          "text": "Oracle did not name the new customer. Magouyrk used the example to argue to Wall Street analysts that demand for GPU capacity is strong enough that Oracle's data-centre investments would pay off even if a major customer walked away."
+        },
+        {
+          "type": "h2",
+          "text": "Earnings and the 'fully funded' pledge"
+        },
+        {
+          "type": "p",
+          "text": "Oracle reported revenue of $22.1 billion for the second quarter of its fiscal 2027, up 38% and ahead of Wall Street expectations of $21.3 billion, TechCrunch reported. Net income was just under $5 billion, down 19% from a year earlier, when results included a one-time $2.7 billion pre-tax gain from the sale of its stake in chipmaker Ampere."
+        },
+        {
+          "type": "p",
+          "text": "The company said it is \"fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt\", and announced that its gigawatt-scale AI data centre campus in Abilene, Texas, had been completed ahead of schedule."
+        },
+        {
+          "type": "p",
+          "text": "Remaining performance obligations, the contracted cloud revenue Oracle has yet to recognise, stood at $638 billion, up $115 billion from a year earlier but below the roughly $689 billion some analysts had expected. Oracle said it signed another $42 billion in customer contracts during the quarter, including deals with Google and Meta."
+        },
+        {
+          "type": "p",
+          "text": "Oracle said it expects to defer about $110 billion of upfront cash outlays through $40 billion in customer prepayments, $45 billion in customer-provided hardware and $25 billion in vendor financing. Chief financial officer Hilary Maxson said one vendor financing arrangement, a $15.7 billion committed facility, would be disclosed in the company's 10-Q filing; she did not name the vendor. Free cash flow was negative $24.4 billion in the quarter, which Oracle attributed to accelerated data-centre construction. It reaffirmed full-year capital expenditure guidance of $90 billion to $95 billion."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Oracle has become a bellwether for the AI infrastructure build-out after its multi-year capacity deal with OpenAI, and investor concern over OpenAI's ability to pay for its commitments has weighed on the shares. TechCrunch reported that the stock was still trading near its 52-week low after the results. Investors will next look to the 10-Q filing for details of the vendor financing arrangement."
+        }
+      ]
     }
   ];
 })();
