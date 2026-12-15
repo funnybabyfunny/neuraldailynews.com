@@ -9040,6 +9040,99 @@
           "text": "Strider's report also maps a network of companies tied to Alice Huang that it says received billions of dollars in Chinese state funding and helped move advanced Nvidia chips into China, findings that are likely to feed into the ongoing debate in Congress over tightening export enforcement."
         }
       ]
+    },
+    /* ---- published 2026-12-15T12:27:15Z ---- */
+    {
+      "slug": "tesla-assisted-driving-fsd-eu-approval-member-states-vote",
+      "title": "Tesla assisted driving wins EU approval as member states back hands-free system on any road",
+      "dek": "A qualified majority of EU countries approved Tesla's driver-assistance system, the first cleared for hands-free use on any road in the bloc. Rollout awaits Commission publication.",
+      "category": "ai-policy",
+      "subcat": "Regulation",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "BRUSSELS",
+      "dateISO": "2026-12-15T12:27:15Z",
+      "readMins": 2,
+      "tags": [
+        "Tesla",
+        "Full Self-Driving",
+        "Tesla Assisted Driving",
+        "European Union",
+        "European Commission",
+        "ADAS",
+        "Elon Musk"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: EU member states back proposal clearing the way for Tesla's assisted driving",
+          "url": "https://x.com/business/status/2132805400604950677"
+        },
+        {
+          "name": "First Squawk on X: French transport minister says France won technical changes to adapt Tesla technology",
+          "url": "https://x.com/FirstSquawk/status/2132805659968381333"
+        },
+        {
+          "name": "Reuters via Investing.com: Tesla's assisted driving system wins EU-wide approval",
+          "url": "https://www.investing.com/news/stock-market-news/eu-countries-approve-teslaassisted-driving-across-europe-5086909"
+        },
+        {
+          "name": "RTÉ: Tesla's assisted driving system wins EU-wide approval",
+          "url": "https://www.rte.ie/news/business/2026/1215/1602984-teslas-assisted-driving-system-wins-eu-wide-approval/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Tesla's driver-assistance software won the backing of European Union member states on Tuesday, clearing the main regulatory hurdle to rolling out the system across the bloc, Reuters reported. A European Commission spokesperson said a qualified majority of EU countries voted to approve it."
+        },
+        {
+          "type": "p",
+          "text": "The system lets a car steer, accelerate and brake on its own while the driver stays attentive and responsible. According to Reuters, Tesla is the first carmaker to win EU approval for an advanced driver-assistance system that allows hands-free operation on any road. Current rules permit hands-free systems only on highways."
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "\"Rollout will begin once the European Commission publishes approval – the software is ready to go,\" Tesla said in a post on X, as quoted by Reuters."
+        },
+        {
+          "type": "p",
+          "text": "The vote opens the way for the software in the remaining EU countries beyond the roughly dozen where it is already available, including Belgium and Finland, Reuters said. Tesla sells it in Europe as a subscription costing €99 a month and hopes it will attract new buyers and persuade existing owners to upgrade."
+        },
+        {
+          "type": "h2",
+          "text": "A name change and a long road"
+        },
+        {
+          "type": "p",
+          "text": "The software has been available in the United States for years under the \"Full Self-Driving (Supervised)\" label. In October, Tesla renamed it \"Tesla Assisted Driving\" on its European websites after regulators raised concerns that the original name could mislead drivers into thinking the car could drive itself without supervision."
+        },
+        {
+          "type": "p",
+          "text": "Europe proved a tougher market. Countries including France and Sweden raised concerns about speeding and driver safety, according to Reuters. France initially opposed approval, then began testing the system on its roads and said earlier in December that it would back the proposal. Germany's transport minister, Steffen Bilger, said on December 9 that he saw a good chance of agreement within days."
+        },
+        {
+          "type": "p",
+          "text": "French transport minister Philippe Tabarot welcomed Tuesday's decision in a post on X. In a separate statement relayed by market news accounts, he said France had secured several technical changes to adapt the Tesla technology for European roads."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The decision is an early test of how Europe will regulate increasingly capable driver-assistance systems that rely on neural networks to interpret camera input and plan vehicle movements. Regulators have had to weigh potential safety benefits against concerns about how much drivers can be trusted to supervise software that handles most of the driving."
+        },
+        {
+          "type": "p",
+          "text": "For Tesla, the approval comes as the company has only recently begun regaining market share in Europe after steep sales declines, amid competition from Chinese and European rivals and a backlash over chief executive Elon Musk's politics. It also follows the start of a rollout of the assisted-driving system on selected vehicles in China weeks ago. Tesla shares rose about 2% in premarket trading after the vote, Reuters reported."
+        }
+      ]
     }
   ];
 })();
