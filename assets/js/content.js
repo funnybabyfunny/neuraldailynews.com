@@ -8942,6 +8942,104 @@
           "text": "Vendor financing of this kind has drawn attention across the AI supply chain this year, as chipmakers, cloud providers and model developers sign ever-larger multi-year deals. Neither Nvidia nor Amazon has publicly confirmed the terms. Analysts and investors are likely to watch Nvidia's next quarterly filing for further detail on receivables and customer payment terms."
         }
       ]
+    },
+    /* ---- published 2026-12-15T11:25:43Z ---- */
+    {
+      "slug": "china-military-pla-nvidia-chips-304-procurements-strider-report",
+      "title": "China's military sought Nvidia chips in 304 procurements since 2023, Strider records show",
+      "dek": "A Strider Technologies review of Chinese procurement records, shared with CBS News, found 64 PLA-linked requests for export-restricted Nvidia hardware.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-15T11:25:43Z",
+      "readMins": 3,
+      "tags": [
+        "Nvidia",
+        "People's Liberation Army",
+        "Strider Technologies",
+        "Export controls",
+        "A100",
+        "China",
+        "Alice Huang"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "CBS News on X: China's military sought Nvidia chips for over 300 projects since 2023",
+          "url": "https://x.com/CBSNews/status/2132797310757118442"
+        },
+        {
+          "name": "CBS News: As Nvidia chips grew in strength, China's military emerged as an eager buyer, records show",
+          "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/"
+        },
+        {
+          "name": "WireScreen: How the PLA continued procuring Nvidia AI chips after U.S. export controls",
+          "url": "https://wirescreen.ai/research/gpu-procurement-report"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "China's military and affiliated institutions sought Nvidia hardware in 304 separate procurements between June 2023 and September 2026, including 64 requests for chips already under US export restrictions, according to an analysis of Chinese government procurement records by risk intelligence firm Strider Technologies. The report was shared exclusively with CBS News, which published its findings on Tuesday."
+        },
+        {
+          "type": "h2",
+          "text": "What the records show"
+        },
+        {
+          "type": "p",
+          "text": "According to CBS News, the filings show the People's Liberation Army trying to obtain Nvidia chips through third parties for work at an institution that designs nuclear weapons, for a large-scale AI analysis of surveillance camera footage, and for mapping sensitive sea areas near US allies in Asia."
+        },
+        {
+          "type": "p",
+          "text": "One March 2025 tender, CBS reported, asked contractors for an AI system to extract targets such as airfields, ports, wharves and roads from high-resolution satellite imagery around the northern Philippine islands. It specified two A100 80GB GPU cards, a part the US barred from export to China in August 2022. A November 2024 record offered $374,000 for an image-geolocation and target-detection system that called for at least eight Nvidia Tesla A100 cards and eight RTX 4090 cards."
+        },
+        {
+          "type": "p",
+          "text": "The individual records involve small numbers of chips and modest sums. Analysts quoted by CBS said they are probably only a partial view of the military's demand."
+        },
+        {
+          "type": "quote",
+          "text": "When you look across Strider's data, the demand for Nvidia chips is coming from the [Chinese military], and that demand has not let up, despite U.S. export controls.",
+          "cite": "Greg Levesque, CEO and co-founder of Strider, to CBS News"
+        },
+        {
+          "type": "h2",
+          "text": "Links to the Megaspeed smuggling case"
+        },
+        {
+          "type": "p",
+          "text": "Some of the sales described in corporate filings went through Nanjing Jinning Microwave, a company CBS said is controlled by Shuwei \"Sam\" Shao, the business partner of Alice Huang. The Justice Department charged Shao last week with acting as an agent for Megaspeed, the AI infrastructure and chip-dealing firm Alice Huang ran, in an alleged smuggling scheme. Megaspeed has said Shao was never an employee or authorised to act for it, and denies wrongdoing. Nanjing Jinning Microwave did not respond to CBS."
+        },
+        {
+          "type": "p",
+          "text": "According to its own filings cited by CBS, Nanjing Jinning Microwave supplies microwave components used in missiles and radar to the China Academy of Engineering Physics, the country's nuclear weapons design institute."
+        },
+        {
+          "type": "p",
+          "text": "An Nvidia spokesperson told CBS News: \"We oppose use of our products by any adverse military, and support efforts to combat diversion and misuse.\""
+        },
+        {
+          "type": "h2",
+          "text": "Context"
+        },
+        {
+          "type": "p",
+          "text": "The findings add to earlier research on the same pattern. In June, data firm WireScreen published an analysis of more than 3,800 Chinese military and government procurement records that it said showed export-controlled A100, H100, A800 and H800 accelerators continuing to appear in PLA purchasing, often through intermediaries, shell companies and compute-rental providers."
+        },
+        {
+          "type": "p",
+          "text": "The report lands as Nvidia faces heavy scrutiny in Washington over chip diversion to China. At a hearing last week, CBS noted, Senator Jim Banks asked chief executive Jensen Huang about Iranian attacks on US bases linked to a satellite allegedly using AI running on Nvidia chips. Huang replied that he felt \"terrible\" and did not know exactly how it happened."
+        },
+        {
+          "type": "p",
+          "text": "Strider's report also maps a network of companies tied to Alice Huang that it says received billions of dollars in Chinese state funding and helped move advanced Nvidia chips into China, findings that are likely to feed into the ongoing debate in Congress over tightening export enforcement."
+        }
+      ]
     }
   ];
 })();
