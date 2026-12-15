@@ -9325,6 +9325,89 @@
           "text": "Google acknowledged limitations, including very short edits inside dense mixes, fine-grained mixing adjustments, complex time-signature changes and lyric pronunciation in some languages. The launch puts Google in more direct competition with dedicated AI music tools as record labels and artists continue to press for licensing and attribution rules for generated music."
         }
       ]
+    },
+    /* ---- published 2026-12-15T19:47:03Z ---- */
+    {
+      "slug": "claude-science-standalone-app-shutdown-moves-into-claude-december-16",
+      "title": "Anthropic shuts standalone Claude Science app December 16, moves research tool into Claude",
+      "dek": "Claude Science access in the standalone app ends December 16 for Pro, Max, Ultra and Team (January 8 for Enterprise) as the tool becomes a Claude plugin.",
+      "category": "ai-tools",
+      "subcat": "Assistants",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-15T19:47:03Z",
+      "readMins": 2,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Claude Science",
+        "AI for science",
+        "Claude plugins"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Claude (@claudeai) on X: Access to Claude Science is moving into Claude",
+          "url": "https://x.com/claudeai/status/2132915468659052919"
+        },
+        {
+          "name": "Anthropic changelog: Access to Claude Science is moving into Claude",
+          "url": "https://claude.com/changelog/claude-science-moving-into-claude"
+        },
+        {
+          "name": "Anthropic: Claude Science migration FAQ",
+          "url": "https://claude.com/docs/claude-science/migration-faq"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic is closing the standalone Claude Science app and folding its scientific research tool into Claude itself, the company said on Tuesday. Access through the separate app ends on December 16, 2026 for Pro, Max, Ultra and Team subscribers, and on January 8, 2027 for Enterprise customers."
+        },
+        {
+          "type": "p",
+          "text": "\"Access to Claude Science is moving into Claude, so researchers can do their scientific work alongside their other projects and tools,\" the official Claude account posted on X, adding that the core features are staying the same, \"including running jobs on your own clusters, iterative analysis, and reproducible results.\""
+        },
+        {
+          "type": "h2",
+          "text": "How the change works"
+        },
+        {
+          "type": "p",
+          "text": "According to Anthropic's changelog, Claude Science (beta) now runs inside Claude on the web and in the Claude desktop app once users add the Claude Science plugin. The rollout reaches Pro, Max and Ultra plans first, with Team and Enterprise plans following."
+        },
+        {
+          "type": "p",
+          "text": "Anthropic's migration FAQ says users can still analyze data, connect to remote compute, search scientific databases, review the literature and create reproducible figures in the new version. The standalone app is no longer available to download, including for reinstalls or use on another computer."
+        },
+        {
+          "type": "h2",
+          "text": "What happens to existing work"
+        },
+        {
+          "type": "p",
+          "text": "Work does not move over automatically. Projects, chats and artifacts created in the standalone app stay on the computer or server where they were made, and users choose what to bring across through claude.ai/move-claude-science. Anthropic says projects can come with their chats, files and project memory, and that work can be added even after app access ends. On Team and Enterprise plans an administrator may need to allow it first, and organizations with HIPAA compliance enabled cannot add work after March 31, 2027."
+        },
+        {
+          "type": "p",
+          "text": "The company warns users not to erase the machine or delete the .claude-science folder, which may hold the only copy of their work. Some connections, including remote compute, must be set up again in Claude. Anthropic also notes that the app clears files Claude created but did not save as artifacts or into folders, such as some outputs of remote jobs, and advises users to let jobs on their servers, clusters or Modal finish before quitting the app."
+        },
+        {
+          "type": "h2",
+          "text": "Part of a wider consolidation"
+        },
+        {
+          "type": "p",
+          "text": "The move follows a similar step for Claude Design, which Anthropic's changelog says has moved into Claude, with its standalone site at claude.ai/design closing on December 14. Together, the changes point to Anthropic consolidating its specialist tools into a single Claude app built around plugins rather than separate products."
+        },
+        {
+          "type": "p",
+          "text": "Anthropic says the app's end dates apply even if Claude Science is not yet available in a user's Claude account by then, so researchers relying on it should move their projects before access closes."
+        }
+      ]
     }
   ];
 })();
