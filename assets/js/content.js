@@ -9133,6 +9133,101 @@
           "text": "For Tesla, the approval comes as the company has only recently begun regaining market share in Europe after steep sales declines, amid competition from Chinese and European rivals and a backlash over chief executive Elon Musk's politics. It also follows the start of a rollout of the assisted-driving system on selected vehicles in China weeks ago. Tesla shares rose about 2% in premarket trading after the vote, Reuters reported."
         }
       ]
+    },
+    /* ---- published 2026-12-15T13:33:03Z ---- */
+    {
+      "slug": "uk-cma-orders-meta-rival-ai-agents-whatsapp-interim-measures-muse",
+      "title": "UK CMA orders Meta to let rival AI agents stay on WhatsApp during competition probe",
+      "dek": "Britain's competition regulator imposed interim measures forcing Meta to keep WhatsApp open to third-party AI agents while it investigates whether Meta is favouring its own Muse agent.",
+      "category": "ai-policy",
+      "subcat": "Competition",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "LONDON",
+      "dateISO": "2026-12-15T13:33:03Z",
+      "readMins": 3,
+      "tags": [
+        "CMA",
+        "Meta",
+        "WhatsApp",
+        "Muse",
+        "AI agents",
+        "Instinct",
+        "Competition law",
+        "UK"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "TechCrunch on X: UK CMA orders WhatsApp to allow other AI agents",
+          "url": "https://x.com/TechCrunch/status/2132819233507549657"
+        },
+        {
+          "name": "CMA press release: CMA orders Meta to allow rival AI agents access to WhatsApp",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+        },
+        {
+          "name": "CMA case page: Meta's treatment of third-party AI assistants and agents on WhatsApp",
+          "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+        },
+        {
+          "name": "TechCrunch: UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "The UK's Competition and Markets Authority (CMA) has ordered Meta to allow rival AI assistants and agents to keep operating on WhatsApp in the UK while the regulator investigates whether the company is breaking competition law, according to a decision published by the watchdog on 14 December."
+        },
+        {
+          "type": "p",
+          "text": "The interim measures require Meta to let third-party AI agents deliver messages to WhatsApp users in the UK on terms, including fees and charges, no less favourable than those that applied to other businesses on the WhatsApp Business Platform on 8 December 2026. That was the day before the CMA notified Meta of its investigation, the regulator said on its case page."
+        },
+        {
+          "type": "h2",
+          "text": "Why the CMA stepped in"
+        },
+        {
+          "type": "p",
+          "text": "The CMA opened a formal investigation under Chapter II of the Competition Act 1998 on 9 December. It is examining whether Meta holds a dominant position and whether it is abusing it by preventing third-party AI agents from reaching their users through WhatsApp while making its own AI offerings, Meta AI and the Muse agent, readily accessible and prominent inside the app."
+        },
+        {
+          "type": "p",
+          "text": "In its press release, the regulator said it was concerned the conduct was limiting UK users' ability to choose which AI agents to use and risked hindering a competitive market for AI agents \"at a critical moment of launch and adoption\"."
+        },
+        {
+          "type": "quote",
+          "text": "We have acted swiftly given Meta's imminent threat to remove rival AI agents from WhatsApp.",
+          "cite": "Sarah Cardell, Chief Executive, CMA, in a statement"
+        },
+        {
+          "type": "p",
+          "text": "The order follows Meta's restriction on how general-purpose AI assistants can use WhatsApp's Business API, which took effect on 14 December. TechCrunch reported that the personal AI assistant Instinct had said last week that its agent would have to stop serving users on WhatsApp after that date in most markets, and that other agent providers were also affected by the policy."
+        },
+        {
+          "type": "h2",
+          "text": "Meta's response"
+        },
+        {
+          "type": "p",
+          "text": "Meta criticised the move. According to TechCrunch, a Meta spokesperson said the policy applies to all AI assistants and that Muse does not use the Business API to serve customers. \"There is no reason for the CMA to intervene in the WhatsApp Business API,\" the spokesperson said, adding that people can use AI options through app stores, operating systems, devices, websites and industry partnerships."
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "The CMA said the interim measures do not prejudge the outcome of its investigation, which is continuing, and that it will keep them under review and may vary or withdraw them if circumstances change. Under the Competition Act, a company that fails to comply with interim directions without reasonable excuse can face fixed penalties of up to 5% of worldwide turnover, daily penalties of up to 5% of daily worldwide turnover, or both, the regulator noted."
+        },
+        {
+          "type": "p",
+          "text": "The case forms part of wider CMA work on AI agents, which in recent weeks has included guidance on how consumer protection law applies to AI products."
+        }
+      ]
     }
   ];
 })();
