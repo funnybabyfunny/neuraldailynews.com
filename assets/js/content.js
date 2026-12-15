@@ -8771,6 +8771,96 @@
           "text": "AI video has become one of the most contested model categories, with rankings on public leaderboards changing quickly as new releases arrive. PixVerse is betting on long, scripted and audio-synced output aimed at commercial production rather than short experimental clips. How it holds the top spot as rivals ship their own year-end updates is the next thing to watch."
         }
       ]
+    },
+    /* ---- published 2026-12-15T08:11:47Z ---- */
+    {
+      "slug": "andy-burnham-dangerous-ai-incident-weeks-away-g20-miami",
+      "title": "UK PM Andy Burnham warns a dangerous AI incident could be weeks away after G20 talks with AI executives",
+      "dek": "Speaking in Miami after meeting AI industry executives, the UK prime minister urged global guardrails and independent evaluation of frontier systems.",
+      "category": "ai-policy",
+      "subcat": "Regulation",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MIAMI",
+      "dateISO": "2026-12-15T08:11:47Z",
+      "readMins": 2,
+      "tags": [
+        "Andy Burnham",
+        "G20",
+        "AI safety",
+        "UK AI policy",
+        "AI regulation",
+        "Microsoft"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "BBC News: Dangerous AI incident could be weeks away, warns Andy Burnham",
+          "url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o"
+        },
+        {
+          "name": "BBC News on X: PM warns a dangerous AI incident could be weeks away",
+          "url": "https://x.com/BBCNews/status/2132749579409924193"
+        },
+        {
+          "name": "Sky News on X: Burnham says a dangerous AI moment is 'possibly weeks away'",
+          "url": "https://x.com/SkyNews/status/2132736067560231027"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "UK Prime Minister Andy Burnham has warned that the world could be weeks away from a dangerous AI incident, the BBC reported, after he met executives from the AI industry on the sidelines of the G20 summit in Miami."
+        },
+        {
+          "type": "quote",
+          "text": "it is clear we are potentially months, possibly weeks away from quite a dangerous incident, and that's the fear that people have, and therefore we do need to act",
+          "cite": "Andy Burnham, speaking to reporters in Miami, via the BBC"
+        },
+        {
+          "type": "p",
+          "text": "Burnham told reporters he had raised the issue with other world leaders at the summit, where he has been trying to build support for global guardrails against the misuse of AI. Sky News also reported the warning after the summit dinner hosted by US President Donald Trump."
+        },
+        {
+          "type": "h2",
+          "text": "Humans in control and instant reporting"
+        },
+        {
+          "type": "p",
+          "text": "According to the BBC, Burnham said the British position is that humans must stay in control of AI systems and that any breach \"must be reported instantly\". He also called for independent experts to be embedded in the evaluation of the technology."
+        },
+        {
+          "type": "quote",
+          "text": "AI is not a single sector - it will be a foundational layer of our economy and our public services in the decade ahead, and it must be built on principles that make it worthy of trust.",
+          "cite": "Andy Burnham, via the BBC"
+        },
+        {
+          "type": "p",
+          "text": "Downing Street said the UK intends to lead on building trusted AI and on being transparent about its use in the public sector."
+        },
+        {
+          "type": "h2",
+          "text": "Context: rising alarm and a 10-year plan"
+        },
+        {
+          "type": "p",
+          "text": "The warning follows a year of growing concern about frontier AI, including fears about AI-enabled cyber-attacks and threats to encryption. Last week, Microsoft called for urgent global action and warned the BBC that, left unchecked, AI could enable incidents such as a cyber-attack on a city's water supply as soon as 2027."
+        },
+        {
+          "type": "p",
+          "text": "Burnham's remarks come days before his government unveils a 10-year plan for Britain, due on Thursday. The BBC said AI is expected to be central to the plan, which will set out \"flagship\" AI clusters in Scotland, Wales and the North East of England. Burnham said he wants AI's benefits to \"reach every region, not just a few postcodes\"."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "It is not yet clear whether the G20 will adopt shared language on AI risk in its final communique. The UK's 10-year plan on Thursday should show how far London will go on binding rules, independent model evaluation and mandatory incident reporting."
+        }
+      ]
     }
   ];
 })();
