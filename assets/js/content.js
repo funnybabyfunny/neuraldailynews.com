@@ -9228,6 +9228,103 @@
           "text": "The case forms part of wider CMA work on AI agents, which in recent weeks has included guidance on how consumer protection law applies to AI products."
         }
       ]
+    },
+    /* ---- published 2026-12-15T18:45:35Z ---- */
+    {
+      "slug": "google-deepmind-lyria-4-music-model-gemini-api",
+      "title": "Google DeepMind launches Lyria 4 music model with stem editing, song plans and Gemini API access",
+      "dek": "Lyria 4 plans a song before generating it, builds tracks around your own recordings and edits single sections or stems. It is live in Flow Music, AI Studio and the Gemini API.",
+      "category": "ai-models",
+      "subcat": "Generative audio",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MOUNTAIN VIEW",
+      "dateISO": "2026-12-15T18:45:35Z",
+      "readMins": 3,
+      "tags": [
+        "Google DeepMind",
+        "Lyria 4",
+        "Gemini API",
+        "Google AI Studio",
+        "AI music",
+        "SynthID",
+        "Flow Music"
+      ],
+      "imageUrl": "assets/img/news/google-deepmind-lyria-4-music-model-gemini-api.jpg",
+      "imageAlt": "Still from Google DeepMind's Lyria 4 announcement video",
+      "imageCaption": "Google DeepMind's launch video for Lyria 4.",
+      "imageCredit": "Image: @GoogleDeepMind via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Google DeepMind on X: introducing Lyria 4",
+          "url": "https://x.com/GoogleDeepMind/status/2132898781733761348"
+        },
+        {
+          "name": "Google AI Studio on X: Lyria 4 in the Gemini API and AI Studio",
+          "url": "https://x.com/GoogleAIStudio/status/2132899664890343450"
+        },
+        {
+          "name": "Google blog: Lyria 4, evolving music generation into co-production",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+        },
+        {
+          "name": "Google DeepMind: Lyria model page",
+          "url": "https://deepmind.google/models/lyria/"
+        },
+        {
+          "name": "Gemini Developer API pricing",
+          "url": "https://ai.google.dev/gemini-api/docs/pricing"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Google DeepMind on Tuesday released Lyria 4, its newest music generation model, pitching it as a studio collaborator rather than a one-shot song generator. The model is rolling out in Google Flow Music, Google AI Studio, the Gemini API and, as an early preview, the Gemini app for eligible Google AI Ultra subscribers, according to a Google blog post published on December 15."
+        },
+        {
+          "type": "p",
+          "text": "\"Lyria 4 is our newest music model for creators and artists,\" Google DeepMind said in a post on X, adding that it \"maps out a song using your own recordings, so you can rework sections, genres, or stems without starting over.\""
+        },
+        {
+          "type": "h2",
+          "text": "A plan before the first note"
+        },
+        {
+          "type": "p",
+          "text": "According to the blog post, Lyria 4 first analyses audio into timestamped sections, identifying instruments, transitions, tempo, styling and lyrics. Before generating, it drafts a structured outline covering intro, verse, chorus, bridge and outro, with BPM, instrumentation and lyrics for tracks from 45 seconds up to five minutes. Because that plan stays timestamped, users can revise a single section, instrument or lyric after listening instead of regenerating the whole track."
+        },
+        {
+          "type": "p",
+          "text": "Google AI Studio said on X that the model generates and extends songs up to five minutes in 48kHz audio, can restyle a track into a new genre, and can translate lyrics across languages while keeping the melody. The blog lists English, Spanish, French, Italian, Portuguese and Japanese for lyric translation."
+        },
+        {
+          "type": "h2",
+          "text": "Audio references and stem editing"
+        },
+        {
+          "type": "p",
+          "text": "Users can upload a single stem, such as a drum loop, guitar riff or vocal take, and layer new parts around it, or anchor a full track to a hummed melody or a 5 to 20 second style clip, Google said. Prompt-controlled stem editing lets users extract, swap or re-orchestrate instruments around a vocal, and \"in-painting\" reworks a chosen window of a song while leaving the rest unchanged."
+        },
+        {
+          "type": "p",
+          "text": "Feature availability differs by product. On the Gemini API, only instrumental uploads are supported for now, with vocal uploads coming later, and prompts that reference certain artists or songs are blocked, according to footnotes in the blog. Google's Gemini API pricing documentation lists the model, called lyria-4, at $0.10 per request on the paid tier. Lyria 4 is also coming to YouTube's Dream Track for Shorts, with Studio to follow, and is in private preview in Gemini for business."
+        },
+        {
+          "type": "h2",
+          "text": "Watermarking and rights"
+        },
+        {
+          "type": "p",
+          "text": "Every generated or edited track carries an imperceptible SynthID audio watermark that can be checked in the Gemini app or on Google's SynthID detection portal, the company said. Google said the model was trained on material that YouTube and Google have a right to use under its terms of service, partner agreements and applicable law, and that outputs are filtered against existing content. If a prompt names an artist, the model treats it as broad inspiration."
+        },
+        {
+          "type": "p",
+          "text": "Google acknowledged limitations, including very short edits inside dense mixes, fine-grained mixing adjustments, complex time-signature changes and lyric pronunciation in some languages. The launch puts Google in more direct competition with dedicated AI music tools as record labels and artists continue to press for licensing and attribution rules for generated music."
+        }
+      ]
     }
   ];
 })();
