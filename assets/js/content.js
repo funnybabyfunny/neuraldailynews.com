@@ -8683,6 +8683,94 @@
           "text": "Oracle has become a bellwether for the AI infrastructure build-out after its multi-year capacity deal with OpenAI, and investor concern over OpenAI's ability to pay for its commitments has weighed on the shares. TechCrunch reported that the stock was still trading near its 52-week low after the results. Investors will next look to the 10-Q filing for details of the vendor financing arrangement."
         }
       ]
+    },
+    /* ---- published 2026-12-15T06:44:42Z ---- */
+    {
+      "slug": "pixverse-v7-launch-artificial-analysis-text-to-video-leaderboard",
+      "title": "PixVerse V7 launches with 60-second video and native audio, tops Artificial Analysis text-to-video board",
+      "dek": "PixVerse's new flagship video model ranks first for text-to-video on Artificial Analysis and adds 60-second generation with native audio in beta.",
+      "category": "ai-models",
+      "subcat": "Video generation",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SINGAPORE",
+      "dateISO": "2026-12-15T06:44:42Z",
+      "readMins": 2,
+      "tags": [
+        "PixVerse",
+        "PixVerse V7",
+        "Artificial Analysis",
+        "AI video",
+        "Text-to-video",
+        "Image-to-video"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Artificial Analysis on X: PixVerse V7 takes #1 on AA-Video-T2V v2.1",
+          "url": "https://x.com/ArtificialAnlys/status/2132718248575881410"
+        },
+        {
+          "name": "Artificial Analysis on X: V7 improvements across use cases",
+          "url": "https://x.com/ArtificialAnlys/status/2132718252107157665"
+        },
+        {
+          "name": "Artificial Analysis on X: AA-Video-I2V v2.1 results",
+          "url": "https://x.com/ArtificialAnlys/status/2132718895534657562"
+        },
+        {
+          "name": "PixVerse: PixVerse Unveils V7",
+          "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7"
+        },
+        {
+          "name": "Artificial Analysis text-to-video leaderboard",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "PixVerse, the Singapore-based AI video generation platform, launched PixVerse V7 on Tuesday, 15 December, calling it its next-generation flagship model. On the same day, independent benchmarking firm Artificial Analysis said in a post on X that the model, previewed under the name \"Kung Fu Santa\", had taken first place on its AA-Video-T2V v2.1 leaderboard for text-to-video with audio."
+        },
+        {
+          "type": "h2",
+          "text": "Leaderboard results"
+        },
+        {
+          "type": "p",
+          "text": "According to Artificial Analysis, PixVerse V7 is a large upgrade on the company's previous best model, PixVerse V6 Max, which ranks 26th on the same text-to-video board. The evaluator said V7 improves on V6 Max in every capability and use case it tests, and ranks first in its social media and creator content category, where the gain over the older model was largest."
+        },
+        {
+          "type": "p",
+          "text": "On the image-to-video leaderboard, AA-Video-I2V v2.1, Artificial Analysis said V7 takes first place in camera control, audio synchronisation and text rendering. PixVerse's own announcement says the model ties for first overall in image-to-video. Artificial Analysis rankings are based on human preference votes between model outputs."
+        },
+        {
+          "type": "h2",
+          "text": "What is new in V7"
+        },
+        {
+          "type": "p",
+          "text": "In its launch announcement, PixVerse said V7 introduces a beta mode that generates up to 60 seconds of continuous video with native audio in a single pass. One generation can contain up to 40 shots, with output at up to 2K resolution, and the company says characters, settings and lighting stay consistent across the full length."
+        },
+        {
+          "type": "p",
+          "text": "The model also accepts timestamp instructions at 0.1-second granularity, so creators can place cuts, actions, dialogue, music and effects at specific moments in a prompt. It can work from mixed references, with up to 50 images, five video clips and five audio clips in a single request, which PixVerse pitches at brands that want to localise one video for several markets by swapping products, settings or voiceovers."
+        },
+        {
+          "type": "p",
+          "text": "PixVerse also claims large speed and cost gains. Under its own internal testing, the company says V7 finished generation in about one-fifth of the time needed by most flagship models on the market, with median times of about 70 seconds for a 15-second 480p image-to-video clip and about 100 seconds for a 30-second clip. It says generation costs about 75% less than some comparable flagship models. These figures come from the company and have not been independently verified."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "AI video has become one of the most contested model categories, with rankings on public leaderboards changing quickly as new releases arrive. PixVerse is betting on long, scripted and audio-synced output aimed at commercial production rather than short experimental clips. How it holds the top spot as rivals ship their own year-end updates is the next thing to watch."
+        }
+      ]
     }
   ];
 })();
