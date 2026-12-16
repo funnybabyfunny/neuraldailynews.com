@@ -9963,6 +9963,103 @@
           "text": "The next step is a court's decision on whether to hear the request for an expedited injunction. Any order halting training at the largest US labs would be without precedent in the industry."
         }
       ]
+    },
+    /* ---- published 2026-12-16T13:40:30Z ---- */
+    {
+      "slug": "databricks-4-billion-funding-236-billion-valuation-unity-ontology",
+      "title": "Databricks raises $4B at $236B valuation, passes $8B revenue run-rate and open-sources Unity Ontology",
+      "dek": "Databricks says it is raising $4 billion at a $236 billion valuation, has topped an $8 billion revenue run-rate and is open-sourcing Unity Ontology for AI agents.",
+      "category": "ai-business",
+      "subcat": "Funding",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-16T13:40:30Z",
+      "readMins": 3,
+      "tags": [
+        "Databricks",
+        "Unity Ontology",
+        "Genie",
+        "TPG",
+        "AI funding",
+        "Enterprise AI",
+        "AI agents"
+      ],
+      "imageUrl": "assets/img/news/databricks-4-billion-funding-236-billion-valuation-unity-ontology.jpg",
+      "imageAlt": "Databricks announcement graphic",
+      "imageCaption": "Databricks' announcement graphic for its funding round and Unity Ontology launch.",
+      "imageCredit": "Image: @databricks via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Databricks on X: $4B funding at $236B valuation, $8B run-rate, Unity Ontology",
+          "url": "https://x.com/databricks/status/2133193568877420882"
+        },
+        {
+          "name": "Databricks Blog: Introducing Unity Ontology",
+          "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
+        },
+        {
+          "name": "PANews, citing The Wall Street Journal: round details",
+          "url": "https://www.panews.io/articles/01a27ef5-c166-71e4-ba91-c400fddaebe4"
+        },
+        {
+          "name": "Techmeme: Wall Street Journal report on the Databricks round",
+          "url": "https://www.techmeme.com/261216/p29"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Databricks said on Wednesday that it is raising $4 billion in strategic funding at a $236 billion valuation, and that its annualised revenue run-rate has passed $8 billion, growing more than 70% year over year. The data and AI company announced the figures in a post on X alongside the launch of Unity Ontology, a context layer for enterprise AI agents that it is open-sourcing."
+        },
+        {
+          "type": "h2",
+          "text": "The round"
+        },
+        {
+          "type": "p",
+          "text": "According to The Wall Street Journal, as summarised by PANews and Techmeme, the round is led by TPG, with Clearlake, J.P. Morgan Asset Management and T. Rowe Price co-leading. The $236 billion post-money valuation is about 24% above the level the company was valued at in August, the Journal reported."
+        },
+        {
+          "type": "p",
+          "text": "The same report said Databricks' run-rate passed $8 billion in the quarter through October, up from about $7 billion over the summer, and that revenue from reselling AI model tokens made up less than 10% of the total. Earlier in December, Quartz and other outlets reported that the company was in talks to raise up to $3 billion at a valuation of around $232 billion, so the final round came in larger than those early reports suggested."
+        },
+        {
+          "type": "p",
+          "text": "Databricks said it will use the new capital to invest in Genie, which it calls its always-on, autonomous agent for enterprise work, and in Unity Ontology. The Journal reported that the money may also fund acquisitions of start-ups in areas such as cybersecurity, healthcare and finance, and that chief executive Ali Ghodsi said the company is in no hurry to go public."
+        },
+        {
+          "type": "h2",
+          "text": "What Unity Ontology is"
+        },
+        {
+          "type": "p",
+          "text": "In a company blog post, Databricks said Genie Ontology has been renamed Unity Ontology and built into Unity Catalog, its governance layer, so that the same domains, tags and permissions that control access to data also govern the business context that AI agents use. The ontology is being open-sourced in Unity Catalog OSS and supports open standard formats."
+        },
+        {
+          "type": "p",
+          "text": "Any agent compatible with the Model Context Protocol (MCP) can retrieve governed context from the ontology and feed what it learns back into it, the company said. A management tool, Ontology Manager, is now generally available for domain experts to explore and correct what agents have learned."
+        },
+        {
+          "type": "p",
+          "text": "Databricks argues that the main gap in enterprise AI is business context rather than model intelligence. It said Genie, using its ontology, answered 91% of business questions correctly in an enterprise benchmark built with Turing, compared with 45% and 58% for two leading frontier agents, while using less than half the tokens. Those figures come from Databricks and have not been independently verified."
+        },
+        {
+          "type": "p",
+          "text": "The company also cited its own AI Index, saying 75% of enterprises already use two or more AI models or agent harnesses, which it said leaves definitions of business terms scattered across agent instructions, memories and integrations."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The raise keeps Databricks among the most valuable privately held technology companies and adds to a year of very large private funding rounds tied to AI. By open-sourcing its context layer, the company is betting that enterprises will want one governed source of business knowledge that works across agents from many vendors, rather than separate context stores inside each AI tool."
+        }
+      ]
     }
   ];
 })();
