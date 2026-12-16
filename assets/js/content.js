@@ -10249,6 +10249,111 @@
           "text": "Early testers pointed to both sides of that trade-off. In a statement provided by Google, Chainguard CEO Dan Lorenc called Titanium the best model his company had tried, adding: \"The bad news is that we all now have a lot more bugs to fix in everything we've scanned.\""
         }
       ]
+    },
+    /* ---- published 2026-12-16T19:53:50Z ---- */
+    {
+      "slug": "perplexity-guardian-1-decider-cybersecurity-model-agent-sessions",
+      "title": "Perplexity launches Guardian 1 Decider, a low-cost cybersecurity model for logs and AI agent sessions",
+      "dek": "Perplexity's first Guardian model screens logs, agent sessions and untrusted content for security policy violations, priced at $0.02 per million input tokens.",
+      "category": "ai-models",
+      "subcat": "Security",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-16T19:53:50Z",
+      "readMins": 3,
+      "tags": [
+        "Perplexity",
+        "Guardian 1 Decider",
+        "Cybersecurity",
+        "AI agents",
+        "Decisions API",
+        "OpenRouter",
+        "Aravind Srinivas"
+      ],
+      "imageUrl": "assets/img/news/perplexity-guardian-1-decider-cybersecurity-model-agent-sessions.jpg",
+      "imageAlt": "Chart from Perplexity comparing inference speed of Guardian 1 Decider and Decider v1.3",
+      "imageCaption": "Perplexity's chart comparing Guardian 1 Decider speed with Decider v1.3 on 256k-token inputs.",
+      "imageCredit": "Chart: Perplexity via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Perplexity on X: Guardian 1 Decider available in the Decisions API, Batch API and OpenRouter",
+          "url": "https://x.com/perplexity_ai/status/2133285858837246181"
+        },
+        {
+          "name": "Perplexity on X: launch announcement",
+          "url": "https://x.com/perplexity_ai/status/2133285745096085539"
+        },
+        {
+          "name": "Aravind Srinivas on X: introducing Perplexity Guardian",
+          "url": "https://x.com/AravSrinivas/status/2133288306201014779"
+        },
+        {
+          "name": "Perplexity blog: Guardian 1 Decider for cybersecurity",
+          "url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity"
+        },
+        {
+          "name": "Perplexity docs: Guardian",
+          "url": "https://docs.perplexity.ai/docs/decisions/guardian"
+        },
+        {
+          "name": "GitHub: perplexityai/numbat",
+          "url": "https://github.com/perplexityai/numbat"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Perplexity on Wednesday released Guardian 1 Decider, the first model in a new family of cybersecurity models that the company says can screen live logs and AI agent sessions for security problems far more cheaply than general-purpose frontier models."
+        },
+        {
+          "type": "p",
+          "text": "Chief executive Aravind Srinivas introduced Perplexity Guardian in a post on X as \"a new family of cyber models,\" describing Guardian 1 Decider as \"a simple yet effective detection model that can screen live logs and agent sessions.\" He claimed it \"outperforms anything else out there at a fraction of the cost.\" Perplexity has not been independently benchmarked on those claims."
+        },
+        {
+          "type": "h2",
+          "text": "How it works"
+        },
+        {
+          "type": "p",
+          "text": "According to Perplexity's developer documentation, Guardian 1 Decider is a decision model rather than a chat model. A developer sends a log, an agent session or other content along with a yes-or-no question written in plain English, such as whether an agent sent credentials or secrets to an outside host. The model returns the probability that the answer is yes, and the developer's own code compares that number with a chosen alert threshold."
+        },
+        {
+          "type": "p",
+          "text": "The company frames the question itself as the security policy: teams change a policy by editing a sentence rather than retraining a classifier. Perplexity lists prompt injection in web pages and tool output, agent sessions, cloud and identity audit logs, endpoint activity such as process trees and shell commands, and inbound phishing messages as intended uses."
+        },
+        {
+          "type": "p",
+          "text": "In a thread on its official X account, Perplexity said it moved Decider to a mixture-of-experts backbone with sliding-window attention, and that on 256,000-token inputs Guardian 1 Decider runs 4.5 times as fast as its earlier Decider v1.3 on a single Nvidia H200 GPU."
+        },
+        {
+          "type": "h2",
+          "text": "Pricing and availability"
+        },
+        {
+          "type": "p",
+          "text": "The documentation lists the model at $0.02 per million input tokens, with output tokens free and no per-request fee. Perplexity said the model is available now through its Decisions API and Batch API and on OpenRouter, under the identifiers guardian-1-decider and guardian-decider-latest."
+        },
+        {
+          "type": "p",
+          "text": "To illustrate the cost argument, Perplexity said screening its own coding-agent sessions for 30 days would cost an estimated $272 with Guardian 1 Decider, compared with $1,362 for the same input tokens using Anthropic's Claude Haiku 5.5 and $27,235 using Claude Sonnet 5.5. The company also argued that general-purpose frontier models often refuse security work, including defensive tasks."
+        },
+        {
+          "type": "h2",
+          "text": "Open-source tooling"
+        },
+        {
+          "type": "p",
+          "text": "Alongside the model, Perplexity published two open-source projects on GitHub. Numbat provides visibility into AI agent activity on endpoints, checking every tool call against live rules, with on-device detection, optional pre-action blocking and forensic reconstruction. Gleaner sends session logs to Guardian 1 Decider, which flags sessions the rules missed or flagged wrongly. Perplexity said an agent then drafts a rule fix for a security engineer to approve."
+        },
+        {
+          "type": "p",
+          "text": "The launch lands as companies deploy autonomous coding and browsing agents with access to production systems, and as security teams look for ways to audit what those agents actually do. Perplexity's documentation advises teams to pin the versioned model name for production thresholds and to run labelled examples from their own logs before choosing a model."
+        }
+      ]
     }
   ];
 })();
