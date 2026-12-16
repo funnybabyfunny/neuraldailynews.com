@@ -9589,6 +9589,103 @@
           "text": "Neither government had published details of any AI agreement from the Trump-Xi dinner at the time of writing."
         }
       ]
+    },
+    /* ---- published 2026-12-16T06:54:31Z ---- */
+    {
+      "slug": "trump-xi-nvidia-jensen-huang-allegations-shares-fall",
+      "title": "Trump says he discussed Nvidia CEO Jensen Huang with Xi as new affair disclosures push shares lower",
+      "dek": "Trump says he raised the Jensen Huang allegations with Xi Jinping at the G20. Nvidia shares fell 3.6% to $119.22, their lowest close since May 2025.",
+      "category": "ai-business",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MIAMI",
+      "dateISO": "2026-12-16T06:54:31Z",
+      "readMins": 3,
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Donald Trump",
+        "Xi Jinping",
+        "G20",
+        "AI chips",
+        "Megaspeed"
+      ],
+      "imageUrl": "assets/img/news/trump-xi-nvidia-jensen-huang-allegations-shares-fall.jpg",
+      "imageAlt": "Nvidia chief executive Jensen Huang speaking at Stanford",
+      "imageCaption": "File photo: Nvidia CEO Jensen Huang at Stanford University, April 2026.",
+      "imageCredit": "Anderseidesvik via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Trump says he spoke to China's Xi about Nvidia's Huang",
+          "url": "https://x.com/Reuters/status/2133092291778675115"
+        },
+        {
+          "name": "Reuters Business on X: Trump says controversy around Huang hurt the US economy",
+          "url": "https://x.com/ReutersBiz/status/2133092354626146458"
+        },
+        {
+          "name": "Sky News on X: Nvidia boss admits having more affairs as shares fall further",
+          "url": "https://x.com/SkyNews/status/2133092109712331073"
+        },
+        {
+          "name": "CNBC: Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+          "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+        },
+        {
+          "name": "Sky News via Yahoo Finance: Nvidia boss Jensen Huang admits having more affairs",
+          "url": "https://uk.finance.yahoo.com/news/nvidia-boss-jensen-huang-admits-020500752.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "U.S. President Donald Trump said on Tuesday that he had discussed the allegations surrounding Nvidia chief executive Jensen Huang with Chinese President Xi Jinping. The comments came as reports of new affair disclosures by Huang sent the AI chipmaker's shares lower again."
+        },
+        {
+          "type": "p",
+          "text": "Speaking at a news conference after the G20 summit at Trump National Doral Miami, Trump said the controversy had hurt the U.S. economy, CNBC and Reuters reported. He praised Nvidia's board for reinstating Huang and warned that treating him \"badly enough\" could push him to work for China. \"Let him go back to making his chips, and create another $5 trillion in value,\" Trump said, according to CNBC."
+        },
+        {
+          "type": "h2",
+          "text": "New disclosures to Congress"
+        },
+        {
+          "type": "p",
+          "text": "The comments followed reports from Reuters and The New York Times that Huang told the House Intelligence Committee last week about affairs with more than one foreign national, including a woman from Taiwan, Sky News reported. Earlier this month he told the House Foreign Affairs Committee he did not believe he had had an affair with any foreign national other than Alice Huang since 2023."
+        },
+        {
+          "type": "p",
+          "text": "An Nvidia spokesperson said in a statement quoted by Sky News: \"Jensen Huang's HFAC testimony that he did not have other affairs with foreign nationals after 2023 is accurate. None of his congressional testimony contradicts that.\""
+        },
+        {
+          "type": "h2",
+          "text": "Shares at lowest since May 2025"
+        },
+        {
+          "type": "p",
+          "text": "Nvidia closed Tuesday at $119.22, down 3.6%. According to Sky News, that is its lowest level since May 2025, and the stock has lost about half its value since its record high in October. CNBC noted that since October 28, the day before The New York Times first reported intelligence officials' concerns about Huang's relationship with Alice Huang, the Nasdaq Composite has fallen about 13% and the S&P 500 about 11%."
+        },
+        {
+          "type": "p",
+          "text": "Alice Huang, who is not related to the Nvidia CEO, is a former executive at Singapore-based data centre company Megaspeed, which bought advanced chips from Nvidia. U.S. authorities are investigating Megaspeed over suspected diversion of chips to China. Beijing has denied that she had any link to Chinese intelligence, and Huang told lawmakers he did not believe she was an intelligence asset."
+        },
+        {
+          "type": "p",
+          "text": "Huang resigned last month and was reinstated 11 days later. Nvidia has since cut his base salary to $1 and said in a securities filing that he gave up $189 million in share awards. The company's board is investigating whether the relationship broke U.S. law or company policy. Attorney General Todd Blanche said on December 6 that the Justice Department had no evidence that Nvidia or Huang had committed a crime."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "Pressure is also coming from Congress. Rep. Maxine Waters has asked SEC Chair Paul Atkins to examine Trump's role in Huang's reinstatement, whether Nvidia's disclosures were adequate and whether any insider trading occurred, CNBC reported."
+        }
+      ]
     }
   ];
 })();
