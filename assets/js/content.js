@@ -9408,6 +9408,98 @@
           "text": "Anthropic says the app's end dates apply even if Claude Science is not yet available in a user's Claude account by then, so researchers relying on it should move their projects before access closes."
         }
       ]
+    },
+    /* ---- published 2026-12-16T00:15:51Z ---- */
+    {
+      "slug": "google-gemini-decision-2-release-decisions-api-artificial-analysis",
+      "title": "Google releases Gemini Decision 2, a faster decision model that ties for top spot on Artificial Analysis index",
+      "dek": "Gemini Decision 2 returns probability scores instead of text, cuts API latency to 120-170 ms and keeps pricing at $0.10 per million input tokens.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MOUNTAIN VIEW",
+      "dateISO": "2026-12-16T00:15:51Z",
+      "readMins": 3,
+      "tags": [
+        "Google",
+        "Gemini Decision 2",
+        "Gemini Decisions API",
+        "Google AI Studio",
+        "Google DeepMind",
+        "Artificial Analysis"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Google AI Studio on X: introducing Gemini Decision 2 via the Decisions API",
+          "url": "https://x.com/GoogleAIStudio/status/2132956308865523830"
+        },
+        {
+          "name": "Google blog: Gemini Decision 2, a frontier decision model",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        },
+        {
+          "name": "Google AI Studio documentation: Gemini Decision 2 model card and pricing",
+          "url": "https://aistudio.google.com/docs/models/gemini-decision-2"
+        },
+        {
+          "name": "TestingCatalog on X: Gemini Decision 2 available on APIs",
+          "url": "https://x.com/testingcatalog/status/2132981702758723801"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Google has released Gemini Decision 2, the second version of its decision model built for the Gemini Decisions API, saying it is faster and more accurate than the first version and costs the same. The company announced the release on Monday in a Google blog post and in a post on X from its Google AI Studio account."
+        },
+        {
+          "type": "p",
+          "text": "The model is available now through the Decisions API in Google AI Studio, and in public preview in Gemini for business. Pricing stays at $0.10 per million input tokens, with no charge for output tokens, according to the developer documentation."
+        },
+        {
+          "type": "h2",
+          "text": "What a decision model does"
+        },
+        {
+          "type": "p",
+          "text": "Unlike generative models, which write a response token by token, a decision model takes an input along with a fixed set of questions and returns probability scores for each answer in a single step, Google explained in the blog post. Inputs can be text, images, audio, video or PDFs. Developers can ask yes/no questions, multiple-choice questions with 2 to 255 options, and rubric-scoring questions, and a single request can evaluate up to 1,000 questions against one shared input of up to 262,144 tokens, according to the model documentation."
+        },
+        {
+          "type": "p",
+          "text": "Google said that since it launched the Decisions API last month, teams inside Google and outside developers have scored more than 30 billion decisions through it."
+        },
+        {
+          "type": "h2",
+          "text": "Speed and benchmark claims"
+        },
+        {
+          "type": "p",
+          "text": "According to Google, Gemini Decision 2 ties for first place on the Artificial Analysis Decision Index with a score of 79, which the AI Studio account described as a 13-point gain over Gemini Decision 1. Google said end-to-end API latency now falls to between 120 and 170 milliseconds."
+        },
+        {
+          "type": "p",
+          "text": "The blog post, written by Google DeepMind principal scientist Felix Yu and product manager Sarah McCarthy, says the biggest gains came in multi-step reasoning, 256K long-context evaluation, rubric scoring, multilingual understanding and native multimodal tasks. The documentation also says the new version extends yes/no probabilities across the full 0-to-1 range and adds what Google calls spread-aware confidence for rubric scores."
+        },
+        {
+          "type": "p",
+          "text": "Google pitches the model for request routing, policy checks across many rules at once, scoring candidates against a rubric, tool selection, and low-latency classification of live media. The blog lists practical uses such as running compliance checks over long contracts and agent transcripts, having agents verify screen state before clicking, and reranking documents in search and retrieval pipelines."
+        },
+        {
+          "type": "h2",
+          "text": "Limits"
+        },
+        {
+          "type": "p",
+          "text": "The model does only one job. Google's model card lists text generation, function calling, search grounding, thinking, caching and the Batch API as not supported. On the free tier, data sent to the model may be used to improve Google's products, while paid-tier data is not, according to the pricing table."
+        },
+        {
+          "type": "p",
+          "text": "Developers can call the model with the identifier gemini-decision-2 through the Gen AI SDK's decisions endpoint. Google's documentation includes migration notes for teams moving from Gemini Decision 1."
+        }
+      ]
     }
   ];
 })();
