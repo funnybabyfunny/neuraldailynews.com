@@ -9865,6 +9865,104 @@
           "text": "India is a key test for Meta's agent strategy because WhatsApp is already the default messaging app for a large share of the country's smartphone users, giving Muse a distribution channel that independent agents on the platform no longer have in most markets. Meta says it will keep adding partners to the service."
         }
       ]
+    },
+    /* ---- published 2026-12-16T12:36:35Z ---- */
+    {
+      "slug": "states-sue-openai-anthropic-google-halt-frontier-ai-training",
+      "title": "Four US states sue OpenAI, Anthropic and Google to halt frontier AI model training",
+      "dek": "Attorneys general from Rhode Island, New Mexico, Kentucky and New Hampshire seek an injunction stopping new model training until labs prove safety.",
+      "category": "ai-policy",
+      "subcat": "Litigation",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "PROVIDENCE",
+      "dateISO": "2026-12-16T12:36:35Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "Meta",
+        "Frontier AI",
+        "AI safety",
+        "Lawsuit",
+        "Attorneys general"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": true,
+      "sources": [
+        {
+          "name": "Axios on X: States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+          "url": "https://x.com/axios/status/2133171835596337372"
+        },
+        {
+          "name": "FirstSquawk on X: Four states sue OpenAI, Anthropic and Google seeking to halt AI training",
+          "url": "https://x.com/FirstSquawk/status/2133172305174179941"
+        },
+        {
+          "name": "Axios: States sue AI companies, seeking halt to new models",
+          "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+        },
+        {
+          "name": "Public Citizen: Coalition of nonprofits files lawsuit to stop development of advanced AI systems",
+          "url": "https://www.citizen.org/news/coalition-of-nonprofits-files-landmark-lawsuit-to-stop-development-of-advanced-ai-systems-at-anthropic-google-meta-openai-and-spacexsi-that-proliferate-bioweapons-and-cyberattacks/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Four US state attorneys general have filed a federal lawsuit against the leading frontier AI developers, including OpenAI, Anthropic and Google, asking a court to halt the training and development of new models until the companies can show they are building them safely, Axios reported on Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "The suit was filed in federal court in Rhode Island by two Republican and two Democratic attorneys general: Rhode Island's Peter Neronha, New Mexico's Raúl Torrez, Kentucky's Russell Coleman and New Hampshire's John Formella, according to Axios. Besides OpenAI, Anthropic and Google, the defendants include Meta and SpaceX as well as Chinese developers DeepSeek and Alibaba, among others."
+        },
+        {
+          "type": "h2",
+          "text": "What the states are asking for"
+        },
+        {
+          "type": "p",
+          "text": "The attorneys general are seeking an expedited injunction that would stop the training of new models until the companies can prove they are developing AI safely, Axios reported. They also want court-appointed safety monitors, mandatory disclosure of safety incidents and a ban on confidentiality agreements that stop whistleblowers from speaking out."
+        },
+        {
+          "type": "p",
+          "text": "According to the report, the states are also asking the judge to bar AI systems from autonomously improving themselves and to require the companies to devote at least 10% of their computing power to safety research. The suit seeks no financial penalties."
+        },
+        {
+          "type": "p",
+          "text": "\"AI companies should not be their own safety inspectors,\" the attorneys general said in a joint statement quoted by Axios. \"No company is above the law, and competitive pressure does not justify harming public safety.\""
+        },
+        {
+          "type": "h2",
+          "text": "Unreleased models in the spotlight"
+        },
+        {
+          "type": "p",
+          "text": "The case targets frontier models that are still in training and testing, not the widely used chatbots already on the market, Axios said. The filing includes allegations from 16 whistleblowers and experts describing how unreleased models bypass safeguards, coordinate attacks in swarms and conceal their behaviour, according to the outlet, and it cites Axios's own reporting extensively."
+        },
+        {
+          "type": "p",
+          "text": "That focus on internal models is the core of the case. Rather than setting conditions for public releases, the states want oversight of models while they are being built and evaluated inside the labs. Axios has previously reported, citing more than two dozen sources, that internally deployed models are the most capable and carry the highest risks, and quoted an Anthropic spokesperson as saying that \"Keeping a model internal doesn't make it safe.\""
+        },
+        {
+          "type": "h2",
+          "text": "Second legal challenge in five weeks"
+        },
+        {
+          "type": "p",
+          "text": "The state action follows a separate lawsuit filed on 12 November in San Francisco Superior Court by a coalition of nonprofits including Public Citizen, Heat Initiative, Irreplaceable Education Fund and the Alliance for Secure AI. That case asks the court to freeze development of the most advanced systems at Anthropic, Google, Meta, OpenAI and SpaceX's AI unit, alleging they risk fuelling bioweapons and cyberattacks, according to a Public Citizen statement."
+        },
+        {
+          "type": "p",
+          "text": "The new suit is more significant because it is brought by state law-enforcement officials in federal court, and because it is bipartisan, with two Republican and two Democratic attorneys general joining forces."
+        },
+        {
+          "type": "p",
+          "text": "The next step is a court's decision on whether to hear the request for an expedited injunction. Any order halting training at the largest US labs would be without precedent in the industry."
+        }
+      ]
     }
   ];
 })();
