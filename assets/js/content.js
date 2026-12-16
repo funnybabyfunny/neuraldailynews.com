@@ -10153,6 +10153,102 @@
           "text": "Volcano Engine president Tan Dai said the next major version, Seedance 3.0, is expected around next year's Spring Festival, TechNode reported. API pricing for Seedance 2.6 has not yet been announced."
         }
       ]
+    },
+    /* ---- published 2026-12-16T18:45:37Z ---- */
+    {
+      "slug": "google-deepmind-gemini-titanium-frontier-cybersecurity-model-fairwind-beacon",
+      "title": "Google DeepMind launches Gemini Titanium, a frontier cybersecurity model for vetted defenders",
+      "dek": "Gemini Titanium finds and patches software vulnerabilities. Access is limited to vetted partners through Google's new Fairwind Beacon tier, with Wiz as a launch partner.",
+      "category": "ai-models",
+      "subcat": "Security",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MOUNTAIN VIEW",
+      "dateISO": "2026-12-16T18:45:37Z",
+      "readMins": 3,
+      "tags": [
+        "Gemini Titanium",
+        "Google DeepMind",
+        "Google",
+        "Wiz",
+        "Cybersecurity",
+        "Fairwind"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Google DeepMind on X: Gemini Titanium is our frontier cybersecurity model",
+          "url": "https://x.com/GoogleDeepMind/status/2133231054593167371"
+        },
+        {
+          "name": "Demis Hassabis on X: Gemini Titanium brings frontier cyber defence to approved partners via Fairwind Beacon",
+          "url": "https://x.com/demishassabis/status/2133243450736730354"
+        },
+        {
+          "name": "Sundar Pichai on X: Gemini Titanium announcement",
+          "url": "https://x.com/sundarpichai/status/2133230996388827377"
+        },
+        {
+          "name": "Google blog: Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        },
+        {
+          "name": "CNBC: Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+          "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Google DeepMind on Wednesday, 16 December, introduced Gemini Titanium, a specialised cybersecurity model it describes as its frontier model for cyber defence. Google is not releasing the model to the public. Direct access is limited to approved partners through Fairwind Beacon, a new and more tightly governed tier of its Fairwind cyber defence program."
+        },
+        {
+          "type": "p",
+          "text": "\"Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks,\" Google DeepMind said in a post on X. It said the model reached state-of-the-art results on external benchmarks, including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing. Google DeepMind CEO Demis Hassabis wrote on X that cyber defence \"is an urgent priority\"."
+        },
+        {
+          "type": "h2",
+          "text": "What Google says Titanium can do"
+        },
+        {
+          "type": "p",
+          "text": "In a company blog post, Google DeepMind distinguished research scientist Raluca Ada Popa said the model is built for security-testing work that general-purpose models cannot safely offer. That includes finding vulnerabilities, validating exploits, writing patches and reverse-engineering programs."
+        },
+        {
+          "type": "p",
+          "text": "Google listed several internal results. Chrome's security team tested Titanium on Chromium's C++ codebase. Google says the model found five times more verified vulnerabilities than competing models in its class, including 140 previously unknown flaws, and wrote better patches than other leading models in more than 97% of cases."
+        },
+        {
+          "type": "p",
+          "text": "In a Mandiant exercise on an isolated nine-computer test network with 37 vulnerabilities, Google says Titanium found every known privilege escalation path in under two hours. On Google Security Operations benchmarks built from real customer alerts, it scored 85.2% accuracy, according to the company."
+        },
+        {
+          "type": "h2",
+          "text": "Wiz as the route to customers"
+        },
+        {
+          "type": "p",
+          "text": "CNBC reported that Google will bring Titanium to a wider set of businesses through products built on it, starting with Wiz's Red Agent, an AI penetration-testing tool now in private preview. Google bought Wiz for $32 billion, in a deal that closed in March. According to Popa, Wiz had scanned a critical codebase for more than 400 hours with Gemini 4 Neon, Google's latest general-purpose model, until it stopped finding new flaws. Titanium found more vulnerabilities in the same code within 10 hours."
+        },
+        {
+          "type": "p",
+          "text": "In a separate 48-hour test, five outside security researchers used the model to find more than 100 previously unknown critical vulnerabilities in open-source software and other systems, Popa told reporters, according to CNBC. Google did not disclose pricing."
+        },
+        {
+          "type": "h2",
+          "text": "Why access is limited"
+        },
+        {
+          "type": "p",
+          "text": "The launch comes as AI labs debate how widely to share models that could help attackers as well as defenders. Popa told CNBC that Google has deliberately kept its most advanced hacking capabilities out of public Gemini models. \"There are no plans right now for it to launch as the mainstream Gemini model,\" she said."
+        },
+        {
+          "type": "p",
+          "text": "Early testers pointed to both sides of that trade-off. In a statement provided by Google, Chainguard CEO Dan Lorenc called Titanium the best model his company had tried, adding: \"The bad news is that we all now have a lot more bugs to fix in everything we've scanned.\""
+        }
+      ]
     }
   ];
 })();
