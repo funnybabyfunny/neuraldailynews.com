@@ -9779,6 +9779,92 @@
           "text": "Former officials and industry experts quoted in the Post's reporting warned that shortages of specialised hardware and skilled construction workers, along with regulatory and energy requirements, could delay the new facilities even if the money is approved."
         }
       ]
+    },
+    /* ---- published 2026-12-16T11:36:16Z ---- */
+    {
+      "slug": "meta-muse-ai-agent-launch-india-whatsapp-ios",
+      "title": "Meta launches Muse AI agent in India on iOS and WhatsApp days after blocking rival agents",
+      "dek": "Meta's personal AI agent Muse is now available in India on iOS and WhatsApp, with Zomato, Swiggy and MakeMyTrip among nearly 20 local connectors.",
+      "category": "ai-tools",
+      "subcat": "AI agents",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "NEW DELHI",
+      "dateISO": "2026-12-16T11:36:16Z",
+      "readMins": 3,
+      "tags": [
+        "Meta",
+        "Muse",
+        "WhatsApp",
+        "India",
+        "AI agents",
+        "Instinct",
+        "Zomato",
+        "Swiggy"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+          "url": "https://x.com/Reuters/status/2133160242565247158"
+        },
+        {
+          "name": "NDTV on X: Meta launches Muse in India after revoking Instinct's WhatsApp access",
+          "url": "https://x.com/ndtv/status/2133162930455859553"
+        },
+        {
+          "name": "Meta Newsroom: Muse is now available in India",
+          "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+        },
+        {
+          "name": "CMA: CMA orders Meta to allow rival AI agents access to WhatsApp",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Meta has launched Muse, its personal AI agent, in India, making it available to anyone aged 18 or over on iOS and inside WhatsApp, with an Android version \"coming soon\", the company said in an announcement on its newsroom. Reuters reported the launch on Wednesday, noting that it comes days after Meta cut rival AI agents off WhatsApp."
+        },
+        {
+          "type": "h2",
+          "text": "What Muse does in India"
+        },
+        {
+          "type": "p",
+          "text": "Meta describes Muse as an agent that can be given tasks rather than just questions. According to the company, it can send emails, book travel, open a browser, fill out forms and pursue a refund on a user's behalf, and it keeps working on longer tasks after the app is closed, returning when it needs approval. Users choose a name, appearance and personality for their Muse and can talk to it either in the Muse app or as a chat that sits alongside their other WhatsApp conversations, without downloading anything extra."
+        },
+        {
+          "type": "p",
+          "text": "At launch, Meta says Muse in India connects to nearly 20 local brand partners, including Zomato, Blinkit, Swiggy, Instamart, BookMyShow, MakeMyTrip, ixigo, Urban Company, Uber Parcel, BigBasket, Practo and cult.fit, with Shop by Razorpay to follow. It also links to Gmail, Google Calendar and Instagram. Users decide which connectors Muse can use and how much access each gets."
+        },
+        {
+          "type": "h2",
+          "text": "Safety and privacy claims"
+        },
+        {
+          "type": "p",
+          "text": "Meta says Muse runs on what it calls Muse Secure VM, a dedicated cloud computer that stores the data and credentials for connected services without visibility into users' passwords or payment methods. The company says the agent asks for approval before important actions such as sending an email or making a purchase, shows users everything it has done and plans to do next, and lets them decide what it remembers."
+        },
+        {
+          "type": "h2",
+          "text": "The WhatsApp competition backdrop"
+        },
+        {
+          "type": "p",
+          "text": "The India rollout lands in the middle of a dispute over access to WhatsApp for competing agents. NDTV noted that the launch comes days after Meta revoked access to WhatsApp for Instinct, a rival personal AI assistant. Instinct's founder, Noah Shinn, had said Meta would block the assistant on WhatsApp in the United States, India and most other markets from 14 December, while Europe, Brazil and Turkey were exempt, as Neural Daily News reported last week."
+        },
+        {
+          "type": "p",
+          "text": "In the UK, the Competition and Markets Authority on 14 December imposed interim measures ordering Meta to let third-party AI agents keep operating on WhatsApp while it investigates whether the company is favouring Muse, according to the regulator's published decision. No comparable order has been reported in India, one of WhatsApp's largest markets."
+        },
+        {
+          "type": "p",
+          "text": "India is a key test for Meta's agent strategy because WhatsApp is already the default messaging app for a large share of the country's smartphone users, giving Muse a distribution channel that independent agents on the platform no longer have in most markets. Meta says it will keep adding partners to the service."
+        }
+      ]
     }
   ];
 })();
