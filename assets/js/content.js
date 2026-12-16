@@ -10060,6 +10060,99 @@
           "text": "The raise keeps Databricks among the most valuable privately held technology companies and adds to a year of very large private funding rounds tied to AI. By open-sourcing its context layer, the company is betting that enterprises will want one governed source of business knowledge that works across agents from many vendors, rather than separate context stores inside each AI tool."
         }
       ]
+    },
+    /* ---- published 2026-12-16T14:45:42Z ---- */
+    {
+      "slug": "bytedance-seedance-2-6-ai-video-model-4k-flash-capcut",
+      "title": "ByteDance launches Seedance 2.6 AI video model with 4K output and Flash version",
+      "dek": "ByteDance unveiled Seedance 2.6 at Volcano Engine FORCE in Shanghai, with flagship and Flash versions, better editing and extension, and an API to follow.",
+      "category": "ai-models",
+      "subcat": "Video models",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SHANGHAI",
+      "dateISO": "2026-12-16T14:45:42Z",
+      "readMins": 2,
+      "tags": [
+        "ByteDance",
+        "Seedance 2.6",
+        "Volcano Engine",
+        "CapCut",
+        "Dreamina",
+        "AI video generation",
+        "Seedance 3.0"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "TechNode: ByteDance launches Seedance 2.6 with improved video editing and extension",
+          "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/"
+        },
+        {
+          "name": "Caixin Global: ByteDance launches Seedance 2.6 as AI video price war heats up",
+          "url": "https://www.caixinglobal.com/2026-12-16/bytedance-launches-seedance-26-as-ai-video-price-war-heats-up-102516191.html"
+        },
+        {
+          "name": "Dreamina: Seedance 2.6 model page",
+          "url": "https://dreamina.capcut.com/seedance/seedance-2-6"
+        },
+        {
+          "name": "@testingcatalog on X: ByteDance announced Seedance 2.6, coming soon on CapCut",
+          "url": "https://x.com/testingcatalog/status/2133211013977674055"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "ByteDance on Wednesday unveiled Seedance 2.6, a new version of its AI video-generation model, at its Volcano Engine FORCE conference in Shanghai, according to TechNode and Caixin. The model comes in a flagship version and a faster Flash version, and API access is due to follow the initial rollout."
+        },
+        {
+          "type": "p",
+          "text": "AI news account TestingCatalog said in a post on X that the flagship version can output 4K video, while Flash is aimed at quick drafts at 720p and 1080p, and that the model is coming soon to CapCut's web, desktop and mobile apps. TechNode reported that ByteDance plans to roll out the models this week."
+        },
+        {
+          "type": "h2",
+          "text": "What changes from Seedance 2.5"
+        },
+        {
+          "type": "p",
+          "text": "Compared with Seedance 2.5, the update improves motion stability, prompt adherence and consistency across shots, and strengthens reference-based generation, video editing and clip extension, TechNode reported. ByteDance is also pitching the release at professional production work, including character performance, editing, camera direction and visual effects."
+        },
+        {
+          "type": "p",
+          "text": "The Seedance 2.6 page on ByteDance's Dreamina platform says the model can generate videos of up to 30 seconds and supports multimodal reference-to-video generation. Users can combine up to 30 images, 10 videos and 10 audio clips, 50 files in total, including audio-only references. The page also lists native audio and video synchronisation, voice support in more than ten languages, timestamp-based editing of specific moments in existing footage, and multi-round video extension."
+        },
+        {
+          "type": "p",
+          "text": "ByteDance enlisted French director Luc Besson and Chinese action star Jet Li to promote the model through jointly created videos, Caixin reported. TechNode said Volcano Engine showed a martial arts short made with Jet Li featuring rapid movement, physical contact and complex camera work. Caixin said ByteDance did not disclose pricing for Seedance 2.6."
+        },
+        {
+          "type": "h2",
+          "text": "A crowded Chinese video-model race"
+        },
+        {
+          "type": "p",
+          "text": "The launch lands in an increasingly crowded field. Caixin counted at least four Chinese rivals that released upgraded video models in under three weeks: Sand.ai's MAGI-2 in late November, Alibaba's HappyWan on 8 December, a preview of Kuaishou's Kling 4.5 on 14 December and AIsphere's PixVerse V7 a day later. Caixin reported that PixVerse V7 ranked first on Artificial Analysis's text-to-video leaderboard as of Tuesday morning."
+        },
+        {
+          "type": "p",
+          "text": "Cost matters because short dramas dominate AI video use in China. Citing the country's broadcasting regulator, Caixin reported that nearly 550,000 microdramas were released in the first 10 months of 2026, with more than 94% made using AI."
+        },
+        {
+          "type": "p",
+          "text": "Seedance 2.0 launched in February and gained traction among microdrama producers, and a July upgrade to Seedance 2.5 added higher-resolution output and 30-second clips, according to Caixin."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "Volcano Engine president Tan Dai said the next major version, Seedance 3.0, is expected around next year's Spring Festival, TechNode reported. API pricing for Seedance 2.6 has not yet been announced."
+        }
+      ]
     }
   ];
 })();
