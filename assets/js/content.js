@@ -9453,7 +9453,7 @@
       "body": [
         {
           "type": "p",
-          "text": "Google has released Gemini Decision 2, the second version of its decision model built for the Gemini Decisions API, saying it is faster and more accurate than the first version and costs the same. The company announced the release on Monday in a Google blog post and in a post on X from its Google AI Studio account."
+          "text": "Google has released Gemini Decision 2, the second version of its decision model built for the Gemini Decisions API, saying it is faster and more accurate than the first version and costs the same. The company announced the release on Tuesday in a Google blog post and in a post on X from its Google AI Studio account."
         },
         {
           "type": "p",
