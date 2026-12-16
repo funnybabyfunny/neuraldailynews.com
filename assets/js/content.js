@@ -9686,6 +9686,103 @@
           "text": "Pressure is also coming from Congress. Rep. Maxine Waters has asked SEC Chair Paul Atkins to examine Trump's role in Huang's reinstatement, whether Nvidia's disclosures were adequate and whether any insider trading occurred, CNBC reported."
         }
       ]
+    },
+    /* ---- published 2026-12-16T08:24:22Z ---- */
+    {
+      "slug": "pentagon-50-billion-ai-computing-funding-request-congress",
+      "title": "Pentagon seeks about $50 billion from Congress for military AI computing power, Washington Post reports",
+      "dek": "The Trump administration is asking Congress for about $50 billion in extra Defense Department AI funding, mainly for computing power and secure data centres.",
+      "category": "ai-policy",
+      "subcat": "Policy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-16T08:24:22Z",
+      "readMins": 2,
+      "tags": [
+        "Pentagon",
+        "Department of Defense",
+        "AI infrastructure",
+        "Emil Michael",
+        "Congress",
+        "Data centers",
+        "NSA"
+      ],
+      "imageUrl": "assets/img/news/pentagon-50-billion-ai-computing-funding-request-congress.jpg",
+      "imageAlt": "Aerial view of the Pentagon building",
+      "imageCaption": "File photo: The Pentagon in Arlington, Virginia.",
+      "imageCredit": "TSGT CEDRIC H. RUDISILL, USAF via Wikimedia Commons (Public domain)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Washington Post on X: Trump administration asks Congress for about $50 billion in AI funding for the Pentagon",
+          "url": "https://x.com/washingtonpost/status/2133109917284221244"
+        },
+        {
+          "name": "The Washington Post: To boost AI capacity, Pentagon requests $50 billion for computing power",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/"
+        },
+        {
+          "name": "Anadolu Agency: Pentagon seeks additional $50B to expand AI computing capabilities",
+          "url": "https://aa.com.tr/en/americas/pentagon-seeks-additional-50b-to-expand-ai-computing-capabilities-report/4160789"
+        },
+        {
+          "name": "Breaking Defense: Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will 'be bummed'",
+          "url": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "The Trump administration is asking Congress for about $50 billion in additional AI-related funding for the Defense Department, The Washington Post reported late Tuesday, citing two current and two former U.S. officials. The money is meant to address shortages of computing power that are slowing efforts to bring AI into classified military and intelligence networks."
+        },
+        {
+          "type": "p",
+          "text": "The Post noted that the entire U.S. intelligence budget for the fiscal year that ended September 30 was $109 billion."
+        },
+        {
+          "type": "h2",
+          "text": "What the money would pay for"
+        },
+        {
+          "type": "p",
+          "text": "According to the Post's reporting, as summarised by Anadolu Agency, most of the funding would expand the computing capacity needed to use AI in military operations and in intelligence gathering and analysis. The request covers access to advanced commercial AI models and the construction of secure data centres equipped with high-performance chips."
+        },
+        {
+          "type": "p",
+          "text": "Some of the money could go toward government-controlled data centres where intelligence agencies could train AI models on classified information. The report also said access to the latest commercial models remains limited across national security agencies, with some staff relying on older versions."
+        },
+        {
+          "type": "p",
+          "text": "The Pentagon and the National Security Agency did not comment on the request, Anadolu reported."
+        },
+        {
+          "type": "h2",
+          "text": "Pentagon technology chief makes the case"
+        },
+        {
+          "type": "p",
+          "text": "Emil Michael, the Pentagon's under secretary for research and engineering, recently mentioned the $50 billion figure in an interview with Fox Business and described it as a fraction of private-sector AI spending. \"That's how we're going to fight wars. That's how we're going to do intelligence,\" Michael said, according to Anadolu. \"It's incredibly critical that Congress recognizes that.\""
+        },
+        {
+          "type": "p",
+          "text": "Earlier this month at the Reagan National Defense Forum, Michael told reporters that expanding AI computing infrastructure and autonomous capabilities were his two top priorities, Breaking Defense reported. The department's fiscal 2027 request included $46 billion for Sovereign AI Infrastructure, of which $29.5 billion would go to an \"AI Arsenal\" initiative to expand access to computing infrastructure and processors, according to Breaking Defense."
+        },
+        {
+          "type": "h2",
+          "text": "Uncertain path in Congress"
+        },
+        {
+          "type": "p",
+          "text": "Approval is far from certain. The administration's $1.5 trillion defense budget request has stalled. Breaking Defense reported that a $350 billion portion of the request depends on a separate reconciliation bill that lawmakers have not advanced, and that the package in its current form is likely dead, as Democrats take control of both chambers of Congress in early January."
+        },
+        {
+          "type": "p",
+          "text": "Former officials and industry experts quoted in the Post's reporting warned that shortages of specialised hardware and skilled construction workers, along with regulatory and energy requirements, could delay the new facilities even if the money is approved."
+        }
+      ]
     }
   ];
 })();
