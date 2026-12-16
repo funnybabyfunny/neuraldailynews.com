@@ -9500,6 +9500,95 @@
           "text": "Developers can call the model with the identifier gemini-decision-2 through the Gen AI SDK's decisions endpoint. Google's documentation includes migration notes for teams moving from Gemini Decision 1."
         }
       ]
+    },
+    /* ---- published 2026-12-16T02:30:41Z ---- */
+    {
+      "slug": "trump-rejects-global-ai-regulation-g20-miami-guardrails-china",
+      "title": "Trump rejects global AI regulation at G20, open to guardrails only with China",
+      "dek": "At the G20 in Miami, Trump said the US \"totally rejects\" a global AI regulatory regime but could agree guardrails with China, as Burnham, Lula and Macron pressed for rules.",
+      "category": "ai-policy",
+      "subcat": "Policy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "DORAL, FLORIDA",
+      "dateISO": "2026-12-16T02:30:41Z",
+      "readMins": 3,
+      "tags": [
+        "Donald Trump",
+        "G20",
+        "AI regulation",
+        "Xi Jinping",
+        "Andy Burnham",
+        "AI safety",
+        "China"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Trump rejects international oversight of AI at G20",
+          "url": "https://x.com/Reuters/status/2133023701801308326"
+        },
+        {
+          "name": "AP: Trump says he's open to AI guardrail talks but rejects broad global regulation",
+          "url": "https://apnews.com/article/trump-g20-energy-production-ai-352bf4ae9f84a5f7ffdd1d71f727cd84"
+        },
+        {
+          "name": "AFP: Trump open to AI guardrails, but only with China as other leaders voice concerns",
+          "url": "https://www.afp.com/en/trump-open-ai-guardrails-only-china-other-leaders-voice-concerns"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "US President Donald Trump told Group of 20 leaders on Tuesday that the United States would reject any global regime to regulate artificial intelligence, while leaving the door open to agreeing safeguards with China and possibly a few other countries, according to reports from Reuters, the Associated Press and AFP."
+        },
+        {
+          "type": "p",
+          "text": "The Associated Press reported that Trump said he \"totally rejects\" any effort to build a broad global regulatory framework for AI, even as several leaders at the summit, held at his Trump National Doral resort near Miami, pressed for stronger safeguards and warned of growing risks from the technology. Reuters said Beijing and European leaders urged broader cooperation to control the rapidly advancing technology."
+        },
+        {
+          "type": "h2",
+          "text": "A US-China track instead of a global one"
+        },
+        {
+          "type": "p",
+          "text": "Trump's position is that the two largest AI powers should lead any discussion of limits. Speaking at his closing press conference, shortly before a dinner with Chinese President Xi Jinping, he tied any US commitment directly to Beijing's choices. \"I want to find out now if they're going to do guardrails, we're going to do guardrails,\" he said, according to AFP. \"But if they're not going to do guardrails, we can't... We're leading China right now (on AI). Everybody knows that.\""
+        },
+        {
+          "type": "p",
+          "text": "AFP reported that Trump described guardrails as possibly \"the most important topic\" of the dinner, his fourth meeting with Xi this year. Washington and Beijing have agreed to pursue some form of AI cooperation, but without any breakthroughs so far. The two countries' AI sectors have taken different paths: China has focused on cheaper open models, while the US hosts the leading frontier labs, including OpenAI, Anthropic and Google."
+        },
+        {
+          "type": "p",
+          "text": "Xi said on Tuesday that AI development must remain \"people-centered\" and that the technology must \"be used for good,\" while calling for continued progress, AFP reported."
+        },
+        {
+          "type": "h2",
+          "text": "Other leaders push for binding rules"
+        },
+        {
+          "type": "p",
+          "text": "Trump's stance put him at odds with several of his counterparts. British Prime Minister Andy Burnham, whose government takes over the G20 presidency next year, said on Monday that forging global AI rules would be an urgent priority, and warned that the world could be \"weeks away\" from a dangerous AI incident. Brazilian President Luiz Inacio Lula da Silva called the current lack of regulation a \"recipe for disaster,\" and French President Emmanuel Macron told journalists after the summit: \"We should not wait for catastrophe to have real regulation.\""
+        },
+        {
+          "type": "p",
+          "text": "Burnham had acknowledged before the summit that getting Trump to agree to guardrails would \"be a challenge, definitely,\" according to AFP."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The administration has favoured a light-touch approach to AI, and AFP noted that the technology and the data centres that power it were a major issue in November's US midterm elections. With the UK now holding the G20 chair and making AI rules a headline goal, the split exposed in Miami sets up a year in which any multilateral AI framework is likely to be negotiated without US backing, unless a bilateral understanding with China changes Washington's position."
+        },
+        {
+          "type": "p",
+          "text": "Neither government had published details of any AI agreement from the Trump-Xi dinner at the time of writing."
+        }
+      ]
     }
   ];
 })();
