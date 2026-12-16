@@ -9708,10 +9708,6 @@
         "Data centers",
         "NSA"
       ],
-      "imageUrl": "assets/img/news/pentagon-50-billion-ai-computing-funding-request-congress.jpg",
-      "imageAlt": "Aerial view of the Pentagon building",
-      "imageCaption": "File photo: The Pentagon in Arlington, Virginia.",
-      "imageCredit": "TSGT CEDRIC H. RUDISILL, USAF via Wikimedia Commons (Public domain)",
       "featured": false,
       "trending": true,
       "breaking": false,
