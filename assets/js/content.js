@@ -10843,6 +10843,95 @@
           "text": "The filing is part of a growing effort to use the courts to rein in frontier AI development, Axios said, citing a separate lawsuit filed on Wednesday by four state attorneys general. The coalition said it would hold a rally on Thursday outside OpenAI's headquarters in San Francisco."
         }
       ]
+    },
+    /* ---- published 2026-12-17T12:44:23Z ---- */
+    {
+      "slug": "candiru-wechat-zero-click-exploit-ai-citizen-lab-badfriend",
+      "title": "Candiru built zero-click WeChat exploit with likely AI help, Citizen Lab says",
+      "dek": "Citizen Lab says Candiru built a zero-click exploit for WeChat on Android, and its vibe-coded control panel points to spyware makers using AI.",
+      "category": "ai-policy",
+      "subcat": "Security",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "TORONTO",
+      "dateISO": "2026-12-17T12:44:23Z",
+      "readMins": 3,
+      "tags": [
+        "Candiru",
+        "WeChat",
+        "Citizen Lab",
+        "Tencent",
+        "Spyware",
+        "Zero-click exploit",
+        "AI cybersecurity"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: Israeli firm Candiru used AI tools to exploit WeChat, researchers found",
+          "url": "https://x.com/business/status/2133539462151913680"
+        },
+        {
+          "name": "Citizen Lab: BADFRIEND, Candiru's in-the-wild zero-click exploit against Android WeChat users",
+          "url": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/"
+        },
+        {
+          "name": "WIRED: A zero-click spyware attack could use friend requests to hack your WeChat",
+          "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Israeli spyware vendor Candiru appears to have built a zero-click exploit that could take over WeChat's Android app, and the tool used to fire it shows signs of having been built with help from AI, according to a report published on Thursday by the Citizen Lab at the University of Toronto."
+        },
+        {
+          "type": "p",
+          "text": "The researchers say the attack required nothing from a target beyond opening WeChat. The report, titled BADFRIEND, calls it what may be the first public signal that well-known mercenary spyware companies are using large language models."
+        },
+        {
+          "type": "h2",
+          "text": "How the WeChat exploit worked"
+        },
+        {
+          "type": "p",
+          "text": "Citizen Lab says it found the tool in late September while tracking Candiru infrastructure. A server on an Israeli IP address exposed a page titled \"Panel – WeChat Server\", which the researchers describe as a vibe-coded control panel. It appeared to let any visitor fire the exploit at any WeChat number, although the researchers did not test that function. Publicly available logs on the server allowed them to reconstruct the attack."
+        },
+        {
+          "type": "p",
+          "text": "According to the report, the chain relied on six flaws: two on WeChat's servers, a URL validation bug and an XML attribute injection bug, and four in the Android app. The app flaws were an SQL injection in the friend-request flow, an SQL injection in the third-party SQLCipher library, a path traversal in WeChat's download code and a logic bug in its hash verification of downloads. An attacker would plant malformed data in an avatar URL, send a friend request, and use the resulting database writes to queue malicious downloads that run once the victim opens the app."
+        },
+        {
+          "type": "p",
+          "text": "The researchers say they ran the full chain end to end against WeChat 8.0.79 from WeChat's website and 8.0.77 from Google Play. Logs showed the server instance had been used against phone numbers in Israel, Finland, China and Yemen. Citizen Lab assessed that this instance was probably used for development, testing or demos rather than by a Candiru customer."
+        },
+        {
+          "type": "h2",
+          "text": "The AI question"
+        },
+        {
+          "type": "p",
+          "text": "The report bases its AI assessment on the panel's visual design and its unusually verbose logging. The authors say they cannot be certain how far AI helped Candiru find or chain the bugs, but that the complex interplay between multiple bugs suggests it is possible. They warn that frontier cyber capabilities could help spyware vendors build exploits faster for apps they know less well, lower barriers to entry and fragment the industry."
+        },
+        {
+          "type": "p",
+          "text": "Citizen Lab researcher Bill Marczak told WIRED that the attackers built the chain \"purely from semantic bugs or logic bugs\". Unlike memory-safety flaws, those cannot be designed away as a whole class. Senior researcher John Scott-Railton told the magazine there is \"probably a window of time where mercenary spyware companies are experimenting with AI tools and haven't entirely figured out how to use them yet\". Bloomberg also reported the findings."
+        },
+        {
+          "type": "p",
+          "text": "Tencent says WeChat and its Chinese version, Weixin, have more than 1.4 billion monthly active users. Candiru has been on the US Commerce Department's Entity List since 2021."
+        },
+        {
+          "type": "h2",
+          "text": "Patch status"
+        },
+        {
+          "type": "p",
+          "text": "Citizen Lab says it disclosed the chain to WeChat on October 1, 2026. WeChat quickly added a server-side mitigation, which the researchers confirmed was in place by at least October 10, and full client fixes shipped in the WeChat 8.0.80 family of releases. The researchers urge users to install the latest WeChat update."
+        }
+      ]
     }
   ];
 })();
