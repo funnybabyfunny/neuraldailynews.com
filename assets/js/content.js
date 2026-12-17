@@ -11120,6 +11120,111 @@
           "text": "The Justice Department has not announced any charges against Alice Huang or Kang Wei. The hearing was continuing at the time of publication."
         }
       ]
+    },
+    /* ---- published 2026-12-17T18:52:19Z ---- */
+    {
+      "slug": "mistral-5-nemochonk-nano-flash-open-weight-models-nvidia",
+      "title": "Mistral releases NemoChonk Nano and Flash open-weight models, pretrained with Nvidia",
+      "dek": "Mistral 5 Nano (95B, 6.7B active) and Flash (422B, 24B active) arrive as open-weight previews with 1M-token context, co-pretrained with Nvidia.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "PARIS",
+      "dateISO": "2026-12-17T18:52:19Z",
+      "readMins": 3,
+      "tags": [
+        "Mistral AI",
+        "NemoChonk",
+        "Mistral 5",
+        "Nvidia",
+        "Nemotron",
+        "Open-weight models",
+        "Hugging Face"
+      ],
+      "imageUrl": "assets/img/news/mistral-5-nemochonk-nano-flash-open-weight-models-nvidia.jpg",
+      "imageAlt": "Still from Mistral AI's NemoChonk launch video",
+      "imageCaption": "Image from Mistral AI's launch video for the NemoChonk models.",
+      "imageCredit": "Image: @MistralAI via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Mistral AI on X: Hello from Mistral 5 Nano and Flash, aka the NemoChonks",
+          "url": "https://x.com/MistralAI/status/2133629913743663493"
+        },
+        {
+          "name": "NVIDIA AI on X: NemoChonks trained on Nemotron 4 base models",
+          "url": "https://x.com/NVIDIAAI/status/2133635804648128539"
+        },
+        {
+          "name": "Hugging Face: NemoChonk-Flash-422B-A24B-Preview model card",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "Hugging Face: NemoChonk-Nano-95B-A7B-Preview model card",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "WIRED on X: Mistral says price makes up for gap with Chinese models",
+          "url": "https://x.com/WIRED/status/2133634781338317085"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Mistral AI on Thursday released two open-weight models, Mistral 5 Nano and Mistral 5 Flash, which the French lab calls the NemoChonks. Both were jointly pretrained with Nvidia as part of the Nemotron Coalition, and both are published on Hugging Face as previews."
+        },
+        {
+          "type": "p",
+          "text": "In its announcement on X, Mistral said that \"pound for pound\" they are the best open models ever released, and that they might be the best open or proprietary models in their weight class. Nvidia said the models were trained on its Nemotron 4 base models."
+        },
+        {
+          "type": "h2",
+          "text": "Two sizes, both mixture-of-experts"
+        },
+        {
+          "type": "p",
+          "text": "According to the Hugging Face model cards, NemoChonk Nano has 95.2 billion total parameters, of which 6.7 billion are active per token. It is quantised to MXFP4 and is listed as running on a single H100 or H200 GPU. Mistral says Nano delivers frontier-class intelligence at about a tenth of the size of the average frontier model, and claims it offers higher intelligence per dollar than any model available today, open or closed. The model card describes it as the first model Mistral jointly pretrained with Nvidia."
+        },
+        {
+          "type": "p",
+          "text": "NemoChonk Flash is larger, with 422.1 billion total and 24.1 billion active parameters. Its model card lists 8xH100, 4xH200, 2xB200 or 2xB300 as the required hardware. Mistral says Flash matches the latest models from DeepSeek, GLM and Qwen while being about 33% smaller, and that it outperforms every US-built open model."
+        },
+        {
+          "type": "p",
+          "text": "Both models have a 1 million token context window, accept text and image input with text output, and offer three reasoning effort settings: low, high and max. Both are released under the Mistral 5 Ecosystem Open-Weight License."
+        },
+        {
+          "type": "h2",
+          "text": "How the benchmarks compare"
+        },
+        {
+          "type": "p",
+          "text": "Mistral's Flash model card reports a score of 40.4 on the Artificial Analysis Intelligence Index v5.0.2 at max effort, against 40.6 for DeepSeek V4.1 Flash, 31.3 for GLM-5.3 and 38.0 for Amazon Ergo. On Artificial Analysis's Coding Agent Index, Flash scores 43.1, behind DeepSeek V4.1 Flash on 49.0 and ahead of GLM-5.3 on 40.1. On the preliminary Cyber Index, which covers defensive security tasks, Flash leads the listed models with 65.0."
+        },
+        {
+          "type": "p",
+          "text": "Mistral says Flash is particularly strong in agentic and coding workloads, including multi-step tool use. The company recommends running both previews through its own fork of the vLLM inference engine."
+        },
+        {
+          "type": "h2",
+          "text": "Context"
+        },
+        {
+          "type": "p",
+          "text": "The release comes as US and European labs try to win back developers from Chinese open-weight families such as DeepSeek, Qwen and GLM. In its post, Mistral framed the launch as bringing \"Europe and the US back to the open frontier\" together with Nvidia."
+        },
+        {
+          "type": "p",
+          "text": "WIRED reported that the new models are not as powerful as the leading Chinese offerings, but that Mistral argues their price makes up for that gap."
+        },
+        {
+          "type": "p",
+          "text": "Both models are labelled previews on Hugging Face. Mistral has not said when final versions will follow."
+        }
+      ]
     }
   ];
 })();
