@@ -11022,6 +11022,104 @@
           "text": "For AI developers and cloud providers in China, Bessent's comments suggest that access to US hardware will stay at least a generation behind the frontier. Nvidia and AMD's next product cycles will now effectively decide when the export ceiling moves."
         }
       ]
+    },
+    /* ---- published 2026-12-17T14:52:52Z ---- */
+    {
+      "slug": "lutnick-senate-hearing-alice-huang-indictment-nvidia-megaspeed-smuggling",
+      "title": "Lutnick tells Senate Alice Huang will be indicted 'very soon' in Nvidia chip smuggling probe",
+      "dek": "Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects Megaspeed's Alice Huang and Kang Wei to be indicted, and admitted Nvidia chips were smuggled.",
+      "category": "ai-policy",
+      "subcat": "Export controls",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-17T14:52:52Z",
+      "readMins": 2,
+      "tags": [
+        "Howard Lutnick",
+        "Alice Huang",
+        "Nvidia",
+        "Megaspeed",
+        "Export controls",
+        "Senate Banking Committee",
+        "BIS"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "TechCrunch: Lutnick testifies on Megaspeed delay as senators ask 'Who knew what and when?'",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+        },
+        {
+          "name": "AP: Lutnick says Alice Huang will soon be indicted",
+          "url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57"
+        },
+        {
+          "name": "Politico on X: Lutnick: Alice Huang to be indicted 'very soon'",
+          "url": "https://x.com/politico/status/2133574454651371708"
+        },
+        {
+          "name": "Fox News on X: Lutnick acknowledges chip smuggling",
+          "url": "https://x.com/FoxNews/status/2133575466422292949"
+        },
+        {
+          "name": "Washington Post on X: Lutnick expects indictments against Alice Huang",
+          "url": "https://x.com/washingtonpost/status/2133574981703401689"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "US Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday that he expects Alice Huang, the Megaspeed executive at the centre of the Nvidia chip-diversion scandal, to be indicted soon, as senators pressed him on how restricted AI accelerators reached China."
+        },
+        {
+          "type": "quote",
+          "text": "Based on what I know, I expect Alice Huang and her associate Kang Wei to be eventually, and I think very soon, indicted.",
+          "cite": "Howard Lutnick, Senate Banking Committee hearing, as reported by TechCrunch"
+        },
+        {
+          "type": "p",
+          "text": "Lutnick said the expected indictments would demonstrate the investigative work of the Bureau of Industry and Security (BIS), Commerce's export-enforcement arm, and the prosecutorial work of the Justice Department, according to TechCrunch. The Associated Press reported that he made the claim in what it described as fiery opening remarks. TechCrunch noted that the Commerce Department has no oversight over prosecutorial decisions at the Justice Department."
+        },
+        {
+          "type": "h2",
+          "text": "Smuggling acknowledged"
+        },
+        {
+          "type": "p",
+          "text": "Under questioning, Lutnick acknowledged that Nvidia chips had been smuggled into China. \"Smuggling happens… It's like saying drugs don't come into America,\" he said, according to Fox News."
+        },
+        {
+          "type": "p",
+          "text": "In written remarks posted earlier this week and cited by TechCrunch, Lutnick said BIS opened an investigation into Megaspeed in late 2024 and expanded it in 2025, and that Nvidia cut off Megaspeed's chip supply in June 2025 after BIS requested financial records. He said enforcement staff had grown by 50% over the past two years."
+        },
+        {
+          "type": "h2",
+          "text": "What senators want to know"
+        },
+        {
+          "type": "p",
+          "text": "Committee chairman Tim Scott, a South Carolina Republican, opened the hearing with a list of questions for the secretary, according to TechCrunch: when Commerce first learned China was accessing restricted Nvidia chips directly or remotely, when the State Department first warned about Megaspeed, whether four agency heads urged Commerce to add companies to the entity list, and why any action was delayed."
+        },
+        {
+          "type": "p",
+          "text": "Scott also asked what role Jeff Kessler, Commerce's under secretary for industry and security, played in those decisions, and whether commercial interests were given greater weight than national security. \"Who knew what and when?\" he asked."
+        },
+        {
+          "type": "h2",
+          "text": "Background"
+        },
+        {
+          "type": "p",
+          "text": "The hearing comes two weeks after the same committee questioned Nvidia chief executive Jensen Huang about his relationship with Alice Huang, whom US officials suspect of being a Chinese spy, and about the diversion of the company's advanced AI chips to China, TechCrunch reported. The case has put US export controls on frontier AI hardware, and Commerce's enforcement of them, under scrutiny in Congress."
+        },
+        {
+          "type": "p",
+          "text": "The Justice Department has not announced any charges against Alice Huang or Kang Wei. The hearing was continuing at the time of publication."
+        }
+      ]
     }
   ];
 })();
