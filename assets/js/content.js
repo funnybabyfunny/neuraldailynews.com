@@ -10354,6 +10354,103 @@
           "text": "The launch lands as companies deploy autonomous coding and browsing agents with access to production systems, and as security teams look for ways to audit what those agents actually do. Perplexity's documentation advises teams to pin the versioned model name for production thresholds and to run labelled examples from their own logs before choosing a model."
         }
       ]
+    },
+    /* ---- published 2026-12-17T00:17:47Z ---- */
+    {
+      "slug": "meta-muse-video-2-muse-image-2-launch-30-second-clips-api-pricing",
+      "title": "Meta launches Muse Video 2 and Muse Image 2 with 30-second clips, synced audio and API pricing",
+      "dek": "Meta's new Muse Video 2 generates clips up to 30 seconds with synchronised audio, and both models are available to developers through the Meta Model API.",
+      "category": "ai-models",
+      "subcat": "Video generation",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MENLO PARK",
+      "dateISO": "2026-12-17T00:17:47Z",
+      "readMins": 2,
+      "tags": [
+        "Meta",
+        "Muse Video 2",
+        "Muse Image 2",
+        "Meta AI",
+        "AI video generation",
+        "Instagram",
+        "WhatsApp"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "AI at Meta on X: Introducing Muse Video 2 and Muse Image 2",
+          "url": "https://x.com/AIatMeta/status/2133323393197887676"
+        },
+        {
+          "name": "Meta Newsroom: Tell Your Story With New Muse Image and Video Features",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+        },
+        {
+          "name": "Meta AI Research blog: Introducing Muse Video 2 and Muse Image 2",
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+        },
+        {
+          "name": "Meta Model API docs: Image and video generation",
+          "url": "https://dev.meta.ai/docs/media-generation"
+        },
+        {
+          "name": "The Verge: Meta says Muse Video 2 can generate and edit multiple clips from one prompt",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057864/meta-says-its-new-muse-video-2-model-can-generate-and-edit-multiple-clips-from-one-prompt"
+        },
+        {
+          "name": "@FirstSquawk on X: Meta Muse Video 2 generates clips up to 30 seconds",
+          "url": "https://x.com/FirstSquawk/status/2133324528105456052"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Meta has released Muse Video 2 and Muse Image 2, which it calls its most capable models for creating and editing video and images. The company announced the launch on Wednesday in a newsroom post and on X through its AI at Meta account."
+        },
+        {
+          "type": "h2",
+          "text": "What the models do"
+        },
+        {
+          "type": "p",
+          "text": "According to Meta, Muse Video 2 can generate individual clips of up to 30 seconds with audio synchronised to what happens on screen. For longer stories, the Muse app can turn a single request into a multi-scene video by generating several clips and stitching them together. Users can extend an existing clip with new footage that carries forward its motion, lighting and audio, and can supply images or videos as references to keep characters and style consistent from scene to scene."
+        },
+        {
+          "type": "p",
+          "text": "Muse Image 2 powers improved image generation and editing in Muse and Meta AI, which Meta says brings better realism to portraits, products, posters, places and illustrations. Meta also described a keyframe editing feature: a user can pick a timestamp in a video and describe a change, such as warmer lighting or a switch to a wide shot."
+        },
+        {
+          "type": "h2",
+          "text": "Pricing and developer access"
+        },
+        {
+          "type": "p",
+          "text": "Developers can use both models through the Meta Model API and Muse Code. Meta's AI research blog lists Muse Video 2 at $0.08 per second of input and output video and Muse Image 2 at $0.01 per image. The blog also showcases short films made by creators who had early access, and invites developers to point their own agents at a Muse Video 2 guide in Meta's documentation."
+        },
+        {
+          "type": "h2",
+          "text": "Rollout across Meta's apps"
+        },
+        {
+          "type": "p",
+          "text": "Meta said the models are rolling out on Instagram, Edits, WhatsApp and Messenger. On Instagram, users can turn a photo into a short styled video for Stories. Edits gets new effects, and the new image model improves creation and editing inside Meta AI chats on WhatsApp, Messenger and Instagram Direct. For advertisers, Meta said the models will power image generation in Advantage+ creative and video generation in Ads Creative Studio."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The launch puts Meta in direct competition with dedicated video-generation products from other labs, and it pairs consumer features with a priced public API. Folding the models into Meta's ad tools gives the company a direct commercial path for generative video across its advertising business."
+        },
+        {
+          "type": "p",
+          "text": "Meta did not publish benchmark comparisons in its newsroom announcement. The company says further details for developers are in the Meta Model API documentation."
+        }
+      ]
     }
   ];
 })();
