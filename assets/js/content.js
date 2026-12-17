@@ -10932,6 +10932,96 @@
           "text": "Citizen Lab says it disclosed the chain to WeChat on October 1, 2026. WeChat quickly added a server-side mitigation, which the researchers confirmed was in place by at least October 10, and full client fixes shipped in the WeChat 8.0.80 family of releases. The researchers urge users to install the latest WeChat update."
         }
       ]
+    },
+    /* ---- published 2026-12-17T13:45:23Z ---- */
+    {
+      "slug": "bessent-nvidia-h200-ceiling-ai-chip-sales-china-will-rise",
+      "title": "Bessent: Nvidia H200 is the most advanced AI chip the US will sell China, but the ceiling will rise",
+      "dek": "US Treasury Secretary Scott Bessent says Trump drew a hard line at Nvidia's H200 for China sales, though the cap will move up as newer chips arrive.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MIAMI",
+      "dateISO": "2026-12-17T13:45:23Z",
+      "readMins": 2,
+      "tags": [
+        "Scott Bessent",
+        "Nvidia H200",
+        "Nvidia",
+        "AMD",
+        "China",
+        "Export controls",
+        "TSMC",
+        "AI chips"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+          "url": "https://x.com/Reuters/status/2133544023415488727"
+        },
+        {
+          "name": "Reuters via Yahoo Finance: Nvidia's H200 is most advanced chip US will sell to China, Bessent says",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-h200-most-advanced-chip-093331368.html"
+        },
+        {
+          "name": "CNA: US caps AI chip sales to China at Nvidia's H200 level, says Treasury Secretary",
+          "url": "https://www.channelnewsasia.com/world/us-caps-ai-chip-sales-china-nvidias-h200-level-says-treasury-secretary-6722821"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "US Treasury Secretary Scott Bessent said the United States will not sell China AI chips more advanced than Nvidia's H200. He added that the ceiling is expected to rise as Nvidia and AMD release newer generations of processors, Reuters reported."
+        },
+        {
+          "type": "p",
+          "text": "Bessent made the remarks on Wednesday in an on-stage conversation at the America Business Forum in Miami. They are the clearest public statement yet of where the Trump administration is drawing the line on AI accelerator exports to China."
+        },
+        {
+          "type": "h2",
+          "text": "A \"very hard line\" at H200"
+        },
+        {
+          "type": "p",
+          "text": "\"They can't have our best things. They can't have our crown jewels,\" Bessent said, describing President Donald Trump's position, according to Reuters. He said Trump has drawn \"a very hard line\" at the H200, while less capable chips are \"far behind\"."
+        },
+        {
+          "type": "p",
+          "text": "Bessent argued that the US can keep its technological lead by selling lower-end chips to China and reinvesting the profits in more advanced processors. In practice, a ceiling tied to a specific product would move up as each new generation of US accelerators makes older parts relatively less capable."
+        },
+        {
+          "type": "h2",
+          "text": "Approved, but not shipping"
+        },
+        {
+          "type": "p",
+          "text": "The statement comes against a complicated background for the H200 in China. According to Reuters, the administration formally approved H200 exports to China in January, with conditions that included limits on military use. Nvidia has since said it is no longer shipping H200 chips to China, and Beijing has discouraged Chinese companies from buying them."
+        },
+        {
+          "type": "p",
+          "text": "Washington has restricted China's access to advanced semiconductors since 2022, citing concerns that the technology could strengthen Beijing's military. Chip export enforcement is also under political scrutiny this week: Reuters reported that Commerce Secretary Howard Lutnick was on Capitol Hill on Thursday to face questions about Nvidia chip smuggling to China and whether the Commerce Department, which oversees export controls, is doing enough to stop it."
+        },
+        {
+          "type": "h2",
+          "text": "Pushing production out of Taiwan"
+        },
+        {
+          "type": "p",
+          "text": "Bessent also addressed where chips are made. He said Taiwan produces 97% of the world's high-value chips and that Trump is committed to bringing 30% to 50% of that production to the United States, arguing that large fabs in Arizona would create jobs and strengthen economic security."
+        },
+        {
+          "type": "p",
+          "text": "Taiwan has resisted that goal. Reuters noted that the island's top tariff negotiator said in February that moving 40% of its chip production would be \"impossible\". TSMC, Nvidia's main manufacturing partner, confirmed on Thursday that it will spend $22.6 billion on a new Texas factory for advanced 2-nanometer chips, on top of its existing $265 billion investment in Arizona."
+        },
+        {
+          "type": "p",
+          "text": "For AI developers and cloud providers in China, Bessent's comments suggest that access to US hardware will stay at least a generation behind the frontier. Nvidia and AMD's next product cycles will now effectively decide when the export ceiling moves."
+        }
+      ]
     }
   ];
 })();
