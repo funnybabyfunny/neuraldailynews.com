@@ -10532,6 +10532,103 @@
           "text": "Anthropic, Apollo, Goldman and Blackstone declined to comment to Bloomberg, and Nvidia did not respond to requests for comment, the reports said."
         }
       ]
+    },
+    /* ---- published 2026-12-17T07:00:51Z ---- */
+    {
+      "slug": "200-million-stolen-nvidia-chips-recovered-los-angeles-fbi-investigation",
+      "title": "$200 million in stolen Nvidia AI chips recovered near Los Angeles as FBI weighs national security angle",
+      "dek": "Police east of Los Angeles recovered Nvidia chips worth more than $200 million from two stolen trailers. Federal agencies are now examining whether the heist links to wider chip trafficking.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "FONTANA, CALIFORNIA",
+      "dateISO": "2026-12-17T07:00:51Z",
+      "readMins": 3,
+      "tags": [
+        "Nvidia",
+        "AI chips",
+        "Cargo theft",
+        "FBI",
+        "Inland Empire",
+        "Export controls",
+        "Fontana"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: police recover more than $200 million in stolen Nvidia chips",
+          "url": "https://x.com/Reuters/status/2133444580871967154"
+        },
+        {
+          "name": "Reuters: California police nab more than $200 million in stolen Nvidia chips",
+          "url": "https://www.streetinsider.com/Reuters/California+police+nab+more+than+%24200+million+in+stolen+Nvidia+chips/27485177.html"
+        },
+        {
+          "name": "ABC7 Los Angeles: $200M Nvidia chip theft raises fears of wider trafficking operation",
+          "url": "https://abc7.com/story/ice-places-detainers-2-suspects-nvidia-chip-theft-case-inland-empire/20169019/"
+        },
+        {
+          "name": "Associated Press: California police chase uncovers more than $200M worth of stolen Nvidia chips",
+          "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Police in Southern California have recovered Nvidia chips with an estimated retail value of more than $200 million from two stolen tractor-trailers, Reuters reported, citing a statement from the Fontana Police Department and the Inland Empire Cargo Theft Task Force. Federal authorities are now investigating whether the theft was part of a larger chip trafficking operation, ABC7 Los Angeles reported on Thursday, citing two law enforcement sources."
+        },
+        {
+          "type": "h2",
+          "text": "How the chips were found"
+        },
+        {
+          "type": "p",
+          "text": "According to the police account reported by Reuters and ABC7, the case began on December 9, when Ontario police responded to a report of a tractor-trailer stolen from a truck stop. Fontana officers located the truck, and the driver allegedly fled, leading police on a pursuit along the 15 Freeway before pulling over a few miles away. Officers arrested the driver, a 25-year-old man, and recovered the truck, trailer and cargo."
+        },
+        {
+          "type": "p",
+          "text": "Investigators then identified two vehicles suspected of following the stolen rig and found a second stolen trailer in Palmdale, north-west of Los Angeles, which also contained Nvidia chips. A second man, aged 36, was arrested later. Police said they also prevented a third alleged theft before it took place, ABC7 reported."
+        },
+        {
+          "type": "p",
+          "text": "Both men were arraigned on Monday on state charges and pleaded not guilty to felony grand theft, with further hearings set for December 21 and 28 in Rancho Cucamonga, according to ABC7. The station reported that US Immigration and Customs Enforcement has lodged detainers against both men, and that there was no word yet on federal charges."
+        },
+        {
+          "type": "h2",
+          "text": "What is not yet known"
+        },
+        {
+          "type": "p",
+          "text": "Authorities have not said which Nvidia products were in the trailers, where the shipments were headed, or whether the two loads are connected to other recent thefts of Nvidia cargo, Reuters reported. The Associated Press said investigators were trying to determine whether the heist near one of the country's biggest cargo hubs was part of a wider scheme and who else may have been involved."
+        },
+        {
+          "type": "p",
+          "text": "The FBI is examining the case from a national security perspective, Reuters reported, citing Fox News. The FBI and the Department of Homeland Security did not immediately respond to Reuters' requests for comment."
+        },
+        {
+          "type": "h2",
+          "text": "Why AI chips are a target"
+        },
+        {
+          "type": "p",
+          "text": "Nvidia's data centre processors have become the core hardware for training and running large AI models, and demand from cloud providers and AI labs continues to exceed supply. That scarcity gives the chips a high resale value on secondary markets."
+        },
+        {
+          "type": "p",
+          "text": "The chips are also at the centre of US efforts to limit China's access to advanced computing. Washington restricts exports of Nvidia's most capable accelerators to China, and stolen or diverted hardware sits outside the controls that apply to legitimate shipments. That is why federal investigators are interested in where the cargo was going, not only in the theft itself."
+        },
+        {
+          "type": "p",
+          "text": "The value of the haul, more than $200 million across two trailers, illustrates how much computing power now moves through ordinary freight networks. Southern California's Inland Empire, home to large warehouse and distribution hubs serving the ports of Los Angeles and Long Beach, has long been a focus for cargo theft task forces."
+        },
+        {
+          "type": "p",
+          "text": "The next steps are the court hearings later this month and any decision by federal prosecutors on charges. Nvidia has not publicly commented on the recovery in the sources reviewed."
+        }
+      ]
     }
   ];
 })();
