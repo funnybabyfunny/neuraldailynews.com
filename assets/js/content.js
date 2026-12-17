@@ -10629,6 +10629,115 @@
           "text": "The next steps are the court hearings later this month and any decision by federal prosecutors on charges. Nvidia has not publicly commented on the recovery in the sources reviewed."
         }
       ]
+    },
+    /* ---- published 2026-12-17T08:25:32Z ---- */
+    {
+      "slug": "amazon-microsoft-join-white-house-accord-super-intelligence-ai-safety",
+      "title": "Amazon and Microsoft join White House Accord on Super Intelligence, Trump's voluntary AI safety pact",
+      "dek": "Amazon and Microsoft have signed the White House Accord on Super Intelligence, joining Google, Anthropic, Meta, OpenAI, Nvidia and xAI in Trump's voluntary frontier-AI safety pact.",
+      "category": "ai-policy",
+      "subcat": "Policy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-17T08:25:32Z",
+      "readMins": 3,
+      "tags": [
+        "White House Accord on Super Intelligence",
+        "Amazon",
+        "Microsoft",
+        "Donald Trump",
+        "AI safety",
+        "Frontier Model Forum",
+        "Brad Smith"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+          "url": "https://x.com/Reuters/status/2133468512752390401"
+        },
+        {
+          "name": "Reuters on X: Amazon and Microsoft will sign the White House Accord on Super Intelligence",
+          "url": "https://x.com/Reuters/status/2133406854185091199"
+        },
+        {
+          "name": "Reuters (via Investing.com): Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+          "url": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367"
+        },
+        {
+          "name": "CNBC: Microsoft and Amazon join Trump's voluntary AI safety pact",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+        },
+        {
+          "name": "American Presidency Project: White House Accord on Super Intelligence (text)",
+          "url": "https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Amazon and Microsoft have joined the White House Accord on Super Intelligence, the voluntary AI safety pact that six technology companies signed with President Donald Trump in September, after Trump said on Wednesday that he had given both companies the go-ahead, Reuters and CNBC reported."
+        },
+        {
+          "type": "p",
+          "text": "\"The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World's most important Technology Companies in September, has been a resounding success,\" Trump wrote on Truth Social, according to CNBC."
+        },
+        {
+          "type": "h2",
+          "text": "What the companies said"
+        },
+        {
+          "type": "p",
+          "text": "David Zapolsky, Amazon's chief global affairs and legal officer, said the company supports the accord because \"its focus on strong internal controls, independent assessment, and oversight builds on how we already work,\" Reuters reported. CNBC said Amazon plans to work with the other signatories through the Frontier Model Forum to develop industry safety standards."
+        },
+        {
+          "type": "p",
+          "text": "Microsoft President Brad Smith said the company is \"committed to implementing the Accord\" and looks forward to working with the government task force and its members, according to Reuters."
+        },
+        {
+          "type": "h2",
+          "text": "What the accord requires"
+        },
+        {
+          "type": "p",
+          "text": "The accord, dated September 29, 2026, was signed by Trump alongside Sundar Pichai of Google, Dario Amodei of Anthropic, Mark Zuckerberg of Meta, Greg Brockman of OpenAI, Jensen Huang of Nvidia and Elon Musk, who is listed on the document for xAI, according to the text published by the American Presidency Project."
+        },
+        {
+          "type": "p",
+          "text": "It asks every company training and deploying frontier models to put four layers of controls in place. First, internal controls to monitor the capabilities and alignment of models during training and deployment in areas such as cybersecurity, biosecurity and chemical threats, and to ensure models \"do not hack or access technical systems in unintended ways.\" Second, an internal team to check that those controls work and that problems are fixed. Third, an independent external auditor or evaluator to assess the controls. Fourth, an independent committee of the board to oversee the teams and auditors."
+        },
+        {
+          "type": "p",
+          "text": "The pact is not legally binding, though Trump has called it \"morally binding,\" Reuters reported. The text itself says that over time \"it may make sense to codify these steps into laws or regulations.\""
+        },
+        {
+          "type": "h2",
+          "text": "Deadlines for the original signatories"
+        },
+        {
+          "type": "p",
+          "text": "According to CNBC, the six original signatories agreed on December 3 to set up internal safety teams, hire outside auditors and publish implementation plans by December 31, and to have minimum internal control standards in place by January 31. Trump did not say whether Amazon and Microsoft would follow the same timetable."
+        },
+        {
+          "type": "p",
+          "text": "The commitments are overseen in coordination with the Super Intelligence Force, a federal AI task force chaired by Director of National Intelligence Jay Clayton, which met the original signatories on December 3, CNBC reported. In September, Trump signed an executive order directing federal agencies to use the term \"super intelligence\" in place of \"artificial intelligence\" in official communications."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "Microsoft and Amazon are two of the largest providers of cloud computing for AI and major backers of frontier labs, so their signatures widen the pact's reach across the industry. Smith has also pushed for binding rules: on December 8 he called on Congress to pass AI safety legislation in the first half of 2027, including giving the federal government authority to delay the release of advanced models deemed too dangerous, CNBC reported."
+        },
+        {
+          "type": "p",
+          "text": "Public concern remains high. A Reuters/Ipsos poll conducted September 17 to 20 found that 73% of respondents worry AI companies have not done enough to prevent AI from causing serious harm, Reuters reported. The next milestone for the original signatories is the December 31 deadline to publish their implementation plans."
+        }
+      ]
     }
   ];
 })();
