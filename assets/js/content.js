@@ -10451,6 +10451,87 @@
           "text": "Meta did not publish benchmark comparisons in its newsroom announcement. The company says further details for developers are in the Meta Model API documentation."
         }
       ]
+    },
+    /* ---- published 2026-12-17T02:31:04Z ---- */
+    {
+      "slug": "anthropic-17-billion-financing-nvidia-chips-goldman-apollo-blackstone",
+      "title": "Anthropic in talks for $17 billion debt financing to buy Nvidia chips via Goldman, Apollo, Blackstone",
+      "dek": "Anthropic is negotiating about $17 billion in financing to buy Nvidia chips, the first deal under Nvidia's $500 billion AI infrastructure lending platform, sources told Reuters and Bloomberg.",
+      "category": "ai-business",
+      "subcat": "Funding",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "NEW YORK",
+      "dateISO": "2026-12-17T02:31:04Z",
+      "readMins": 2,
+      "tags": [
+        "Anthropic",
+        "Nvidia",
+        "Goldman Sachs",
+        "Apollo Global Management",
+        "Blackstone",
+        "AI chips",
+        "Jensen Huang"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
+          "url": "https://x.com/Reuters/status/2133376647768236137"
+        },
+        {
+          "name": "Reuters via Investing.com: Anthropic in talks for $17 billion financing to buy Nvidia chips",
+          "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601"
+        },
+        {
+          "name": "The Business Times (Bloomberg): Anthropic seeks US$17 billion debt deal to buy Nvidia chips",
+          "url": "https://www.businesstimes.com.sg/companies-markets/anthropic-seeks-us17-billion-debt-deal-buy-nvidia-chips"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic is in talks to raise about $17 billion to buy chips from Nvidia, Reuters reported on Wednesday, citing a source familiar with the matter. The financing would come through Nvidia's $500 billion platform for funding AI infrastructure built on its hardware."
+        },
+        {
+          "type": "p",
+          "text": "Blackstone, Apollo Global Management and Goldman Sachs are the lenders in talks with Anthropic, the source told Reuters, adding that the deal is likely to be finalised in the new year. Bloomberg News, which first reported the talks, said the financing was at an early stage and that its size and structure could still change. According to The Business Times, which carried the Bloomberg report, it would be the first deal to come out of the Nvidia programme."
+        },
+        {
+          "type": "h2",
+          "text": "How Nvidia's lending platform works"
+        },
+        {
+          "type": "p",
+          "text": "Nvidia announced the initiative in August with six financial firms, including Goldman, Apollo and Blackstone, with the aim of raising more than $500 billion in outside capital for AI data centres that run on its chips. Chief executive Jensen Huang has said Nvidia has the option to backstop up to 25% of the deals."
+        },
+        {
+          "type": "p",
+          "text": "That support takes the form of a residual value agreement meant to make lenders more comfortable with borrowers that have weaker credit ratings, Bloomberg reported. It added that the backstop was smaller than one rival Broadcom offers through a similar programme, which has made such deals harder to put together."
+        },
+        {
+          "type": "h2",
+          "text": "Anthropic's growing compute bill"
+        },
+        {
+          "type": "p",
+          "text": "The talks add to a run of large compute deals for Anthropic. In October, Bank of America, Blackstone, Citigroup and Morgan Stanley agreed to provide $63 billion for Anthropic to buy Broadcom AI chips and networking equipment, Reuters reported. The company has disclosed about $895.4 billion in future commitments, nearly all of them for computing and AI infrastructure."
+        },
+        {
+          "type": "p",
+          "text": "Nvidia is also an Anthropic shareholder. It was one of seven companies that bought $26 billion of shares in a private placement alongside Anthropic's stock market listing last month, taking about $10 billion, according to Reuters."
+        },
+        {
+          "type": "p",
+          "text": "Arrangements in which suppliers invest in customers who then buy their products have fuelled investor concerns about \"circular financing\" in the AI industry, Reuters noted."
+        },
+        {
+          "type": "p",
+          "text": "Anthropic, Apollo, Goldman and Blackstone declined to comment to Bloomberg, and Nvidia did not respond to requests for comment, the reports said."
+        }
+      ]
     }
   ];
 })();
