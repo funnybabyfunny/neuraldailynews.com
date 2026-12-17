@@ -10738,6 +10738,111 @@
           "text": "Public concern remains high. A Reuters/Ipsos poll conducted September 17 to 20 found that 73% of respondents worry AI companies have not done enough to prevent AI from causing serious harm, Reuters reported. The next milestone for the original signatories is the December 31 deadline to publish their implementation plans."
         }
       ]
+    },
+    /* ---- published 2026-12-17T11:44:18Z ---- */
+    {
+      "slug": "advocacy-groups-ask-california-court-to-freeze-frontier-ai-at-openai-anthropic",
+      "title": "Advocacy groups ask California court to freeze frontier AI at OpenAI, Anthropic, Google, Meta, SpaceX",
+      "dek": "A motion for a preliminary injunction would bar five AI developers from building or releasing models more capable than their best systems as of 12 November.",
+      "category": "ai-policy",
+      "subcat": "Courts",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-17T11:44:18Z",
+      "readMins": 2,
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "Meta",
+        "SpaceX",
+        "Public Citizen",
+        "Alliance for Secure AI",
+        "AI lawsuit",
+        "Frontier AI",
+        "California"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Axios on X: Advocacy groups ask California court to freeze frontier AI models",
+          "url": "https://x.com/axios/status/2133505249285435662"
+        },
+        {
+          "name": "Axios: Exclusive: Advocacy groups ask court to freeze frontier AI",
+          "url": "https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction"
+        },
+        {
+          "name": "The Alliance for Secure AI: press release announcing the lawsuit",
+          "url": "https://secureainow.org/press-release/alliance-for-secure-ai-nonprofit-coalition-sue-ai-companies-to-freeze-advanced-ai-systems-that-can-escape-human-control/"
+        },
+        {
+          "name": "Decrypt: OpenAI, Anthropic, Google and other AI giants face lawsuit demanding development freeze",
+          "url": "https://decrypt.co/383270/openai-anthropic-google-ai-giants-lawsuit-development-freeze"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "A coalition of advocacy groups suing five of the largest AI developers has asked a California court to temporarily stop them from developing or deploying more capable frontier models, according to a filing first reported by Axios on Thursday."
+        },
+        {
+          "type": "p",
+          "text": "If granted, the preliminary injunction would require Anthropic, Google, Meta, OpenAI and SpaceX to stop work on unreleased models whose capabilities go beyond what they had as of the date of the underlying complaint, Axios reported. The groups are also asking the court to halt further automation of AI research and development."
+        },
+        {
+          "type": "h2",
+          "text": "Who is suing and why"
+        },
+        {
+          "type": "p",
+          "text": "The plaintiffs are the Irreplaceable Education Fund, Public Citizen, the Heat Initiative and The Alliance for Secure AI. They filed suit on 12 November in the Superior Court of California, County of San Francisco, invoking the state's Unfair Competition Law and arguing that the companies are creating a public nuisance that threatens public health, safety and property, according to the Alliance's announcement of the case."
+        },
+        {
+          "type": "p",
+          "text": "According to Decrypt's reporting on the 63-page complaint, the groups seek an order \"forbidding Defendants from developing or deploying AI systems more capable than their most capable systems as of the date of this Complaint.\" Decrypt noted that this would not necessarily shut down existing products such as ChatGPT, Claude or Gemini, but would effectively cap the technology at its November level."
+        },
+        {
+          "type": "p",
+          "text": "The new motion argues that continued advances could cause catastrophic harm before the underlying case is resolved, Axios reported."
+        },
+        {
+          "type": "quote",
+          "text": "They have to stop developing and releasing new frontier models. They can use what they have currently developed, but not as of the date of the complaint.",
+          "cite": "Matthew Platkin, former New Jersey Attorney General and counsel for the plaintiffs, to Axios"
+        },
+        {
+          "type": "p",
+          "text": "Axios reported that the injunction could force OpenAI to withdraw GPT-6.3 Astra, which it said was released on 11 December."
+        },
+        {
+          "type": "h2",
+          "text": "Open questions"
+        },
+        {
+          "type": "p",
+          "text": "Axios noted it is unclear how a capability baseline would be established, including whether companies would have to disclose internal capabilities, who would independently judge whether a new model exceeds the threshold, and how a court would enforce such an order."
+        },
+        {
+          "type": "p",
+          "text": "The companies have said they support strong government oversight of AI and that safety systems need to keep pace as models become more capable, Axios reported, pointing to pre-release testing for dangerous capabilities, published findings and independent evaluators."
+        },
+        {
+          "type": "p",
+          "text": "Platkin told Axios he believes the relief is \"well within the court's powers,\" while adding that Congress and the federal government should also create a regulatory regime."
+        },
+        {
+          "type": "h2",
+          "text": "A wider legal push"
+        },
+        {
+          "type": "p",
+          "text": "The filing is part of a growing effort to use the courts to rein in frontier AI development, Axios said, citing a separate lawsuit filed on Wednesday by four state attorneys general. The coalition said it would hold a rally on Thursday outside OpenAI's headquarters in San Francisco."
+        }
+      ]
     }
   ];
 })();
