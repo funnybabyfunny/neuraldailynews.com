@@ -11225,6 +11225,103 @@
           "text": "Both models are labelled previews on Hugging Face. Mistral has not said when final versions will follow."
         }
       ]
+    },
+    /* ---- published 2026-12-17T19:54:41Z ---- */
+    {
+      "slug": "thinking-machines-inkling-interaction-launch-mira-murati-playground-api",
+      "title": "Thinking Machines launches Inkling Interaction, Mira Murati's real-time AI model, free in the US",
+      "dek": "Mira Murati's Thinking Machines Lab opened its real-time Inkling Interaction model in a free US playground, with an Interaction API waitlist for developers.",
+      "category": "ai-models",
+      "subcat": "Multimodal",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-17T19:54:41Z",
+      "readMins": 3,
+      "tags": [
+        "Thinking Machines Lab",
+        "Mira Murati",
+        "Inkling Interaction",
+        "Inkling 2",
+        "Real-time AI",
+        "Voice AI",
+        "MCP"
+      ],
+      "imageUrl": "assets/img/news/thinking-machines-inkling-interaction-launch-mira-murati-playground-api.jpg",
+      "imageAlt": "Still from the Inkling Interaction demo",
+      "imageCaption": "Still from Thinking Machines' Inkling Interaction demo video.",
+      "imageCredit": "Image: @thinkymachines via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Thinking Machines on X: Try Inkling Interaction in the playground today",
+          "url": "https://x.com/thinkymachines/status/2133650013649785008"
+        },
+        {
+          "name": "Thinking Machines on X: demo thread, steer it as you go",
+          "url": "https://x.com/thinkymachines/status/2133650012282540530"
+        },
+        {
+          "name": "Mira Murati on X: Inkling Interaction is a step towards AI that can work with us",
+          "url": "https://x.com/miramurati/status/2133650714086056393"
+        },
+        {
+          "name": "Thinking Machines Interaction Playground",
+          "url": "https://playground.thinkingmachines.ai"
+        },
+        {
+          "name": "Thinking Machines Lab: Interaction Models research preview (May 2026)",
+          "url": "https://thinkingmachines.ai/blog/interaction-models/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Thinking Machines Lab, the AI startup led by former OpenAI chief technology officer Mira Murati, on Thursday opened public access to Inkling Interaction, a real-time model that listens, watches and responds while a conversation is still going on."
+        },
+        {
+          "type": "p",
+          "text": "The company said in a thread on X that the model is available in its Interaction Playground today, free for anyone aged 18 or older in the United States. Developers can join a waitlist for an Interaction API."
+        },
+        {
+          "type": "p",
+          "text": "\"Inkling Interaction is a step towards AI that can work with us this way,\" Murati wrote on X, describing a style of collaboration in which \"ideas grow as we riff and build on each other's thoughts.\""
+        },
+        {
+          "type": "h2",
+          "text": "What the model does"
+        },
+        {
+          "type": "p",
+          "text": "In its demos, Thinking Machines showed users steering the model mid-conversation. In one clip it translates from Italian, switches to the voice of a sports commentator, checks the weather and then asks the user to turn on their camera to see whether they are dressed for it."
+        },
+        {
+          "type": "p",
+          "text": "The company says the model is always on: it follows what the user is saying, seeing and doing, so it knows when to jump in and when to hold back. In other demos it helps write a song over a shared screen, suggesting chords, melody and drums, and talks a user through changing a setting on a Mac, speaking up when they take a wrong turn. Thinking Machines says it can also act in real time by making tool calls through the Model Context Protocol (MCP)."
+        },
+        {
+          "type": "p",
+          "text": "The playground lists Inkling 2 Small as the backend model. Built-in tools include lists and notes, tables and charts, web search, a build tool for 3D models, webpages and spreadsheets, a clock and weather. Users get up to 15 calls a day, each lasting up to six minutes, and the page states that calls, including voice, camera and screen, are recorded and monitored for safety."
+        },
+        {
+          "type": "h2",
+          "text": "From research preview to product"
+        },
+        {
+          "type": "p",
+          "text": "Thinking Machines first described interaction models in a research preview on 11 May 2026. In that post it said such models handle interaction natively rather than through external scaffolding, continuously taking in audio, video and text while they think, respond and act. The company said it trained its interaction model from scratch, using what it called a multi-stream, micro-turn design."
+        },
+        {
+          "type": "p",
+          "text": "The lab argued then that today's frontier models are optimised for autonomous, long-running work and leave little room for people to stay in the loop. Inkling Interaction is its first attempt to put that idea in front of the public."
+        },
+        {
+          "type": "p",
+          "text": "The launch puts Thinking Machines into the race for real-time voice and video assistants, a field in which Google, OpenAI and Meta have all shipped live speech models. The company has not published pricing for the Interaction API, and access outside the US has not been announced."
+        }
+      ]
     }
   ];
 })();
