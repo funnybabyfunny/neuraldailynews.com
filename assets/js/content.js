@@ -12016,6 +12016,103 @@
           "text": "The revelations come a day after lawmakers questioned Lutnick in the Senate over allegations of interference in chip-smuggling enforcement. Both Nvidia CEO Jensen Huang and Teter have testified to lawmakers in recent weeks. Kessler has not responded publicly to two requests to testify from the House Foreign Affairs Committee and the House select committee on China, which Reuters reported lawmakers are likely to renew when Democrats take control of Congress next month."
         }
       ]
+    },
+    /* ---- published 2026-12-18T18:58:47Z ---- */
+    {
+      "slug": "openai-launches-gpt-live-1-2-full-duplex-video-chatgpt-codex-api",
+      "title": "OpenAI launches GPT-Live-1.2 with full-duplex live video in ChatGPT, Codex and API",
+      "dek": "OpenAI rolls out GPT-Live-1.2 with real-time camera and screen sharing, 15 new ChatGPT voices, and API pricing from $0.05 per minute.",
+      "category": "ai-models",
+      "subcat": "Voice & Video Models",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-18T18:58:47Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "GPT-Live-1.2",
+        "ChatGPT",
+        "Codex",
+        "Voice AI",
+        "Multimodal AI"
+      ],
+      "imageUrl": "assets/img/news/openai-launches-gpt-live-1-2-full-duplex-video-chatgpt-codex-api.jpg",
+      "imageAlt": "Exterior view of the Pioneer Building in San Francisco",
+      "imageCaption": "File photo: The Pioneer Building in San Francisco, where OpenAI has operated offices.",
+      "imageCredit": "HaeB via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": true,
+      "sources": [
+        {
+          "name": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "name": "OpenAI API Documentation: GPT-Live-1.2 model and pricing",
+          "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+        },
+        {
+          "name": "@OpenAI on X: GPT-Live-1.2 launch announcement",
+          "url": "https://x.com/OpenAI/status/2133960979360985268"
+        },
+        {
+          "name": "@OpenAIDevs on X: GPT-Live-1.2 API and Codex availability",
+          "url": "https://x.com/OpenAIDevs/status/2133961310098583746"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI on Friday released GPT-Live-1.2, an updated real-time voice model that adds native support for full-duplex live video across ChatGPT, Codex, Dots and the OpenAI API, the company announced on its blog and in posts on X."
+        },
+        {
+          "type": "p",
+          "text": "Building on the full-duplex audio architecture introduced with GPT-Live-1, the new model can listen, speak and process live video frames simultaneously rather than waiting for turn-by-turn pauses. During a session, GPT-Live-1.2 continuously analyzes speech alongside camera feeds or a shared mobile screen, deciding when to respond aloud and when to delegate more complex reasoning tasks to OpenAI's frontier models, according to the company."
+        },
+        {
+          "type": "h2",
+          "text": "Availability and new voices"
+        },
+        {
+          "type": "p",
+          "text": "GPT-Live-1.2 is now the default voice model in ChatGPT, Codex and Dots for Plus, Pro, Business and Enterprise subscribers. Live video and phone screen sharing are available immediately in ChatGPT on iOS and Android for those paid tiers, replacing the older Advanced Voice engine that OpenAI said it retired earlier this month."
+        },
+        {
+          "type": "p",
+          "text": "For Free and Go users in ChatGPT, OpenAI rolled out GPT-Live-1.2 Quip as the default voice model, citing stronger intelligence, audio perception and instruction following than GPT-Live-1.1. The release also adds 15 new voices to ChatGPT across UK, Indian, Australian and Irish English, Egyptian Arabic, Mandarin Chinese, Spain Spanish and Turkish, bringing the consumer catalog to 41 voices across 11 languages."
+        },
+        {
+          "type": "h2",
+          "text": "API pricing, benchmarks and early partner tests"
+        },
+        {
+          "type": "p",
+          "text": "Developers can access the model under the identifier gpt-live-1.2 through the Live API's v1/live/sessions WebRTC endpoint, which supports audio, text and video inputs alongside audio and text outputs, streaming and function calling. According to OpenAI's API documentation, active audio sessions are priced at $0.05 per minute, active sessions with video cost $0.07 per minute and standby time is $0.02 per minute, with backend model and tool usage billed separately. Ten new API voices expand the developer lineup to 40, and a new speech_eagerness parameter lets builders tune how quickly the model chimes in during pauses."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI said GPT-Live-1.2 beat or tied every other evaluated model on four of five video benchmarks and outperformed every tested rival on four of five voice benchmarks, including a 50.6% score on the WEB+EGO subset of ProactiveVideoQA. In early partner trials published by OpenAI, Fin staff machine learning scientist Alihan Zihna said the model reduced voice-generation hallucinations by an order of magnitude and improved answer reliability by about 20% over GPT-Live-1.1."
+        },
+        {
+          "type": "quote",
+          "text": "What impressed us about GPT-Live-1.2 was how reliably it turned conversation into action. In our tests, GPT-Live-1.2 successfully delegated 79 of 80 spoken requests to Breeze for action in the CRM.",
+          "cite": "Mehmet Aydar, Software Engineer at HubSpot, in OpenAI's launch announcement"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI also highlighted accessibility testing with Be My Eyes, which has been evaluating GPT-Live-1.2 to give blind and low-vision users real-time spoken guidance about their surroundings."
+        },
+        {
+          "type": "h2",
+          "text": "Safety and known limitations"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI said it added video-input safety training and evaluations using filmed and synthetic footage, reporting that GPT-Live-1.2 outperformed GPT-Live-1.1 on most audio safety evaluations and beat Advanced Voice Mode on video safety tests. The company cautioned, however, that live video remains imperfect: the model can still miss rapid movements, misread small text or mistakenly claim a user completed a skipped step."
+        }
+      ]
     }
   ];
 })();
