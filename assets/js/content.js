@@ -11661,6 +11661,104 @@
           "text": "Prosecutors in Hsinchu have not publicly disclosed the exact chip counts or final destinations of the missing components while the criminal investigation continues."
         }
       ]
+    },
+    /* ---- published 2026-12-18T12:37:16Z ---- */
+    {
+      "slug": "gpt-6-3-astra-first-week-openrouter-spend-opus-5-5-gemini-4-neon",
+      "title": "GPT-6.3 Astra Briefly Tops US Developer Spend on OpenRouter in First Week, Trails Opus 5.5",
+      "dek": "First-week OpenRouter spend data shows OpenAI's GPT-6.3 Astra closing in on Google's Gemini 4 Neon and briefly passing Claude Opus 5.5 among US developers.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-18T12:37:16Z",
+      "readMins": 2,
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "OpenRouter",
+        "Anthropic",
+        "Claude Opus 5.5",
+        "Google",
+        "Gemini 4 Neon"
+      ],
+      "imageUrl": "assets/img/news/gpt-6-3-astra-first-week-openrouter-spend-opus-5-5-gemini-4-neon.jpg",
+      "imageAlt": "Chart released by OpenRouter comparing first-week spend across OpenAI GPT-6.3 Astra, Google Gemini 4 Neon, and Anthropic Claude Opus 5.5",
+      "imageCaption": "OpenRouter chart comparing first-week API spend on OpenAI's GPT-6.3 Astra against Anthropic's Claude Opus 5.5 and Google's Gemini 4 Neon.",
+      "imageCredit": "Chart: OpenRouter via X",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "OpenRouter on X: First-week GPT-6.3 Astra spend across Anthropic, Google, and OpenAI (1/4)",
+          "url": "https://x.com/OpenRouter/status/2133902631903039833"
+        },
+        {
+          "name": "OpenRouter on X: First 7 days flagship model comparison (2/4)",
+          "url": "https://x.com/OpenRouter/status/2133902648931926363"
+        },
+        {
+          "name": "OpenRouter on X: US developer spend briefly overtakes Opus 5.5 (3/4)",
+          "url": "https://x.com/OpenRouter/status/2133902666170572842"
+        },
+        {
+          "name": "OpenRouter on X: GPT-6.3 Astra spend share within OpenAI family (4/4)",
+          "url": "https://x.com/OpenRouter/status/2133902682868089196"
+        },
+        {
+          "name": "CNBC: OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+        },
+        {
+          "name": "OpenRouter: Google Gemini 4 Neon model page",
+          "url": "https://openrouter.ai/google/gemini-4-neon"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI's flagship GPT-6.3 Astra model has quickly gained traction among API developers in its first week on the market, approaching Google's Gemini 4 Neon in total platform spend on OpenRouter while remaining well behind Anthropic's Claude Opus 5.5, according to usage data published Friday by the multi-model routing platform."
+        },
+        {
+          "type": "p",
+          "text": "In a four-part analysis posted on X on December 18, OpenRouter examined all customer spend across Anthropic, Google, and OpenAI models on its platform during the first seven days following GPT-6.3 Astra's December 11 release. While overall spend on the new OpenAI model still trails Opus 5.5 by a wide margin, OpenRouter noted that developer spending typically takes more than a week to ramp up after a launch."
+        },
+        {
+          "type": "h2",
+          "text": "US developers react quickly to the launch"
+        },
+        {
+          "type": "p",
+          "text": "When OpenRouter compared the first seven days of each flagship model on a like-for-like basis, GPT-6.3 Astra ranked as a clear second. Narrowing the dataset specifically to US developers produced an even sharper early spike: GPT-6.3 Astra briefly overtook Claude Opus 5.5 as the highest-spend model among the three frontier labs, a shift OpenRouter attributed to developer spend being more reactive to new releases."
+        },
+        {
+          "type": "p",
+          "text": "Within OpenAI's own lineup, the platform reported that GPT-6.3 Astra captured spend share substantially faster than its predecessors, GPT-6.2 Astra and GPT-6.2 Sol. OpenRouter said the model has a strong chance of becoming the top OpenAI model by spend on the platform within the coming days."
+        },
+        {
+          "type": "h2",
+          "text": "Rebounding after GPT-6.2 Astra"
+        },
+        {
+          "type": "p",
+          "text": "The early API adoption figures offer an initial market test for OpenAI after GPT-6.2 Astra, launched a month earlier, drew a lukewarm response from users. OpenAI introduced GPT-6.3 Astra on December 11 across ChatGPT, its Codex coding assistant, and its API under the model identifier gpt-6.3-astra, emphasizing coding, professional work, visual design, and native audio and motion perception."
+        },
+        {
+          "type": "quote",
+          "text": "Clearly, there was stuff people didn't like about 6.2. There were things people liked, which is that it had really spiky brilliance, but there were things people missed, that they wanted it to be easy to work with, to write more clearly, to have better intent understanding, and we worked very hard to address that feedback.",
+          "cite": "Sam Altman, OpenAI CEO, December 11 press briefing reported by CNBC"
+        },
+        {
+          "type": "p",
+          "text": "Competition for developer and enterprise budgets has intensified across the major labs. Anthropic completed the largest initial public offering on record last month, while OpenAI is preparing for a widely expected IPO next year, according to CNBC. Google, meanwhile, released Gemini 4 Neon on November 18 targeting coding and agentic workflows, priced on OpenRouter at $3 per million input tokens and $15 per million output tokens with a 1-million-token context window."
+        },
+        {
+          "type": "p",
+          "text": "Whether GPT-6.3 Astra can sustain its early US developer momentum and narrow Claude Opus 5.5's lead in global API spend will become clearer over the coming weeks as production teams finish evaluating the model."
+        }
+      ]
     }
   ];
 })();
