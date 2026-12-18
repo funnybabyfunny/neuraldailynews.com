@@ -12113,6 +12113,96 @@
           "text": "OpenAI said it added video-input safety training and evaluations using filmed and synthetic footage, reporting that GPT-Live-1.2 outperformed GPT-Live-1.1 on most audio safety evaluations and beat Advanced Voice Mode on video safety tests. The company cautioned, however, that live video remains imperfect: the model can still miss rapid movements, misread small text or mistakenly claim a user completed a skipped step."
         }
       ]
+    },
+    /* ---- published 2026-12-18T19:58:57Z ---- */
+    {
+      "slug": "nvidia-unveils-supersonic-open-source-humanoid-foundation-model",
+      "title": "Nvidia Unveils SuperSONIC Open-Source Foundation Model for Humanoid Robots",
+      "dek": "Nvidia researchers introduced SuperSONIC, a unified humanoid foundation model combining whole-body control, vision, and RL post-training, with plans to open-source the model and tablet app.",
+      "category": "robotics",
+      "subcat": "Robotics",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SANTA CLARA",
+      "dateISO": "2026-12-18T19:58:57Z",
+      "readMins": 3,
+      "tags": [
+        "Nvidia",
+        "SuperSONIC",
+        "Humanoid Robots",
+        "Jim Fan",
+        "GR00T",
+        "Open Source",
+        "Robotics"
+      ],
+      "imageUrl": "assets/img/news/nvidia-unveils-supersonic-open-source-humanoid-foundation-model.jpg",
+      "imageAlt": "Exterior view of the Endeavor building at Nvidia's headquarters in Santa Clara, California.",
+      "imageCaption": "File photo: The Endeavor building at Nvidia's headquarters in Santa Clara, California.",
+      "imageCredit": "Crocodiletiger~commonswiki via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Linxi “Jim” Fan on X: SuperSONIC announcement and open-source commitment",
+          "url": "https://x.com/DrJimFan/status/2134010475092566277"
+        },
+        {
+          "name": "NVlabs Project Page: SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation",
+          "url": "https://nvlabs.github.io/SuperSONIC/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Nvidia researchers introduced SuperSONIC on December 18, 2026, a unified humanoid foundation model designed to perform perceptive locomotion and manipulation tasks zero-shot outside controlled lab settings. The team, led by Zhengyi Luo, Linxi “Jim” Fan, and Yuke Zhu, said it plans to open-source SuperSONIC and release an accompanying tablet control app."
+        },
+        {
+          "type": "quote",
+          "text": "Meet SuperSonic, a single humanoid foundation model that simply works out of the box, zero-shot, in the wild. We’re going to OPEN-source everything, just in time for you to unleash SOTA humanoids in your backyard!",
+          "cite": "Linxi “Jim” Fan, Nvidia researcher, in a post on X"
+        },
+        {
+          "type": "p",
+          "text": "According to the project’s technical documentation published on NVlabs, SuperSONIC pairs a hierarchical architecture with large-scale simulation and real-world teleoperation data on the G1 humanoid platform. The stack runs onboard an Nvidia Jetson Thor computer inside the robot’s backpack, paired with a Luxonis OAK-D W camera on a three-axis GEAR neck and i2RT YAM Linear 4310 grippers."
+        },
+        {
+          "type": "h2",
+          "text": "Three-Tier Control and RL Post-Training"
+        },
+        {
+          "type": "p",
+          "text": "At the base of the stack, System 0 acts as a single whole-body controller trained in Isaac Lab across four task groups totaling 1,442,473 clips, or roughly 3,328 hours of motion data. The researchers ran 524,288 simulations in parallel across 256 GPUs using proximal policy optimization to update targets for 29 body joints at 50 Hz, guided by motion tokens and 32-dimensional intention tokens."
+        },
+        {
+          "type": "p",
+          "text": "Above it, System 1 serves as a perceptive policy trained on 8,827.9 hours of simulation data across 3,347,559 episodes and 1,467.5 hours of real-world teleoperation. Planning 80 steps (1.6 seconds) ahead from camera views and body state, the team demonstrated two System 1 variants: a flow-matching policy built on GR00T 2 Lightning using a 2-billion-parameter Cosmos Predict 2.5 transformer, and a grouped autoregressive policy based on Qwen3.5-9B."
+        },
+        {
+          "type": "p",
+          "text": "The team post-trained System 1 in simulation with group relative policy optimization (GRPO) and Flow-GRPO across 2,073,600 scheduled rollouts while keeping System 0 fixed. In simulation benchmarks for the flow-matching policy, post-training lifted placement success from 77.7% to 96.1%, pickup success from 82.7% to 86.8%, and completion across wide stairs, curved stairs, and curbs from 78.5% to 90.9%."
+        },
+        {
+          "type": "h2",
+          "text": "Real-World Benchmarks and Agentic Control"
+        },
+        {
+          "type": "p",
+          "text": "In physical evaluations on the G1, SuperSONIC achieved a 97% navigation success rate across 184 runs in two rooms unseen during training, relying solely on simulated navigation demonstrations. On staircases outside the lab, the robot completed 171 of 176 flights (97.2%), alongside 99 of 100 trials in lab tests."
+        },
+        {
+          "type": "p",
+          "text": "SuperSONIC also stood up from the ground in 40 of 40 trials spanning face-down, face-up, and random starting poses, with median recovery times of 4.2 seconds from face down and 8.2 seconds from face up. By comparison, the earlier SONIC controller failed to recover from any of the 40 poses. On held-out motion tracking, System 0 reached 95.2% success across 73,076 PHUMA motions."
+        },
+        {
+          "type": "p",
+          "text": "At the top layer, System 2 enables high-level agentic planning by decomposing multi-step requests into discrete skills and visual targets for System 1. In one demonstration reported by the team, GPT-6 Astra directed the G1 through eight navigation segments and five deliveries over a 7.5-minute run via API, including opening a cabinet to stow a bottle."
+        },
+        {
+          "type": "p",
+          "text": "The researchers did not specify an exact release date for the open-source weights, code, and tablet interface, stating on the project page that both SuperSONIC and the app will be released publicly."
+        }
+      ]
     }
   ];
 })();
