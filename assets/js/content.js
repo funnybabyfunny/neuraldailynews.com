@@ -11572,6 +11572,95 @@
           "text": "Domestic supply is still ramping up. Chinese memory maker ChangXin Memory Technologies (CXMT) began mass-producing advanced HBM3E chips in November at yields around 40%, according to Morgan Stanley, which estimates China's local HBM3E output can support only about 800,000 AI accelerators in 2027. Huawei has warned clients that shortages may force some systems onto older HBM2 or HBM2E memory, or onto more widely available LPDDR5 memory suited to inference rather than large-scale model training. Huawei, Nvidia, SMIC, CXMT and Honor did not respond to Reuters requests for comment."
         }
       ]
+    },
+    /* ---- published 2026-12-18T08:36:41Z ---- */
+    {
+      "slug": "foxconn-taiwan-probe-alleged-theft-nvidia-ai-chips-china",
+      "title": "Foxconn cooperating with Taiwan probe over alleged theft of nearly 100 Nvidia AI chips for China",
+      "dek": "Taiwanese prosecutors are investigating an alleged insider theft of nearly 100 Nvidia AI chips from Foxconn server subsidiary Ingrasys for smuggling to Hong Kong and mainland China.",
+      "category": "ai-hardware",
+      "subcat": "Export Controls",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "TAIPEI",
+      "dateISO": "2026-12-18T08:36:41Z",
+      "readMins": 2,
+      "tags": [
+        "Foxconn",
+        "Nvidia",
+        "Ingrasys",
+        "Taiwan",
+        "AI chips",
+        "Export controls",
+        "China"
+      ],
+      "imageUrl": "assets/img/news/foxconn-taiwan-probe-alleged-theft-nvidia-ai-chips-china.jpg",
+      "imageAlt": "Exterior of Nvidia headquarters at San Tomas Expressway in Santa Clara, California",
+      "imageCaption": "File photo: Nvidia headquarters on San Tomas Expressway in Santa Clara, California.",
+      "imageCredit": "Coolcaesar via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "AFP News Agency on X: Foxconn cooperating with Nvidia chip theft probe",
+          "url": "https://x.com/AFP/status/2133839453852451269"
+        },
+        {
+          "name": "AFP: Foxconn cooperating with probe after report of Nvidia chip theft",
+          "url": "https://www.afp.com/en/foxconn-cooperating-probe-after-report-nvidia-chip-theft"
+        },
+        {
+          "name": "Reuters: Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
+          "url": "https://www.reuters.com/5f374b32b07b/world/asia-pacific/foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-taiwan-2026-12-17/"
+        },
+        {
+          "name": "Lianhe Zaobao: 11 employees of Foxconn subsidiary remanded over suspected smuggling of high-end Nvidia chips",
+          "url": "https://www.zaobao.com.sg/en/news/china/11-employees-foxconn-subsidiary-remanded-over-suspected-smuggling-high-end-nvidia-chips-mainland"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Taiwanese electronics manufacturing giant Foxconn said it is cooperating fully with police and prosecutors following local media reports that employees at a subsidiary stole nearly 100 advanced Nvidia artificial intelligence chips and diverted them to Hong Kong and mainland China, AFP and Reuters reported."
+        },
+        {
+          "type": "p",
+          "text": "In a statement issued on Thursday, Foxconn said it \"reported the case to the police immediately upon discovering the anomaly\" and \"has cooperated fully with the investigation,\" according to AFP. The company said the personnel involved have been dismissed, internal management and security controls have been strengthened, and daily operations remain unaffected."
+        },
+        {
+          "type": "h2",
+          "text": "Inside the Hsinchu investigation"
+        },
+        {
+          "type": "p",
+          "text": "Taiwanese broadcaster TVBS reported that nearly 100 Nvidia chips valued at more than T$20 million ($604,833) were taken from a factory operated by Foxconn server subsidiary Ingrasys Technology in Hsinchu, a major technology hub in northwestern Taiwan, Reuters and AFP reported. TVBS said prosecutors were investigating at least 10 supervisors and employees over the alleged theft."
+        },
+        {
+          "type": "p",
+          "text": "Separate reporting by Taiwanese outlets Newtalk and the Liberty Times, cited by Lianhe Zaobao on Friday, said Hsinchu prosecutors received a complaint from Ingrasys in November and that police arrested 13 people, including production-line supervisors and workers at the company's Hukou plant. A court subsequently remanded 11 employees in custody on suspicion of smuggling and transhipping high-end Nvidia chips to Hong Kong and mainland China, according to those reports."
+        },
+        {
+          "type": "p",
+          "text": "Both Foxconn and Taiwanese prosecutors declined to confirm the specific details of the reported theft when contacted by AFP, citing an active investigation. Taiwanese authorities also told Reuters they were investigating the case."
+        },
+        {
+          "type": "h2",
+          "text": "Export controls and AI supply chain pressure"
+        },
+        {
+          "type": "p",
+          "text": "Ingrasys develops and manufactures cloud infrastructure and AI servers built around high-end Nvidia processors. Foxconn is the world's largest contract electronics manufacturer and a primary assembler of AI server racks for Nvidia destined for global data centers."
+        },
+        {
+          "type": "p",
+          "text": "The investigation underscores mounting scrutiny over physical security inside Taiwan's AI hardware supply chain as Washington enforces strict export controls barring shipments of top-end Nvidia AI accelerators to China on national security grounds. According to AFP, the United States moved to tighten those export controls last month, intensifying oversight over whether restricted semiconductors are being illegally diverted through third-party hubs such as Hong Kong."
+        },
+        {
+          "type": "p",
+          "text": "Prosecutors in Hsinchu have not publicly disclosed the exact chip counts or final destinations of the missing components while the criminal investigation continues."
+        }
+      ]
     }
   ];
 })();
