@@ -11491,6 +11491,87 @@
           "text": "Extending dots into Apple's core consumer apps and onto the Apple Watch pushes the agents beyond browser and workplace tasks into routine personal management on Apple hardware. OpenAI said the Apple Watch app is rolling out now, without specifying whether any regional or plan-tier limits apply to the new Apple features beyond existing dots eligibility."
         }
       ]
+    },
+    /* ---- published 2026-12-18T07:15:01Z ---- */
+    {
+      "slug": "huawei-targets-2-million-ai-chips-2027-hbm-memory-shortage",
+      "title": "Huawei targets over 2 million AI chips in 2027 as HBM memory shortage threatens goal",
+      "dek": "Huawei aims to double Ascend AI chip shipments to more than 2 million in 2027 to rival Nvidia in China, though HBM3E shortages and SMIC yield limits remain key hurdles.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SHENZHEN",
+      "dateISO": "2026-12-18T07:15:01Z",
+      "readMins": 3,
+      "tags": [
+        "Huawei",
+        "Ascend AI chips",
+        "Nvidia",
+        "HBM3E",
+        "SMIC",
+        "CXMT",
+        "China AI"
+      ],
+      "imageUrl": "assets/img/news/huawei-targets-2-million-ai-chips-2027-hbm-memory-shortage.jpg",
+      "imageAlt": "Huawei Technologies headquarters building in Bantian, Shenzhen, China",
+      "imageCaption": "File photo: Huawei Technologies headquarters in Bantian, Shenzhen, China.",
+      "imageCredit": "fading via Wikimedia Commons (CC BY-SA 3.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters (via Investing.com): Exclusive — Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266"
+        },
+        {
+          "name": "The Straits Times: Huawei targets over 2 million AI chips in 2027 amid HBM shortage",
+          "url": "https://www.straitstimes.com/business/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Huawei Technologies aims to double its artificial intelligence chip shipments to more than 2 million units in 2027, according to a Reuters report published Friday citing three people familiar with the matter, as the Shenzhen-based company moves to capture greater domestic market share from Nvidia."
+        },
+        {
+          "type": "p",
+          "text": "One source told Reuters that Huawei shared the 2027 figure with suppliers as planning guidance rather than a firm delivery forecast. The target builds on rapid growth this year: Huawei rotating chairman Eric Xu wrote in an internal employee forum letter last week that shipments of the company's Ascend AI processors exceeded 1 million units in 2026."
+        },
+        {
+          "type": "p",
+          "text": "The aggressive push comes as Nvidia faces renewed disruption in China. Although U.S. export controls have barred China from buying Nvidia's most advanced processors since 2022, Nvidia had been rebuilding local sales with export-compliant chips during 2026. That rebound stalled last month amid U.S. and Singaporean investigations into Singapore-based customer Megaspeed over alleged chip smuggling, and Reuters reported earlier this week that Nvidia suspended shipments to China of several export-compliant AI chips under heightened U.S. scrutiny. The disruption has slowed model release plans at major Chinese AI developers and widened an opening for Huawei, even though its Ascend line still trails Nvidia's top-tier hardware."
+        },
+        {
+          "type": "h2",
+          "text": "Foundry capacity and SMIC yield limits"
+        },
+        {
+          "type": "p",
+          "text": "Meeting a 2-million-chip goal hinges heavily on domestic manufacturing partners, led by China's largest contract chipmaker, Semiconductor Manufacturing International Corp (SMIC). U.S. restrictions have curbed China's access to advanced chipmaking equipment, while overseas foundries including Taiwan's TSMC have suspended certain Chinese designs under compliance reviews, Reuters reported."
+        },
+        {
+          "type": "p",
+          "text": "In a research note published earlier this month, Morgan Stanley estimated that SMIC has reached yields above 40% on AI-chip dies measuring roughly 400 square millimeters—about three to four times the size of a flagship smartphone processor. The bank warned that commercial yields could decline as next-generation AI dies grow larger, limiting usable output even if factory capacity rises."
+        },
+        {
+          "type": "p",
+          "text": "To broaden its domestic base, Huawei is also drawing on two Shenzhen foundries that started mass-producing 7-nanometre chips earlier in 2026, a separate source told Reuters. Those facilities primarily serve Huawei and its ecosystem, with one line also taking smartphone-chip orders from former Huawei unit Honor, though their overall capacity and yields remain unclear."
+        },
+        {
+          "type": "h2",
+          "text": "High-bandwidth memory remains the tightest bottleneck"
+        },
+        {
+          "type": "p",
+          "text": "Supply of high-bandwidth memory (HBM)—the specialized stacked memory needed to feed data rapidly to AI accelerators—poses an equally serious obstacle. Washington tightened export restrictions on advanced HBM shipments to China in December 2024, pushing Chinese firms toward unofficial channels where prices can run several times higher, Reuters previously reported. Underscoring the squeeze, Huawei has asked some customers to source their own HBM for assembly into finished chips, one source said."
+        },
+        {
+          "type": "p",
+          "text": "Domestic supply is still ramping up. Chinese memory maker ChangXin Memory Technologies (CXMT) began mass-producing advanced HBM3E chips in November at yields around 40%, according to Morgan Stanley, which estimates China's local HBM3E output can support only about 800,000 AI accelerators in 2027. Huawei has warned clients that shortages may force some systems onto older HBM2 or HBM2E memory, or onto more widely available LPDDR5 memory suited to inference rather than large-scale model training. Huawei, Nvidia, SMIC, CXMT and Honor did not respond to Reuters requests for comment."
+        }
+      ]
     }
   ];
 })();
