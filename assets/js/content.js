@@ -11925,6 +11925,97 @@
           "text": "The reported spending figure underscores the financial stakes facing hyperscalers as AI infrastructure budgets surge. With 2026 capital outlays projected at up to $145 billion, Meta's shift toward paid subscriptions, enterprise software, and commercial model access signals a growing push to pair infrastructure scale with recurring non-advertising revenue."
         }
       ]
+    },
+    /* ---- published 2026-12-18T15:54:37Z ---- */
+    {
+      "slug": "doj-sought-to-question-bis-chief-jeffrey-kessler-nvidia-chip-smuggling-probe",
+      "title": "DOJ Sought to Question BIS Chief Jeffrey Kessler Over Role in Nvidia Chip Smuggling Probe",
+      "dek": "US Justice Department lawyers attempted to interview Commerce export-control head Jeffrey Kessler after he sought case details in an Nvidia AI chip smuggling probe, Reuters reports.",
+      "category": "ai-policy",
+      "subcat": "Export Controls",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-18T15:54:37Z",
+      "readMins": 3,
+      "tags": [
+        "Jeffrey Kessler",
+        "Nvidia",
+        "Department of Justice",
+        "Bureau of Industry and Security",
+        "Howard Lutnick",
+        "Megaspeed",
+        "AI Chip Export Controls",
+        "China"
+      ],
+      "imageUrl": "assets/img/news/doj-sought-to-question-bis-chief-jeffrey-kessler-nvidia-chip-smuggling-probe.jpg",
+      "imageAlt": "Exterior of the U.S. Department of Justice headquarters building in Washington, D.C.",
+      "imageCaption": "File photo: The Robert F. Kennedy Department of Justice Building in Washington, D.C.",
+      "imageCredit": "Unknown author via Wikimedia Commons (CC BY-SA 3.0)",
+      "featured": false,
+      "trending": false,
+      "breaking": true,
+      "sources": [
+        {
+          "name": "Reuters on X: Exclusive report on DOJ seeking to question Lutnick lieutenant over Nvidia chip smuggling probe",
+          "url": "https://x.com/Reuters/status/2133937876324819210"
+        },
+        {
+          "name": "Reuters (via ThePrint): Exclusive — US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe",
+          "url": "https://theprint.in/world/exclusive-us-justice-department-sought-to-question-lutnick-lieutenant-over-role-in-nvidia-chip-smuggling-probe-sources-say/3130435/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "US Justice Department officials sought to question Jeffrey Kessler, the head of the Commerce Department's Bureau of Industry and Security (BIS), about his involvement in an investigation into the suspected smuggling of Nvidia AI chips to China, Reuters reported on Friday, citing two people familiar with the matter."
+        },
+        {
+          "type": "p",
+          "text": "Kessler, a top lieutenant to Commerce Secretary Howard Lutnick who oversees US export controls, refused to answer questions when approached by Justice Department lawyers months ago, according to the sources cited by Reuters. The interview attempt followed a request by Kessler to access information related to the investigation. Reuters reported that it could not determine which specific Nvidia smuggling case prompted the outreach, the exact timeframe, or how the Justice Department resolved its concerns."
+        },
+        {
+          "type": "h2",
+          "text": "Inter-Agency Tensions Over Export Enforcement"
+        },
+        {
+          "type": "p",
+          "text": "An unnamed administration official acknowledged to Reuters an \"instance where DOJ officials sought to speak with Kessler outside of normal channels,\" adding that the Justice Department later made contact through appropriate channels and that a meeting took place. Three former officials told Reuters that while a BIS under secretary requesting case information would likely be legal, it is highly unusual because political appointees generally avoid the appearance of influencing enforcement investigations."
+        },
+        {
+          "type": "p",
+          "text": "Kessler did not immediately respond to a request for comment from Reuters. A Commerce Department spokesperson did not address the interview attempt directly, stating that the department and the Justice Department \"have a strong partnership and are committed to aggressive enforcement of our export laws\" and \"routinely consult\" one another."
+        },
+        {
+          "type": "p",
+          "text": "The Justice Department declined to comment on the interview attempt, pointing instead to an indictment unsealed earlier this month charging a Chinese businessman with working alongside Singaporean cloud provider Megaspeed to divert servers containing Nvidia technology to China."
+        },
+        {
+          "type": "quote",
+          "text": "These charges are a direct result of more than a year of investigative work by multiple agencies, and the Department has hundreds of ongoing export control investigations.",
+          "cite": "US Justice Department statement, reported by Reuters"
+        },
+        {
+          "type": "p",
+          "text": "Megaspeed, previously a major Nvidia customer now under investigation by US and Singaporean authorities, stated last month that it conducts \"legitimate and lawful business.\""
+        },
+        {
+          "type": "h2",
+          "text": "Nvidia Outreach and Congressional Scrutiny"
+        },
+        {
+          "type": "p",
+          "text": "Reuters also reported, citing three people familiar with the matter, that Kessler instructed BIS staff to clear all outreach to Nvidia with him in advance, preferring to handle discussions directly with Nvidia general counsel Tim Teter. One former official told Reuters staff had to brief Kessler on the \"scope of questions, how far we wanted to take the questioning, what records they would be asked for.\" The Commerce Department spokesperson denied there was such a policy, calling it \"routine for BIS staff to brief leadership on activity that affects American companies or that may be newsworthy.\""
+        },
+        {
+          "type": "p",
+          "text": "By early 2025, BIS's enforcement division had assembled dozens of cases involving suspected Nvidia chip smuggling to China across states including Texas, Oregon, Virginia, and California, two sources told Reuters."
+        },
+        {
+          "type": "p",
+          "text": "The revelations come a day after lawmakers questioned Lutnick in the Senate over allegations of interference in chip-smuggling enforcement. Both Nvidia CEO Jensen Huang and Teter have testified to lawmakers in recent weeks. Kessler has not responded publicly to two requests to testify from the House Foreign Affairs Committee and the House select committee on China, which Reuters reported lawmakers are likely to renew when Democrats take control of Congress next month."
+        }
+      ]
     }
   ];
 })();
