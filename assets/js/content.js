@@ -11322,6 +11322,86 @@
           "text": "The launch puts Thinking Machines into the race for real-time voice and video assistants, a field in which Google, OpenAI and Meta have all shipped live speech models. The company has not published pricing for the Interaction API, and access outside the US has not been announced."
         }
       ]
+    },
+    /* ---- published 2026-12-18T00:23:37Z ---- */
+    {
+      "slug": "anthropic-claude-desktop-quick-write-system-wide-dictation-beta",
+      "title": "Anthropic launches Quick write in Claude Desktop for system-wide voice dictation and AI drafting",
+      "dek": "Anthropic's beta Quick write tool brings hold-to-speak dictation and in-app AI drafting to Claude Desktop on macOS, Windows, and Linux X11 across Free to Ultra plans.",
+      "category": "ai-tools",
+      "subcat": "Desktop Apps",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-18T00:23:37Z",
+      "readMins": 3,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Claude Desktop",
+        "Quick write",
+        "Voice Dictation",
+        "AI Tools"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Claude by Anthropic Changelog: Dictate with quick write",
+          "url": "https://claude.com/changelog/dictate-with-quick-write"
+        },
+        {
+          "name": "Claude Help Center: Use quick write in Claude Desktop",
+          "url": "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop"
+        },
+        {
+          "name": "@testingcatalog on X: Claude Desktop quick write beta rollout",
+          "url": "https://x.com/testingcatalog/status/2133713972595421609"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic has launched Quick write in beta inside Claude Desktop, adding system-wide voice dictation and in-place AI drafting across macOS, Windows, and Linux, according to the company's December 17, 2026 changelog and Help Center documentation. The rollout, also highlighted by @testingcatalog on X, brings hold-to-speak transcription and editing directly to the user's cursor in almost any desktop application."
+        },
+        {
+          "type": "p",
+          "text": "Quick write is rolling out in beta on Anthropic's Free, Pro, Max, and Ultra plans. Users need Claude Desktop version 19.28495.0 or later running on macOS 14 or newer, Windows, or Linux with X11; Anthropic notes that Wayland is not supported. On managed computers governed by a Claude device policy, the feature stays disabled until an administrator turns it on."
+        },
+        {
+          "type": "h2",
+          "text": "How dictation and 'Write for me' work"
+        },
+        {
+          "type": "p",
+          "text": "To activate Quick write, users open Settings, go to Desktop app, and enable Dictate anywhere under the Quick write section, granting Accessibility and Microphone permissions on macOS. Once enabled, holding Right Command on macOS or Right Ctrl on Windows and Linux lets users speak and have text typed straight into the active field, or copied to the clipboard if no text input is focused."
+        },
+        {
+          "type": "p",
+          "text": "By default, a Clean up dictation setting tidies spoken phrasing so users can self-correct mid-sentence, though it can be switched off for verbatim transcription. Dictation stops automatically after two minutes, and pressing Esc cancels an active request or inserts raw words if cleanup is underway."
+        },
+        {
+          "type": "p",
+          "text": "Beyond dictation, Quick write includes a Write for me mode that lets users ask Claude to compose, edit, or answer questions in place. Users can speak instructions by holding Right Command plus Right Option on macOS, or Right Ctrl plus Right Shift on Windows and Linux, or type a prompt by holding Right Option on macOS or Right Alt on Windows and Linux. Selecting text first allows Claude to rewrite it or answer questions about it, though replacements are inserted as plain text and strip formatting such as links and bold styling."
+        },
+        {
+          "type": "h2",
+          "text": "Controls, limits and privacy"
+        },
+        {
+          "type": "p",
+          "text": "Inside settings, users can remap or disable shortcuts, choose which Claude model handles requests, register custom Words to recognize, and maintain a never-type list of excluded apps. Anthropic says Quick write refuses to type into terminals, password managers, or secure fields, and displays a Copy button in code editors. Requests and cleaned-up dictations do not appear in chat history, but they count toward plan usage limits."
+        },
+        {
+          "type": "p",
+          "text": "According to Anthropic's Help Center documentation, audio is not stored, and raw dictated text is kept only if Claude cleans it up or acts on a follow-up request. Quick write requests and dictation are not used to train Anthropic's models regardless of a user's model-improvement setting, unless flagged for safety review. Users can review and delete saved entries under Settings > Privacy, though Anthropic retains full records for a limited period after deletion."
+        },
+        {
+          "type": "p",
+          "text": "The desktop release caps a week of Claude productivity updates on Anthropic's changelog, following December 16 additions that brought Claude account sign-in for supported plugins, parallel slide generation in Claude for PowerPoint, and consolidated redlines in Claude for Word."
+        }
+      ]
     }
   ];
 })();
