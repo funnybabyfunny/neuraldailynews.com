@@ -11840,6 +11840,91 @@
           "text": "The planned solicitation comes ahead of a leadership change at the State Department's economic bureau. On Thursday night, Helberg said he plans to depart the administration on January 5, 2027, leaving the early-2027 bidding process for the Ledger to proceed after his exit."
         }
       ]
+    },
+    /* ---- published 2026-12-18T14:40:52Z ---- */
+    {
+      "slug": "meta-muse-for-enterprise-2027-ai-monetization-145b-capex",
+      "title": "Meta plans Muse for Enterprise in 2027 as internal memo targets AI revenue to offset $145B capex",
+      "dek": "An internal memo from Chief Product Officer Chris Cox outlines paid Muse subscriptions, enterprise AI model sales, shopping and WhatsApp agents as Meta's 2026 capex approaches $145 billion.",
+      "category": "ai-business",
+      "subcat": "Enterprise AI",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MENLO PARK",
+      "dateISO": "2026-12-18T14:40:52Z",
+      "readMins": 2,
+      "tags": [
+        "Meta",
+        "Muse",
+        "Muse for Enterprise",
+        "Chris Cox",
+        "WhatsApp",
+        "AI Capex",
+        "Enterprise AI"
+      ],
+      "imageUrl": "assets/img/news/meta-muse-for-enterprise-2027-ai-monetization-145b-capex.jpg",
+      "imageAlt": "File photo of the entrance to Meta Platforms headquarters in Menlo Park, California",
+      "imageCaption": "File photo: Entrance to Meta Platforms' headquarters complex at 1 Hacker Way in Menlo Park, California.",
+      "imageCredit": "LPS.1 via Wikimedia Commons (CC0)",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Information on X: Meta $145B 2026 capex and internal AI monetization memo",
+          "url": "https://x.com/theinformation/status/2133933307653963813"
+        },
+        {
+          "name": "Reuters via Investing.com: Meta plans enterprise version of Muse AI assistant in first half of 2027",
+          "url": "https://www.investing.com/news/stock-market-news/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027-the-information-reports-5093381"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Meta Platforms expects capital expenditures to reach up to $145 billion in 2026, roughly double its 2025 spending, and is preparing an enterprise version of its Muse AI assistant for the first half of 2027 as part of a broader push to generate direct revenue from artificial intelligence, according to an internal memo reported by The Information and Reuters."
+        },
+        {
+          "type": "p",
+          "text": "The memo, written by Meta Chief Product Officer Chris Cox, outlines how the company plans to monetize its heavy outlays on data centers and AI infrastructure beyond its core advertising business. Meta did not immediately respond to a Reuters request for comment on the report."
+        },
+        {
+          "type": "h2",
+          "text": "Push into large corporations"
+        },
+        {
+          "type": "p",
+          "text": "Central to the 2027 roadmap is a planned product called Muse for Enterprise aimed at large corporations, expanding on Meta's existing Muse for Small Business offering, according to the report. The memo did not disclose pricing, specific enterprise features, or revenue targets for the corporate tier."
+        },
+        {
+          "type": "p",
+          "text": "To reach large corporate buyers, Meta is building a dedicated AI sales organization and plans to partner with major consulting firms—including Accenture, Deloitte, and IBM—to sell and deploy its AI tools inside enterprise environments, The Information reported. Relying on outside integrators is intended to accelerate corporate adoption without depending solely on Meta's internal engineering staff."
+        },
+        {
+          "type": "h2",
+          "text": "Four revenue paths beyond ads"
+        },
+        {
+          "type": "p",
+          "text": "Outside advertising, Cox's memo identifies four primary ways Meta wants to earn more from AI: scaling paid Muse subscriptions, selling and licensing AI models to businesses, expanding AI-powered shopping inside Muse, and adding more payment capabilities on WhatsApp, according to the reports."
+        },
+        {
+          "type": "p",
+          "text": "The memo also lays out plans to turn WhatsApp into a broader platform for interactive AI agents. Alongside Meta's own assistants, the company plans to expand WhatsApp's AI features to support third-party business agents that can handle customer bookings, orders, and services inside the messaging app."
+        },
+        {
+          "type": "h2",
+          "text": "Models, wearables and 2027 priorities"
+        },
+        {
+          "type": "p",
+          "text": "Beyond commercial monetization, the internal roadmap calls for training a frontier-caliber AI model in 2027 capable of competing with leading rivals, according to The Information. It also points to additional AI-powered wearables and devices beyond Meta's existing hardware lineup, alongside a goal for Threads to strengthen its position in real-time news."
+        },
+        {
+          "type": "p",
+          "text": "The reported spending figure underscores the financial stakes facing hyperscalers as AI infrastructure budgets surge. With 2026 capital outlays projected at up to $145 billion, Meta's shift toward paid subscriptions, enterprise software, and commercial model access signals a growing push to pair infrastructure scale with recurring non-advertising revenue."
+        }
+      ]
     }
   ];
 })();
