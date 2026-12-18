@@ -11759,6 +11759,87 @@
           "text": "Whether GPT-6.3 Astra can sustain its early US developer momentum and narrow Claude Opus 5.5's lead in global API spend will become clearer over the coming weeks as production teams finish evaluating the model."
         }
       ]
+    },
+    /* ---- published 2026-12-18T13:40:42Z ---- */
+    {
+      "slug": "us-state-department-30-million-ai-supply-chain-ledger-platform",
+      "title": "US State Department plans $30 million AI supply chain early-warning platform 'Ledger'",
+      "dek": "Washington will solicit bids in early 2027 for the Ledger, a Pax Silica system designed to alert the US and allied governments to AI supply chain chokepoints and economic coercion risks.",
+      "category": "ai-policy",
+      "subcat": "Policy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-18T13:40:42Z",
+      "readMins": 2,
+      "tags": [
+        "US State Department",
+        "Trump administration",
+        "Pax Silica",
+        "AI supply chain",
+        "Jacob Helberg",
+        "China"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: Trump administration plans platform for AI supply chain disruptions",
+          "url": "https://x.com/business/status/2133911671852687790"
+        },
+        {
+          "name": "Bloomberg: US to Build Platform to Warn of AI Supply Chain Disruptions",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-to-build-platform-to-warn-of-ai-supply-chain-disruptions"
+        },
+        {
+          "name": "Quartz: State Department plans $30 million AI supply chain warning platform",
+          "url": "https://qz.com/us-ai-supply-chain-warning-platform-ledger-121826"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "The Trump administration plans to build a $30 million early-warning platform called the Ledger to help the United States and allied governments detect and navigate disruptions across the artificial intelligence supply chain, Bloomberg reported on Friday."
+        },
+        {
+          "type": "p",
+          "text": "Under Secretary of State for Economic Affairs Jacob Helberg told Bloomberg in an interview earlier this week that the State Department will open a call for proposals in early 2027 to draw on $30 million set aside for developing the system."
+        },
+        {
+          "type": "p",
+          "text": "According to Helberg, the Ledger will combine data from participating governments, private companies, and publicly available sources to identify supply chain chokepoints and potential risks of economic coercion. The platform could alert technology firms to warning signs such as cargo vessels falling behind schedule, he said."
+        },
+        {
+          "type": "quote",
+          "text": "For decades, governments have invested heavily in early warning systems for military threats. We need to bring that same level of sophistication to economic security.",
+          "cite": "Jacob Helberg, Under Secretary of State for Economic Affairs, speaking to Bloomberg"
+        },
+        {
+          "type": "h2",
+          "text": "Built under the Pax Silica alliance"
+        },
+        {
+          "type": "p",
+          "text": "The Ledger sits within Pax Silica, which the State Department describes as its flagship effort on supply chain security among allies and trusted partners. The United States and more than 24 other countries established the initiative over the past 12 months to safeguard advanced technology supply chains that rely on China, Bloomberg reported."
+        },
+        {
+          "type": "p",
+          "text": "Helberg said he expects the nine other founding members of Pax Silica to join the Ledger, naming India, Japan, Qatar, and the United Arab Emirates among the participants. The early-warning tool also links into a separate US pilot in Panama under Pax Silica designed to speed up trade in goods critical to AI infrastructure."
+        },
+        {
+          "type": "h2",
+          "text": "Reducing reliance on China and leadership transition"
+        },
+        {
+          "type": "p",
+          "text": "Addressing broader diversification efforts, Helberg told Bloomberg that work to reduce dependence on China is making progress, though timelines vary across critical minerals. For some minerals, he said, fully replacing Chinese supply within a couple of years is not feasible."
+        },
+        {
+          "type": "p",
+          "text": "The planned solicitation comes ahead of a leadership change at the State Department's economic bureau. On Thursday night, Helberg said he plans to depart the administration on January 5, 2027, leaving the early-2027 bidding process for the Ledger to proceed after his exit."
+        }
+      ]
     }
   ];
 })();
