@@ -11402,6 +11402,95 @@
           "text": "The desktop release caps a week of Claude productivity updates on Anthropic's changelog, following December 16 additions that brought Claude account sign-in for supported plugins, parallel slide generation in Claude for PowerPoint, and consolidated redlines in Claude for Word."
         }
       ]
+    },
+    /* ---- published 2026-12-18T02:36:09Z ---- */
+    {
+      "slug": "openai-chatgpt-dots-apple-watch-iphone-apps-mac-menu-bar",
+      "title": "OpenAI brings ChatGPT dots to Apple Watch, native iPhone apps and Mac menu bar",
+      "dek": "OpenAI is rolling out a ChatGPT Apple Watch app for dots alongside iPhone integrations for Reminders, Home, Contacts and Alarms, plus Mac menu bar access.",
+      "category": "ai-tools",
+      "subcat": "AI Assistants",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-18T02:36:09Z",
+      "readMins": 2,
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "ChatGPT dots",
+        "Apple Watch",
+        "iPhone",
+        "Mac",
+        "AI agents"
+      ],
+      "imageUrl": "assets/img/news/openai-chatgpt-dots-apple-watch-iphone-apps-mac-menu-bar.jpg",
+      "imageAlt": "File photo of an iPhone and an Apple Watch",
+      "imageCaption": "File photo: An iPhone and Apple Watch. OpenAI is bringing its ChatGPT dots agents to Apple Watch and native iPhone apps.",
+      "imageCredit": "SimonWaldherr via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "ChatGPT on X: dots rolling out on Apple Watch, iPhone apps and Mac menu bar",
+          "url": "https://x.com/ChatGPT/status/2133750211990425714"
+        },
+        {
+          "name": "ChatGPT on X: new ChatGPT Apple Watch app rollout",
+          "url": "https://x.com/ChatGPT/status/2133750213110321174"
+        },
+        {
+          "name": "ChatGPT on X: iPhone Reminders, Home, Contacts and Alarms integration",
+          "url": "https://x.com/ChatGPT/status/2133750214498587071"
+        },
+        {
+          "name": "ChatGPT on X: Mac menu bar shortcut for dots",
+          "url": "https://x.com/ChatGPT/status/2133750215706571160"
+        },
+        {
+          "name": "OpenAI: Introducing dots (updated December 14, 2026)",
+          "url": "https://openai.com/index/introducing-dots/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI is rolling out a dedicated ChatGPT Apple Watch app for its always-on personal AI agents, known as dots, alongside native iPhone app integrations and faster desktop access on Mac, the company announced in a thread from the official ChatGPT account on X on Friday."
+        },
+        {
+          "type": "p",
+          "text": "Under the rollout, users can view messages from their dot, send replies or place a voice call to their dot directly from the new ChatGPT Apple Watch app, according to the announcement. Until this release, OpenAI's ChatGPT listing on the US App Store had not included a native Apple Watch app, leaving wrist-based users to rely on third-party clients or Apple Shortcuts."
+        },
+        {
+          "type": "h2",
+          "text": "Native iPhone app integrations and Mac access"
+        },
+        {
+          "type": "p",
+          "text": "On iPhone, OpenAI said both ChatGPT and dots can now connect directly to four built-in Apple apps: Reminders, Home, Contacts and Alarms. In its X post, the ChatGPT account said users can ask their dot to add an item to a grocery list, turn on lights on the way home, update a contact or set one or more alarms for an early flight."
+        },
+        {
+          "type": "p",
+          "text": "On macOS, OpenAI added a menu bar shortcut designed to make a user's dot reachable from anywhere on the desktop. Users can enable the shortcut by opening their dot's profile, selecting Customize and turning on the Menu bar option, the company said."
+        },
+        {
+          "type": "h2",
+          "text": "Rapid expansion of ChatGPT dots"
+        },
+        {
+          "type": "p",
+          "text": "The Apple ecosystem update follows four days after OpenAI expanded dots globally on December 14 across ChatGPT Plus, Pro and all Business plans — including in the European Economic Area, the United Kingdom and Switzerland — while turning the feature on by default in ChatGPT Enterprise workspaces, according to OpenAI's announcement page."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI originally introduced dots on September 29, 2026, as persistent personal AI agents powered by GPT-6 Astra before expanding the underlying model family to include GPT-6.1 Terra on November 3. Each dot runs with its own cloud computer and browser, works continuously in the background and connects to more than 4,000 external apps through OpenAI's plugin ecosystem, with access across ChatGPT, Slack and Microsoft Teams."
+        },
+        {
+          "type": "p",
+          "text": "Extending dots into Apple's core consumer apps and onto the Apple Watch pushes the agents beyond browser and workplace tasks into routine personal management on Apple hardware. OpenAI said the Apple Watch app is rolling out now, without specifying whether any regional or plan-tier limits apply to the new Apple features beyond existing dots eligibility."
+        }
+      ]
     }
   ];
 })();
