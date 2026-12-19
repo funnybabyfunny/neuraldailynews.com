@@ -12203,6 +12203,91 @@
           "text": "The researchers did not specify an exact release date for the open-source weights, code, and tablet interface, stating on the project page that both SuperSONIC and the app will be released publicly."
         }
       ]
+    },
+    /* ---- published 2026-12-19T00:27:31Z ---- */
+    {
+      "slug": "schumer-ai-guardrails-top-democratic-priority-new-congress",
+      "title": "Schumer says AI guardrails will be top Democratic priority in new US Congress",
+      "dek": "Incoming Senate Majority Leader Chuck Schumer says Democrats will pursue federal AI guardrails within six months of taking control of Congress in January, alongside curbs on data centers.",
+      "category": "ai-policy",
+      "subcat": "Regulation",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-19T00:27:31Z",
+      "readMins": 2,
+      "tags": [
+        "Chuck Schumer",
+        "AI Regulation",
+        "US Congress",
+        "Data Centers",
+        "Donald Trump",
+        "AI Policy"
+      ],
+      "imageUrl": "assets/img/news/schumer-ai-guardrails-top-democratic-priority-new-congress.jpg",
+      "imageAlt": "Official U.S. Senate portrait of Senator Chuck Schumer",
+      "imageCaption": "File photo: U.S. Senator Chuck Schumer of New York.",
+      "imageCredit": "U.S. Senate Photographic Studio/Jeff McEvoy via Wikimedia Commons (Public domain)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Senate Democratic Caucus: Transcript of Leader Schumer's 120th Congress agenda remarks",
+          "url": "https://www.democrats.senate.gov/news/press-releases/transcript-as-democrats-prepare-to-take-the-majority-leader-schumer-lays-out-vision-to-fight-for-affordability-and-accountability-in-the-120th-congress"
+        },
+        {
+          "name": "Reuters via CNA: Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+          "url": "https://www.channelnewsasia.com/business/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-in-new-congress-6726146"
+        },
+        {
+          "name": "Al Arabiya English on X: Schumer says AI guardrails top Democrat priority in new Congress",
+          "url": "https://x.com/AlArabiya_Eng/status/2134072916723597517"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Incoming Senate Majority Leader Chuck Schumer said on Friday that enacting federal guardrails on artificial intelligence will be the \"highest priority\" for Democrats when they assume control of the 120th Congress in January, signaling an aggressive legislative push after two years of deregulation under Republican leadership."
+        },
+        {
+          "type": "p",
+          "text": "Speaking at a Washington news conference outlining Democrats' agenda for the opening stretch of the new session, Schumer said newly elected committee chairs are already drafting proposals targeting AI safety, data-center expansion, and rising power bills. According to a transcript released by the Senate Democratic Caucus, Democrats aim to put \"strong guardrails on AI in the first six months\" alongside measures aimed at stopping data centers and reducing electricity costs."
+        },
+        {
+          "type": "quote",
+          "text": "Of these, putting guardrails on AI must be our highest priority. The American people are demanding we act. They're worried, correctly so, about AI and its effects on them and on the world, and we intend to act early in the next Congress.",
+          "cite": "Chuck Schumer, incoming Senate Majority Leader, Dec. 18, 2026 news conference"
+        },
+        {
+          "type": "h2",
+          "text": "A two-phase legislative calendar"
+        },
+        {
+          "type": "p",
+          "text": "Schumer framed the AI push as the centerpiece of a second phase of committee-led legislation that he argued could draw bipartisan support. In the first phase, which he called a \"down payment,\" Democrats plan to open the 120th Congress in coordination with House Speaker-designate Hakeem Jeffries by advancing narrow, single-issue bills focused on lowering household costs, including reversing Medicaid cuts, restoring Affordable Care Act tax credits, capping insulin prices, and raising the minimum wage."
+        },
+        {
+          "type": "p",
+          "text": "Once those initial bills move, committee chairs will bring broader legislation to the Senate floor covering AI guardrails, data centers, electricity costs, health care expansion, and corporate concentration in food markets, Schumer said. His remarks reflect growing public backlash across the United States over the rapid build-out of energy-intensive AI data centers and their strain on local power grids."
+        },
+        {
+          "type": "h2",
+          "text": "Collision course with the White House"
+        },
+        {
+          "type": "p",
+          "text": "As Reuters reported, the Democratic push marks a sharp break from the outgoing Republican-led Congress, which prioritized AI development over federal restrictions and declined to pass new statutory limits on the technology. Even with Democratic majorities in Congress, however, any binding AI rules would likely require President Donald Trump's signature to become law."
+        },
+        {
+          "type": "p",
+          "text": "Trump has repeatedly rejected calls for new federal AI regulations, contending that existing statutes are sufficient to oversee the industry. Instead, the administration has favored voluntary industry commitments: in September, Trump reached a voluntary agreement with leading AI developers — including Anthropic, Google, and OpenAI — to use outside auditors to evaluate whether their AI safeguards function as intended, an arrangement Trump called \"morally binding.\""
+        },
+        {
+          "type": "p",
+          "text": "Democrats are set to take power in 16 days, setting up an early test in 2027 over whether bipartisan concern around AI risks and data-center energy demand can overcome White House opposition to binding federal rules."
+        }
+      ]
     }
   ];
 })();
