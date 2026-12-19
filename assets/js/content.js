@@ -12374,6 +12374,93 @@
           "text": "Meta said Muse Glimmer 1.5 was post-trained to meet a strong safety bar and evaluated under its Meta Superintelligence Scaling Framework for severe risks, passing release thresholds detailed in the model card. The open-weights launch arrives as Meta expands its broader Muse lineup, with developer documentation, checkpoints, and muse-inference now live for local deployment."
         }
       ]
+    },
+    /* ---- published 2026-12-19T07:18:26Z ---- */
+    {
+      "slug": "anthropic-blocks-llm-pretraining-research-next-claude-opus-safeguards",
+      "title": "Anthropic to block LLM pretraining research in next Claude Opus model to curb AI acceleration",
+      "dek": "Starting with its next Opus release, Anthropic will block pretraining research, fall back to earlier Claude models, and limit how fast public releases improve at AI R&D.",
+      "category": "ai-policy",
+      "subcat": "Safeguards",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-19T07:18:26Z",
+      "readMins": 3,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Claude Opus",
+        "Claude Fable 5.2",
+        "AI Safety",
+        "LLM Pretraining",
+        "Sam McCandlish",
+        "Dario Amodei"
+      ],
+      "imageUrl": "assets/img/news/anthropic-blocks-llm-pretraining-research-next-claude-opus-safeguards.jpg",
+      "imageAlt": "Dario Amodei speaking on stage at TechCrunch Disrupt in 2023",
+      "imageCaption": "File photo: Anthropic co-founder and CEO Dario Amodei speaking at TechCrunch Disrupt in September 2023.",
+      "imageCredit": "TechCrunch via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Anthropic expands Claude safeguards on AI research",
+          "url": "https://x.com/Reuters/status/2134182072822444042"
+        },
+        {
+          "name": "Anthropic: Expanding our safeguards on AI research (Sam McCandlish, Dec 18, 2026)",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "name": "Reuters: Anthropic expands Claude safeguards on AI research",
+          "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic announced on Friday that it is expanding safeguards on the use of Claude for artificial intelligence research, starting with a block on large language model (LLM) pretraining research in its next Opus model. The policy, detailed in a December 18 post by co-founder and Responsible Scaling Officer Sam McCandlish and reported by Reuters, is designed to keep publicly released models from advancing substantially beyond Claude Opus 5.5 in LLM research and development."
+        },
+        {
+          "type": "p",
+          "text": "Under the new rules, the upcoming Opus model will block requests involving LLM pretraining data, tokenizers, model architectures, optimizers, and scaling across all model sizes. McCandlish wrote that the blocks will be visible to users: in Anthropic's apps, blocked requests will automatically fall back to an earlier Claude model, while API developers will be able to opt into that fallback. Most reinforcement learning and kernel work will not be blocked on the next Opus release, though Anthropic expects to add further blocks to future models, potentially including reinforcement learning."
+        },
+        {
+          "type": "h2",
+          "text": "Why Anthropic is targeting 'compute multipliers'"
+        },
+        {
+          "type": "p",
+          "text": "McCandlish framed the restrictions around algorithmic improvements known as compute multipliers, which reduce the number of chips needed to train a model to a given capability level and compound when combined. While advanced chips can be controlled through specialized manufacturing and export restrictions, he noted that algorithmic breakthroughs are ideas that can be discovered in cheap experiments and spread rapidly through papers, code, or leaks. State-of-the-art AI models can now uncover in hours multipliers that previously took human researchers more than a year to find, he wrote."
+        },
+        {
+          "type": "p",
+          "text": "Anthropic cited three risks if any Claude user could use frontier models to discover compute multipliers: enabling the creation of powerful models without refusal controls against bioweapons or cyberattacks, accelerating a recursive loop in which models improve themselves faster than humans can control, and helping authoritarian governments such as China narrow the six-to-12-month lead held by U.S. labs."
+        },
+        {
+          "type": "quote",
+          "text": "We expect this approach to be unpopular, and we know it's already frustrated some of our customers. But we think it's the right thing to do for safety, and an important way to reduce the risks of accelerating AI development.",
+          "cite": "Sam McCandlish, Anthropic co-founder and Responsible Scaling Officer, December 18, 2026"
+        },
+        {
+          "type": "h2",
+          "text": "Training changes and internal research models"
+        },
+        {
+          "type": "p",
+          "text": "Alongside request-level blocks, Anthropic disclosed that since launching Claude Fable 5.2 in November, it has modified how it trains publicly released models to slow capability gains in pretraining methods, AI architectures, and kernels. McCandlish emphasized that these training changes are built into the model rather than triggered by prompts, and said internal evaluations showed Fable 5.2 scored at least as high on honesty and within noise on hallucination, general coding, and traditional machine learning compared with an unmodified version. Work on non-LLM models—such as financial, recommendation, or fraud-prevention systems—is not targeted, though Anthropic acknowledged false positives may occur."
+        },
+        {
+          "type": "p",
+          "text": "McCandlish also addressed earlier criticism over a June safeguard that weakened Claude's responses without notifying users, calling the invisible trigger 'the wrong choice' and noting Anthropic later updated it to fall back visibly to an earlier model."
+        },
+        {
+          "type": "p",
+          "text": "Anthropic's internal research models do not carry these restrictions. McCandlish argued that the company can guard discoveries, test resulting models, and pause internally—whereas it cannot control how external users deploy findings. He said Anthropic delayed its next major pretraining run by at least six weeks to strengthen model-weight security and alignment, is testing a 14-day waiting period before using new frontier models for capabilities research, and backs legislation imposing 60-to-90-day waiting periods and government authority to block training runs or releases across all frontier developers."
+        }
+      ]
     }
   ];
 })();
