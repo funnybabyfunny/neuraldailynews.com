@@ -12729,6 +12729,101 @@
           "text": "Outside Congress, nearly a dozen national security and AI policy experts sent a letter to leadership in both chambers urging passage via unanimous consent or the NDAA, warning that AI chip smuggling has reached a \"crisis point,\" Semafor reported. If the bills clear the Senate, they must still pass the House, which is scheduled to return Monday for votes; House Foreign Affairs Committee Chair Brian Mast (R-Fla.) told Semafor he would bring the export bills up under suspension of the rules on Monday."
         }
       ]
+    },
+    /* ---- published 2026-12-19T15:22:59Z ---- */
+    {
+      "slug": "taiwan-investigates-10-firms-us-nvidia-ai-chip-blacklist",
+      "title": "Taiwan to investigate 10 firms added to new US AI chip export blacklist",
+      "dek": "Taiwan's economy ministry will audit export records and visit 10 local firms added to the US Commerce Department's 47-entity blacklist targeting Nvidia AI chip diversion to China.",
+      "category": "ai-policy",
+      "subcat": "Export Controls",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "TAIPEI",
+      "dateISO": "2026-12-19T15:22:59Z",
+      "readMins": 3,
+      "tags": [
+        "Taiwan",
+        "US Commerce Department",
+        "Entity List",
+        "Nvidia",
+        "AI chips",
+        "Export controls",
+        "Megaspeed",
+        "China"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Taiwan to investigate companies named in new US tech blacklist",
+          "url": "https://x.com/Reuters/status/2134307814508036592"
+        },
+        {
+          "name": "Reuters via The Economic Times: Taiwan to investigate companies named in new US tech blacklist",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist/articleshow/136878043.cms"
+        },
+        {
+          "name": "Axios: Commerce Department adds dozens of foreign companies to blacklist",
+          "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick"
+        },
+        {
+          "name": "TaiwanPlus: Taiwan Firms Named in US Crackdown on AI Chip Smuggling",
+          "url": "https://www.taiwanplus.com/news/taiwan-news/business/261219006/taiwan-firms-named-in-us-crackdown-on-ai-chip-smuggling"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "TAIPEI — Taiwan's Ministry of Economic Affairs said on Saturday that it will investigate and conduct on-site visits to Taiwanese companies placed on a new US trade blacklist, as Washington widens its enforcement campaign against the smuggling of advanced Nvidia AI chips to China, Reuters reported."
+        },
+        {
+          "type": "p",
+          "text": "The move follows a Federal Register notice published on Friday by the US Commerce Department's Bureau of Industry and Security (BIS), which added 47 foreign entities to its Entity List over national security and export-diversion concerns. The designations span Taiwan, China, Japan, South Korea and other jurisdictions, and include 10 Taiwanese companies, two individuals in Taiwan, three Chinese firms and the Indonesian affiliate of Singapore-based Megaspeed."
+        },
+        {
+          "type": "p",
+          "text": "Being placed on the Entity List legally bars designated organizations from receiving US-origin goods, including Nvidia's most advanced AI accelerators, without a specific federal license. In its notice, BIS said the additions were made because of the \"significant risk of these entities being or becoming involved in the diversion of advanced computing commodities to end uses and end users of concern,\" Axios reported."
+        },
+        {
+          "type": "h2",
+          "text": "Taiwan audits export records and flags prior indictments"
+        },
+        {
+          "type": "p",
+          "text": "In a Saturday statement cited by Reuters, Taiwan's economy ministry said it will analyze export records for the 10 designated Taiwanese businesses and visit relevant firms \"in order to proactively determine whether Taiwanese firms have violated Taiwan's trade regulations.\" The ministry said it will take appropriate enforcement measures to curb illegal exports and transshipment, and pledged continued cooperation with US authorities."
+        },
+        {
+          "type": "p",
+          "text": "None of the 10 Taiwanese companies named in the Federal Register notice are major manufacturers, and the filing did not detail the identities of the two listed individuals. However, the economy ministry disclosed that some of the Taiwanese entities and individuals added to the US blacklist have already been indicted by Taiwan's district prosecutors' offices in related cases."
+        },
+        {
+          "type": "h2",
+          "text": "Fallout from the Megaspeed and Nvidia smuggling probe"
+        },
+        {
+          "type": "p",
+          "text": "The 47-entity expansion came a day after US Commerce Secretary Howard Lutnick faced bipartisan criticism before the Senate Banking Committee over why the department had not previously blacklisted Megaspeed, which is under investigation by US and Singaporean authorities for allegedly diverting Nvidia chips to China, according to Axios and Reuters."
+        },
+        {
+          "type": "quote",
+          "text": "By keeping Megaspeed off the entity list and by keeping this quiet, you failed to sound the alarm to everyone else, to other companies, to the stock market, to investors, to other people within government that should be actually looking at Megaspeed.",
+          "cite": "Sen. Ruben Gallego (D-Ariz.), Senate Banking Committee hearing"
+        },
+        {
+          "type": "p",
+          "text": "During Thursday's hearing, Lutnick contended that Nvidia placing Megaspeed on its internal do-not-sell list had \"the exact same effect\" as an Entity List listing. Sen. Katie Britt (R-Ala.) rejected that comparison, noting that formal Entity List restrictions block designated firms from purchasing controlled products from all suppliers, not just a single vendor. Megaspeed has not responded to requests for comment."
+        },
+        {
+          "type": "h2",
+          "text": "Limited immediate hit to Taiwan's server supply chain"
+        },
+        {
+          "type": "p",
+          "text": "Industry analysts told TaiwanPlus that the newly listed Taiwanese entities appear to be smaller intermediaries and server traders rather than major contract manufacturers, limiting the direct operational impact on Taiwan's AI server assembly sector. Chu Chien-chung, chief executive of Ansforce Inc., noted that shell-like resellers can quickly reincorporate under new names after a ban, while Chai Huan-hsin, vice president of CloudExpress Edge Lab, said the targeting of smaller intermediaries indicates that major server makers are already under close US scrutiny."
+        }
+      ]
     }
   ];
 })();
