@@ -12824,6 +12824,95 @@
           "text": "Industry analysts told TaiwanPlus that the newly listed Taiwanese entities appear to be smaller intermediaries and server traders rather than major contract manufacturers, limiting the direct operational impact on Taiwan's AI server assembly sector. Chu Chien-chung, chief executive of Ansforce Inc., noted that shell-like resellers can quickly reincorporate under new names after a ban, while Chai Huan-hsin, vice president of CloudExpress Edge Lab, said the targeting of smaller intermediaries indicates that major server makers are already under close US scrutiny."
         }
       ]
+    },
+    /* ---- published 2026-12-19T16:34:02Z ---- */
+    {
+      "slug": "openai-skydive-security-risks-banking-retail-bot-defenses",
+      "title": "OpenAI's Skydive agent bypasses banking and retail bot defenses, raising enterprise security alarms",
+      "dek": "Axios tests show OpenAI's desktop agent navigating Bank of America, Amazon and The New York Times as a logged-in user, complicating compliance and bot detection.",
+      "category": "ai-tools",
+      "subcat": "AI Agents",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-19T16:34:02Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "Skydive",
+        "AI Agents",
+        "Cybersecurity",
+        "Computer Use",
+        "ChatGPT"
+      ],
+      "imageUrl": "assets/img/news/openai-skydive-security-risks-banking-retail-bot-defenses.jpg",
+      "imageAlt": "Exterior of the office building at 1515 Third Street in San Francisco",
+      "imageCaption": "File photo: An office building at 1515 Third Street in San Francisco's Mission Bay neighborhood that has housed OpenAI offices.",
+      "imageCredit": "Coolcaesar via Wikimedia Commons (CC BY 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Axios on X: The security nightmare hiding inside OpenAI's Skydive",
+          "url": "https://x.com/axios/status/2134323971789062176"
+        },
+        {
+          "name": "Axios: The security nightmare hiding inside OpenAI's Skydive",
+          "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare"
+        },
+        {
+          "name": "OpenAI: Meet Skydive (product and safety overview)",
+          "url": "https://openai.com/index/meet-skydive/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI's new Skydive computer-use agent is exposing a major blind spot for banks, retailers and corporate security teams because it operates directly inside a user's logged-in desktop session rather than identifying itself as an automated bot, according to hands-on testing published Saturday by Axios."
+        },
+        {
+          "type": "p",
+          "text": "In tests conducted by Axios journalists, Skydive navigated an online banking portal, comparison-shopped across e-commerce sites and accessed New York Times articles, moving through websites that have invested heavily in blocking automated scrapers and bots. Because Skydive views the live screen and controls the mouse and keyboard inside apps the user has already unlocked, websites and corporate networks often cannot distinguish its actions from those of the human account holder."
+        },
+        {
+          "type": "p",
+          "text": "In one Axios test, Skydive handled intermediate steps for a $50 transfer between checking and savings accounts while requiring the user to log in and submit the final transfer manually. Asked to purchase 2026 WNBA Prizm basketball cards, the agent compared retailers, located the lowest price at sporting goods retailer Scheels, asked permission before entering saved contact details and flagged shipping fees and a no-return policy before requesting confirmation. In separate Axios testing, a colleague used Skydive to send money to a child inside Bank of America's website, order a cable on Amazon after passing a human-presence prompt and browse New York Times stories."
+        },
+        {
+          "type": "h2",
+          "text": "Compliance and identity challenges for employers and merchants"
+        },
+        {
+          "type": "p",
+          "text": "Security executives warn that desktop-level agents undercut years of work aimed at separating human identity from machine activity. Axios noted that employees running personal ChatGPT accounts on work computers could inadvertently expose sensitive corporate data across open windows without ever uploading a file, while industry initiatives from Visa, Mastercard and Cloudflare to authenticate AI shopping agents struggle when an agent does not announce itself."
+        },
+        {
+          "type": "quote",
+          "text": "Security and compliance teams now have to untangle what an employee decided to do from what an AI agent did under that employee's account.",
+          "cite": "Ron Williams, founder and CEO of AI security firm Kindo, speaking to Axios"
+        },
+        {
+          "type": "p",
+          "text": "Early adopters and researchers have surfaced additional risks since Skydive's rollout. According to Axios, researchers at Virginia Tech and elsewhere demonstrated that audio played over a video call could prompt Skydive to open a website without a command from the computer's owner, and ZDNET journalist David Gewirtz reported that the agent edited and published an article without pausing for his review. OpenAI also confirmed to VentureBeat that Skydive can see content in other visible windows and does not currently let users exclude individual applications from its view."
+        },
+        {
+          "type": "h2",
+          "text": "OpenAI's real-time safety stack"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI launched Skydive on December 14 inside the ChatGPT desktop app for macOS and expanded availability to Windows on December 18. Built on the GPT-6 model family and powered by GPT-6.1 Terra, the tool streams a live video feed of the entire desktop and real-time voice audio instead of taking sequential screenshots, running 17 times faster on its Default tier and 26 times faster on its Fastest tier than earlier ChatGPT computer use, according to OpenAI."
+        },
+        {
+          "type": "p",
+          "text": "In its launch announcement, OpenAI said it redesigned its safeguards to evaluate what Skydive is about to say or do in real time and block unsafe actions before execution. The company said Skydive pauses for user review before sensitive steps such as sending messages or permanently deleting files, prioritizes human mouse and keyboard input so users can interrupt at any moment, and does not retain screen images, video or microphone audio, though it may keep a prompt transcript, text summary and action log if safety checks flag a concern."
+        },
+        {
+          "type": "p",
+          "text": "Still, Axios noted that those guardrails leave OpenAI deciding where restrictions sit rather than banks, merchants or employers, raising pressure on enterprise security teams to figure out how to monitor and govern desktop agents as availability expands across macOS and Windows."
+        }
+      ]
     }
   ];
 })();
