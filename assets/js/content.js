@@ -12644,6 +12644,91 @@
           "text": "The $1,780 credit tally for an eight-hour autonomous run also highlights the compute economics of long-horizon agentic tasks. While autonomous coding and 3D-pipeline orchestration are driving rapid token consumption across platforms such as Perplexity Computer, high-intensity multi-hour runs remain costly compared with standard chat or search queries."
         }
       ]
+    },
+    /* ---- published 2026-12-19T13:47:15Z ---- */
+    {
+      "slug": "us-senators-eleventh-hour-push-three-ai-chip-export-control-bills",
+      "title": "U.S. senators launch eleventh-hour push to pass three AI chip export control bills",
+      "dek": "After the annual defense bill stalled, bipartisan senators are trying to pass the MATCH Act, AI OVERWATCH Act, and Chip Security Act via unanimous consent.",
+      "category": "ai-policy",
+      "subcat": "Semiconductor Policy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-19T13:47:15Z",
+      "readMins": 3,
+      "tags": [
+        "AI chip export controls",
+        "U.S. Senate",
+        "Chip Security Act",
+        "MATCH Act",
+        "AI OVERWATCH Act",
+        "Nvidia",
+        "NDAA"
+      ],
+      "imageUrl": "assets/img/news/us-senators-eleventh-hour-push-three-ai-chip-export-control-bills.jpg",
+      "imageAlt": "Western front of the United States Capitol building in Washington, D.C.",
+      "imageCaption": "File photo: The western front of the United States Capitol in Washington, where senators are seeking unanimous consent on three AI chip export control bills.",
+      "imageCredit": "Noclip via Wikimedia Commons (Public domain)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Hill on X: Senators making last-ditch effort to pass trio of chip export control measures",
+          "url": "https://x.com/thehill/status/2134281596178161890"
+        },
+        {
+          "name": "The Hill: Senate chip export bills face eleventh-hour push through unanimous consent",
+          "url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/"
+        },
+        {
+          "name": "Semafor: Fate of export control bills unclear after NDAA failure",
+          "url": "https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "U.S. senators are making a last-ditch effort to pass three bipartisan semiconductor export control bills as standalone legislation after the annual National Defense Authorization Act (NDAA) stalled in Congress, according to reporting from The Hill and Semafor."
+        },
+        {
+          "type": "p",
+          "text": "Lawmakers had expected the measures to clear Congress inside the year-end defense package, but The Hill reported on Dec. 19 that the NDAA is in jeopardy amid a standoff over Senate Democrats' push for restrictions related to the Iran war. In response, Senate leaders from both parties have begun \"hotlining\" the three export bills—an informal process to check for objections—in hopes of passing them by unanimous consent, The Hill reported, noting Punchbowl News first reported on the new push Thursday."
+        },
+        {
+          "type": "h2",
+          "text": "Three bills targeting AI chip exports and diversion"
+        },
+        {
+          "type": "p",
+          "text": "Democratic negotiators on the push include Sens. Andy Kim (D-N.J.), Senate Minority Leader Chuck Schumer (D-N.Y.), and Elizabeth Warren (D-Mass.), while Sen. Tom Cotton (R-Ark.) is leading the effort for Republicans, according to The Hill. Together, the trio of bills targets chipmaking equipment, congressional oversight, and physical tracking or verification of restricted hardware:"
+        },
+        {
+          "type": "p",
+          "text": "The Multilateral Alignment of Technology Controls on Hardware (MATCH) Act, introduced earlier this year by Kim, Schumer, and Sens. Pete Ricketts (R-Neb.) and Jim Risch (R-Idaho), would tighten restrictions on overseas sales of high-end chipmaking tools. The Artificial Intelligence Oversight of Verified Exports and Restrictions on Weaponizable Advanced Technology to Covered High-Risk Actors (AI OVERWATCH) Act, led by Warren, would give Congress greater oversight over chip export decisions. Cotton's Chip Security Act would require restricted chips to incorporate a security mechanism to prevent illegal diversion."
+        },
+        {
+          "type": "p",
+          "text": "Both The Hill and Semafor reported that the measures gained momentum following reports of Nvidia's advanced AI chips reaching China, alongside revelations regarding Nvidia CEO Jensen Huang's affair with a woman U.S. officials suspected of passing information to Beijing. Scrutiny has also focused on the Commerce Department: Secretary Howard Lutnick appeared before the Senate Banking Committee on Thursday to defend the agency's export-control record, where Sen. Jim Banks (R-Ind.) criticized Commerce for opposing last year's GAIN AI Act, which passed the Senate in the 2025 NDAA before being removed from the final legislation."
+        },
+        {
+          "type": "h2",
+          "text": "Mixed outlook and next steps in Congress"
+        },
+        {
+          "type": "p",
+          "text": "Passage through unanimous consent remains uncertain because any single senator can block the expedited process. Warren told The Hill that negotiators are \"very, very, very, very close,\" adding, \"Which means we're also not there.\" Kim told The Hill on Friday, \"We're going to keep pushing,\" while acknowledging, \"we'll see where things go.\""
+        },
+        {
+          "type": "p",
+          "text": "Republican views were split. Sen. John Kennedy (R-La.) endorsed the push, telling reporters, \"Would I support it? Short answer, yes. Long answer, hell yes.\" By contrast, Sen. Thom Tillis (R-N.C.) raised concerns on Friday about bypassing regular order, saying many were surprised the bills were moving through unanimous consent and relaying tech-sector feedback that \"the timing and method is just not workable for them,\" according to The Hill."
+        },
+        {
+          "type": "p",
+          "text": "Outside Congress, nearly a dozen national security and AI policy experts sent a letter to leadership in both chambers urging passage via unanimous consent or the NDAA, warning that AI chip smuggling has reached a \"crisis point,\" Semafor reported. If the bills clear the Senate, they must still pass the House, which is scheduled to return Monday for votes; House Foreign Affairs Committee Chair Brian Mast (R-Fla.) told Semafor he would bring the export bills up under suspension of the rules on Monday."
+        }
+      ]
     }
   ];
 })();
