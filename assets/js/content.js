@@ -12288,6 +12288,92 @@
           "text": "Democrats are set to take power in 16 days, setting up an early test in 2027 over whether bipartisan concern around AI risks and data-center energy demand can overcome White House opposition to binding federal rules."
         }
       ]
+    },
+    /* ---- published 2026-12-19T02:40:16Z ---- */
+    {
+      "slug": "meta-releases-muse-glimmer-1-5-30b-open-weight-local-agentic-model",
+      "title": "Meta releases Muse Glimmer 1.5, an Apache 2.0 30B local agentic and coding AI model",
+      "dek": "Meta's new 30-billion-parameter multimodal model runs on a single consumer GPU with 1M context in 32 GB RAM and ships alongside the open-source muse-inference engine.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MENLO PARK",
+      "dateISO": "2026-12-19T02:40:16Z",
+      "readMins": 3,
+      "tags": [
+        "Meta",
+        "Muse Glimmer 1.5",
+        "Open-Weight AI",
+        "Local AI",
+        "Agentic AI",
+        "Apache 2.0",
+        "muse-inference"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Meta AI Research: Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+        },
+        {
+          "name": "The Verge: Meta announced a new version of its open-weights AI model",
+          "url": "https://www.theverge.com/tech/1059549/meta-announced-a-new-version-of-its-open-weight-model"
+        },
+        {
+          "name": "NVIDIA AI on X congratulating Meta's Muse team",
+          "url": "https://x.com/NVIDIAAI/status/2134114306212176052"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Meta released Muse Glimmer 1.5 on Dec. 18, introducing a 30-billion-parameter dense multimodal language model designed for local agentic and coding workflows on a single consumer GPU or laptop. Released under the Apache 2.0 license, the open-weights model is available immediately on dev.meta.ai and Hugging Face alongside a new open-source local inference engine called muse-inference."
+        },
+        {
+          "type": "p",
+          "text": "Muse Glimmer 1.5 keeps the same 30-billion-parameter architecture as the original Muse Glimmer 1.0, which launched in August 2026, according to The Verge. Meta said in its release post that the updated model delivers performance previously requiring hundreds of billions of parameters while running offline with shorter reasoning traces and fewer tool calls."
+        },
+        {
+          "type": "quote",
+          "text": "Muse Glimmer 1.5 marks a major leap in agentic and coding capability, reasons more efficiently with fewer tool calls, and runs faster on local hardware, making it the best locally deployable model of its size.",
+          "cite": "Meta AI Research, Dec. 18, 2026"
+        },
+        {
+          "type": "h2",
+          "text": "Benchmarks and token efficiency"
+        },
+        {
+          "type": "p",
+          "text": "In evaluations published by Meta at its highest controllable reasoning effort (xhigh), Muse Glimmer 1.5 posted large gains over its predecessor across coding, agentic, and multimodal suites. On DeepSWE v1.1, the model scored 74.1, up from 4.4 for Muse Glimmer 1.0 and ahead of Qwen4-35B-A3B at 63.0. On Terminal-Bench 4.1-AA it reached 34.9, compared with 0.5 for Glimmer 1.0 and 21.2 for Qwen4-35B-A3B, while FrontierCode-AA 2.0 rose to 26.2 from 1.3."
+        },
+        {
+          "type": "p",
+          "text": "Agentic benchmarks showed similar jumps. Muse Glimmer 1.5 recorded a 1,547 Elo rating on AA-Briefcase v1.1, 65.0 on AutomationBench-AA, and 39.7 on Agents' Last Exam (ALE v1.1). Multimodal scores reached 32.1 on OSWorld v2.1 and 66.0 on VideoMME v2, with native support for both image and video inputs. On the Artificial Analysis Intelligence Index v5.0.2, Meta reported a score of 34 using 88.65 million output tokens, compared with Qwen4-35B-A3B's score of 25 at 174.6 million tokens."
+        },
+        {
+          "type": "h2",
+          "text": "Quantization and local hardware support"
+        },
+        {
+          "type": "p",
+          "text": "To fit on consumer hardware, Meta released full-precision weights alongside INT4 and NVFP4 quantized checkpoints and DFlash-2 speculative-decoding drafters. With 4-bit KV-cache quantization, the model fits a 1-million-token context window inside 32 GB of RAM—requiring roughly 22.1 GiB in INT4 and 21.8 GiB in NVFP4 for weights and cache, excluding runtime buffers—with average accuracy degradation of 2.0 percent and 1.3 percent respectively across 16 benchmarks. On 24 GB GPUs such as the RTX 4090, it supports 512K context or 1M context with vision-encoder CPU offloading."
+        },
+        {
+          "type": "p",
+          "text": "Meta's companion muse-inference package on GitHub builds on PyTorch, ExecuTorch, and Helion for Apple Silicon, NVIDIA, and AMD GPUs. The model also supports llama.cpp, ExecuTorch, vLLM, SGLang, and fine-tuning with TorchTitan. On an NVIDIA RTX 5090 using NVFP4, Meta reported throughput peaking at 12.9K tokens per second at 2K input tokens and 6.8K tokens per second at 128K tokens. NVIDIA's official AI account congratulated Meta's Muse team in a post on X on Dec. 19, calling it \"Another good local model!\""
+        },
+        {
+          "type": "h2",
+          "text": "Safety evaluation and rollout"
+        },
+        {
+          "type": "p",
+          "text": "Meta said Muse Glimmer 1.5 was post-trained to meet a strong safety bar and evaluated under its Meta Superintelligence Scaling Framework for severe risks, passing release thresholds detailed in the model card. The open-weights launch arrives as Meta expands its broader Muse lineup, with developer documentation, checkpoints, and muse-inference now live for local deployment."
+        }
+      ]
     }
   ];
 })();
