@@ -12555,6 +12555,95 @@
           "text": "His exit adds to a string of high-profile safety departures from major AI labs, following Geoffrey Hinton's departure from Google in 2023 and Anthropic researcher Jacob Coxon's resignation earlier in 2026."
         }
       ]
+    },
+    /* ---- published 2026-12-19T12:43:08Z ---- */
+    {
+      "slug": "perplexity-gpt-6-3-astra-2-trillion-tokens-unreal-engine-demo",
+      "title": "Perplexity says GPT-6.3 Astra surpassed 2 trillion tokens, showcases $1,780 Unreal Engine demo",
+      "dek": "Perplexity CEO Aravind Srinivas says OpenAI's GPT-6.3 Astra crossed 2 trillion tokens on the platform, sharing an eight-hour Unreal Engine demo built for $1,780 in credits.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-19T12:43:08Z",
+      "readMins": 2,
+      "tags": [
+        "Perplexity",
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "Aravind Srinivas",
+        "Perplexity Computer",
+        "Unreal Engine"
+      ],
+      "imageUrl": "assets/img/news/perplexity-gpt-6-3-astra-2-trillion-tokens-unreal-engine-demo.jpg",
+      "imageAlt": "Still frame from an Unreal Engine Wild West film demo shared by Perplexity CEO Aravind Srinivas on X",
+      "imageCaption": "Still frame from the Wild West Unreal Engine film demo shared by Perplexity CEO Aravind Srinivas.",
+      "imageCredit": "Image: @AravSrinivas via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Aravind Srinivas on X: Astra 6.3 surpasses 2T tokens on Perplexity with 8-hour Unreal Engine demo",
+          "url": "https://x.com/AravSrinivas/status/2134261314658726157"
+        },
+        {
+          "name": "OpenAI ChatGPT Learn: GPT-6.3 Astra release notes",
+          "url": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra"
+        },
+        {
+          "name": "FourWeekMBA: Perplexity Ran 100B Astra Tokens in a Day",
+          "url": "https://fourweekmba.com/ai-perplexity-ran-100b-astra-tokens-in-a-day-1-2m-a-second/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI's GPT-6.3 Astra has surpassed 2 trillion tokens of usage on Perplexity, Chief Executive Aravind Srinivas said in a post on X on December 19 at 12:15 GMT, roughly eight days after the model's debut."
+        },
+        {
+          "type": "p",
+          "text": "Alongside the usage milestone, Srinivas published a video of a Wild West film demo that he said Astra 6.3 built in eight hours inside Unreal Engine, consuming roughly $1,780 in Perplexity Computer credits."
+        },
+        {
+          "type": "quote",
+          "text": "Astra 6.3 has surpassed 2T tokens of usage on Perplexity. Sometimes it gives you crazy outputs that’s hard to believe. Here’s a Wild West film demo it built in 8 hours in Unreal engine, about $1780 in Perplexity Computer credits.",
+          "cite": "Aravind Srinivas, Perplexity CEO, on X"
+        },
+        {
+          "type": "h2",
+          "text": "Rapid ramp since December 11 launch"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI released GPT-6.3 Astra on December 11 across ChatGPT, Codex and its API, describing it as its most capable model yet for coding, visual design and analysis, with native audio and video understanding that lets the model inspect and refine what it builds."
+        },
+        {
+          "type": "p",
+          "text": "Token volume on Perplexity climbed sharply in the days following launch. In earlier updates on X, Srinivas reported that Astra crossed 100 billion tokens on the platform in just over 24 hours, passed 200 billion tokens within roughly two days, and exceeded 1 trillion tokens within 100 hours of release."
+        },
+        {
+          "type": "p",
+          "text": "At the 1-trillion-token mark, Srinivas said usage was split 70% external to 30% internal. He did not disclose an updated breakdown between external customer traffic and internal workloads for the 2-trillion-token milestone."
+        },
+        {
+          "type": "h2",
+          "text": "Agentic 3D workflows and compute costs"
+        },
+        {
+          "type": "p",
+          "text": "Srinivas has pointed to 3D graphics and multi-step engineering as standout workloads for the model. In a December 14 post on X, he wrote that 3D, visual arts and game development tasks were roughly twice as common on GPT-6.3 Astra as on Anthropic's Claude, with software engineering, troubleshooting, scientific research and heavy multi-step tool use accounting for most of the remaining differentiated usage."
+        },
+        {
+          "type": "p",
+          "text": "The Wild West showcase follows another Unreal Engine demonstration Srinivas shared earlier this week, in which Perplexity Computer produced an 87-second deep-sea horror sequence in Unreal Engine 5.9 by coordinating Astra 6.3 subagents to generate Blender assets and textures before rendering 27 shots in Unreal."
+        },
+        {
+          "type": "p",
+          "text": "The $1,780 credit tally for an eight-hour autonomous run also highlights the compute economics of long-horizon agentic tasks. While autonomous coding and 3D-pipeline orchestration are driving rapid token consumption across platforms such as Perplexity Computer, high-intensity multi-hour runs remain costly compared with standard chat or search queries."
+        }
+      ]
     }
   ];
 })();
