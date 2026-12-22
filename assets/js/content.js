@@ -12913,6 +12913,99 @@
           "text": "Still, Axios noted that those guardrails leave OpenAI deciding where restrictions sit rather than banks, merchants or employers, raising pressure on enterprise security teams to figure out how to monitor and govern desktop agents as availability expands across macOS and Windows."
         }
       ]
+    },
+    /* ---- published 2026-12-22T22:05:48Z ---- */
+    {
+      "slug": "openai-gpt-ada-voyager-game-development-critterz-preview",
+      "title": "OpenAI unveils GPT-Ada game-development showcase under Voyager program, releases playable CRITTERZ preview",
+      "dek": "OpenAI built two 3D games in two weeks using GPT-Ada, the first model in its Voyager early-access program, and released a downloadable CRITTERZ research preview.",
+      "category": "ai-models",
+      "subcat": "3D & Gaming",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-22T22:05:48Z",
+      "readMins": 2,
+      "tags": [
+        "OpenAI",
+        "GPT-Ada",
+        "OpenAI Voyager",
+        "CRITTERZ",
+        "Unreal Engine",
+        "Codex",
+        "Game Development"
+      ],
+      "imageUrl": "assets/img/news/openai-gpt-ada-voyager-game-development-critterz-preview.jpg",
+      "imageAlt": "Screenshot of OpenAI's Character Studio showing 3D character animation controls for Skye from CRITTERZ",
+      "imageCaption": "OpenAI's Character Studio tool built with GPT-Ada in Codex for the CRITTERZ game prototype.",
+      "imageCredit": "Photo: @OpenAI via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "OpenAI on X: GPT-Ada game development showcase",
+          "url": "https://x.com/OpenAI/status/2135495906405532006"
+        },
+        {
+          "name": "OpenAI on X: CRITTERZ playable game announcement",
+          "url": "https://x.com/OpenAI/status/2135495966816129178"
+        },
+        {
+          "name": "OpenAI on X: Character Studio built with GPT-Ada in Codex",
+          "url": "https://x.com/OpenAI/status/2135496302599553261"
+        },
+        {
+          "name": "OpenAI: The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development/"
+        },
+        {
+          "name": "Axios: We played OpenAI's 'Critterz' video game. Here's how it stacks up",
+          "url": "https://www.axios.com/2026/12/22/openai-critterz-video-game-code"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI on Tuesday showcased new game-development capabilities powered by GPT-Ada, the first model available through its OpenAI Voyager early-access program, detailing how small teams built two playable 3D games in two weeks and releasing a downloadable research preview of CRITTERZ for Mac and Windows."
+        },
+        {
+          "type": "p",
+          "text": "In posts on X and an accompanying blog post, OpenAI said Voyager provides select companies and research organizations earlier access to its most advanced AI capabilities. The company described GPT-Ada as able to create \"increasingly realistic, fully editable 3D worlds\" while preserving artist control over lighting and character movement."
+        },
+        {
+          "type": "h2",
+          "text": "Turning CRITTERZ into a playable game"
+        },
+        {
+          "type": "p",
+          "text": "For its first demonstration, a small OpenAI team partnered with filmmakers at Native Foreign and Amersia to adapt their upcoming feature-length animated film CRITTERZ into a playable third-person adventure game in Unreal Engine. Using film footage and 2D concept art, GPT-Ada generated 3D geometry, textures, materials and animations for the protagonist Skye and the film's island setting."
+        },
+        {
+          "type": "p",
+          "text": "According to OpenAI, the model sculpted mountain ridges and tree roots, wrote shaders for grass and water reflections, and implemented glider physics accounting for wind and gravity. To refine facial expressions and animation details — such as Skye shaking her fur dry after swimming — OpenAI used GPT-Ada in Codex to build a custom tool called Character Studio, enabling artists to adjust eyebrows, eyelids and mouth movements independently. Another Codex-built tool let developers plot characters, routes and dialogue on a 3D map and play through the resulting mission roughly an hour later."
+        },
+        {
+          "type": "h2",
+          "text": "Unreal Engine 5.9 prototype and early reception"
+        },
+        {
+          "type": "p",
+          "text": "In a second project, a small OpenAI team built an original game from scratch in Epic Games' Unreal Engine 5.9 after consulting with Epic specialists across art, lighting, physics and rendering. OpenAI said GPT-Ada allowed the group to test dozens of prototypes and build an environment containing hundreds of individually modeled objects that players could break apart."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI released the CRITTERZ game as an approximately 1.8 GB research preview for Mac and Windows, noting that performance may vary across devices. In a hands-on review published Tuesday, Axios praised the 3D island's graphic design and physics — including fur-shaking animations and spiderwebs that slow character movement — while reporting that gameplay felt \"clunky and choppy\" on a MacBook Air."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI argued that faster prototyping could allow game studios to test more concepts in parallel and let animation studios build companion games alongside films still in production, as early access to GPT-Ada expands to select partners under the Voyager program."
+        }
+      ]
     }
   ];
 })();
