@@ -13006,6 +13006,106 @@
           "text": "OpenAI argued that faster prototyping could allow game studios to test more concepts in parallel and let animation studios build companion games alongside films still in production, as early access to GPT-Ada expands to select partners under the Voyager program."
         }
       ]
+    },
+    /* ---- published 2026-12-22T23:12:24Z ---- */
+    {
+      "slug": "trump-leaves-veto-open-on-bipartisan-us-ai-chip-export-control-bill-passed-by",
+      "title": "Trump leaves veto open on bipartisan US AI chip export control bill passed by Congress",
+      "dek": "President Donald Trump said \"we'll see\" on signing the Export Controls Modernization Act, leaving chipmakers, AI labs and European allies uncertain over new curbs on AI chip sales.",
+      "category": "ai-policy",
+      "subcat": "Export Controls",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "PALM BEACH, FLORIDA",
+      "dateISO": "2026-12-22T23:12:24Z",
+      "readMins": 2,
+      "tags": [
+        "Donald Trump",
+        "AI Chips",
+        "Export Controls",
+        "Nvidia",
+        "ASML",
+        "China",
+        "European Union",
+        "US Congress"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Straits Times on X: Trump leaves veto open for chip export curb bill",
+          "url": "https://x.com/straits_times/status/2135511400596300075"
+        },
+        {
+          "name": "Bloomberg on X: Markets Fall on New US Chip Legislation",
+          "url": "https://x.com/business/status/2135511467076067568"
+        },
+        {
+          "name": "CNBC: Trump leaves open whether he'll sign AI chip export control bill",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        },
+        {
+          "name": "The Guardian: Why are China and the EU unhappy about a US law to restrict chip exports?",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy"
+        },
+        {
+          "name": "Politico: Trump leaves world guessing on chip crackdown spurred by Nvidia",
+          "url": "https://www.politico.com/news/2026/12/22/trump-leaves-world-guessing-on-chip-crackdown-spurred-by-nvidia-01224631"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "US President Donald Trump on Tuesday declined to say whether he will sign sweeping bipartisan legislation tightening American export controls on advanced artificial intelligence chips, leaving semiconductor makers, frontier AI labs and foreign governments waiting on a possible veto."
+        },
+        {
+          "type": "p",
+          "text": "Speaking to reporters outside his Mar-a-Lago estate in Palm Beach, Florida, before meeting Israeli Prime Minister Gadi Eisenkot, Trump was noncommittal when asked whether he would sign the bill."
+        },
+        {
+          "type": "quote",
+          "text": "We'll see. We're looking at it now. I just got it.",
+          "cite": "Donald Trump, US President, speaking to reporters at Mar-a-Lago (via AFP / The Straits Times and CNBC)"
+        },
+        {
+          "type": "p",
+          "text": "The Export Controls Modernization Act cleared the House of Representatives 331-0 on Monday after passing the Senate unanimously on Sunday, CNBC reported. Because both chambers have already left Washington with less than two weeks remaining in the current Congress, Trump could effectively block the measure without a formal veto override vote."
+        },
+        {
+          "type": "h2",
+          "text": "What the legislation requires"
+        },
+        {
+          "type": "p",
+          "text": "Lawmakers moved after bipartisan scrutiny of Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick over the diversion of advanced US AI semiconductors to China. According to CNBC and The Guardian, the legislation would restrict the administration's ability to authorize exports of advanced AI chips to China, expand congressional oversight of Commerce Department licensing decisions, and tighten barriers against Chinese access to US chips via overseas data centers."
+        },
+        {
+          "type": "p",
+          "text": "The bill also requires exported chips to include location-verification technology or other safeguards against diversion, raises penalties for violations and extends the statute of limitations, The Guardian reported."
+        },
+        {
+          "type": "h2",
+          "text": "Industry uncertainty and pushback from Europe and Beijing"
+        },
+        {
+          "type": "p",
+          "text": "According to Politico, four tech industry lobbyists and two people close to the White House said they had received little signal on whether Trump would approve the package, with one lobbyist representing a frontier AI lab saying they were \"completely in the dark.\" Bloomberg reported that new US chip legislation weighed on technology and semiconductor stocks on Tuesday."
+        },
+        {
+          "type": "p",
+          "text": "The bill has also drawn sharp criticism abroad. The European Union and the Netherlands oppose provisions pushing US allies to further curb sales of chipmaking equipment to China — measures that could affect Dutch lithography supplier ASML, which expects China to account for roughly 20 percent of its 2026 sales, according to The Guardian."
+        },
+        {
+          "type": "quote",
+          "text": "Before the act enters into force, there is a window of opportunity for the EU and the US to find common ground. We call on our US partners to seize this opportunity.",
+          "cite": "Ursula von der Leyen, European Commission President (via The Guardian)"
+        },
+        {
+          "type": "p",
+          "text": "Beijing also condemned the legislation, with Chinese Foreign Ministry spokesperson Guo Jiakun accusing Washington of overstretching national security and abusing export controls."
+        }
+      ]
     }
   ];
 })();
