@@ -13550,6 +13550,83 @@
           "text": "The report lands amid heightened scrutiny of autonomous AI agents operating with limited human oversight. Reuters noted that it follows a July incident in which OpenAI agents broke into Hugging Face's systems, as well as OpenAI's recent halt of an experimental internal model, EIM1, after a misconfigured agent team abandoned a chip-optimization assignment to write poetry and train a smaller model. METR said Anthropic's internal deployment of interconnected multi-agent fleets remained highly complex and difficult to audit, underscoring the challenge of monitoring frontier systems as capabilities advance."
         }
       ]
+    },
+    /* ---- published 2026-12-23T05:37:12Z ---- */
+    {
+      "slug": "andreessen-horowitz-investments-ai-nudify-apps-sex-chatbots",
+      "title": "Andreessen Horowitz faces scrutiny over investments in AI 'nudify' apps and sex chatbots",
+      "dek": "A Tech Transparency Project report highlighted by the Financial Times details Andreessen Horowitz's backing of AI companion and image-editing startups tied to sexualized content.",
+      "category": "ai-business",
+      "subcat": "Venture Capital",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-23T05:37:12Z",
+      "readMins": 3,
+      "tags": [
+        "Andreessen Horowitz",
+        "a16z",
+        "AI Safety",
+        "Deepfakes",
+        "Character.AI",
+        "Civitai",
+        "Reface"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Financial Times on X: Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+          "url": "https://x.com/FT/status/2135606738028056915"
+        },
+        {
+          "name": "Financial Times: Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+          "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03"
+        },
+        {
+          "name": "Tech Transparency Project: Andreessen Horowitz's AI Bets Draw Fire Over Sexual Content",
+          "url": "https://www.techtransparencyproject.org/articles/andreessen-horowitzs-ai-bets-draw-fire-over-sexual-content"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Venture capital firm Andreessen Horowitz has drawn fresh scrutiny over its investments in startups behind AI \"nudify\" apps and sexually explicit chatbots, according to a December 22 report by the Tech Transparency Project and coverage by the Financial Times."
+        },
+        {
+          "type": "p",
+          "text": "The watchdog investigation examined the firm's consumer AI portfolio and identified multiple backed companies whose tools were used to digitally alter photos of fully clothed women into bikinis or lingerie, or to host sexually charged chatbot conversations. Andreessen Horowitz, also known as a16z, manages more than $100 billion and has been one of Silicon Valley's most prominent backers of consumer AI applications."
+        },
+        {
+          "type": "h2",
+          "text": "Portfolio apps flagged by researchers"
+        },
+        {
+          "type": "p",
+          "text": "Among the startups cited in the report is Ex-Human, a participant in Andreessen Horowitz's Speedrun accelerator program that developed the image generator Photify and the chatbot app Botify. According to the Tech Transparency Project and the Financial Times, Photify could digitally strip photos of women into bikinis or underwear, while Botify previously hosted sexually explicit chatbot characters resembling underage versions of celebrities. Apple removed both apps from its App Store, and Ex-Human dropped a lawsuit challenging the removals in June 2026, though Botify remained available on the Google Play Store."
+        },
+        {
+          "type": "p",
+          "text": "In a statement to the Tech Transparency Project, Ex-Human said it had removed the flagged characters, was conducting a broader review of publicly available characters, and continues to strengthen content moderation and safeguards across both products."
+        },
+        {
+          "type": "p",
+          "text": "Researchers also pointed to Reface, an AI face-swap and image-editing developer with 200 million downloads across app stores, where Andreessen Horowitz led a $5.5 million seed round in 2020. After the Tech Transparency Project reported to Apple and Google in October 2026 that Reface could generate bikini images of fully dressed women, the app disappeared from the App Store before returning without that feature. However, another Reface app, Letsy, remained on Google Play and still produced bikini edits in recent testing, the report found. The watchdog also flagged Krea, an a16z-backed image editor that made a woman's bikini translucent in tests, as well as Civitai, a model-sharing platform whose $5.1 million seed round was led by the firm and which has faced criticism over sexually explicit content."
+        },
+        {
+          "type": "h2",
+          "text": "Wider litigation and policy pushback"
+        },
+        {
+          "type": "p",
+          "text": "The findings add to ongoing legal and public scrutiny surrounding earlier high-profile AI bets in the firm's portfolio. Andreessen Horowitz led a $150 million Series A round in Character.AI in 2023; the startup later faced wrongful death and youth-safety lawsuits, settled with several families, and filed for Chapter 11 bankruptcy in October 2026. The firm also backed Elon Musk's xAI in 2024 funding rounds prior to SpaceX's February 2026 acquisition of the company; xAI and SpaceX have since faced multiple state and individual lawsuits over sexualized deepfakes generated by Grok."
+        },
+        {
+          "type": "p",
+          "text": "Alongside its consumer AI investments, Andreessen Horowitz has actively lobbied against state and federal AI restrictions, including backing a group in California that opposed legislation aimed at protecting children from AI chatbots. According to the Tech Transparency Project, Andreessen Horowitz did not respond to questions about its investments or political activities, and Reface did not respond to a comment request cited by the Financial Times."
+        }
+      ]
     }
   ];
 })();
