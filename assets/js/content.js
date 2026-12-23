@@ -13106,6 +13106,100 @@
           "text": "Beijing also condemned the legislation, with Chinese Foreign Ministry spokesperson Guo Jiakun accusing Washington of overstretching national security and abusing export controls."
         }
       ]
+    },
+    /* ---- published 2026-12-23T00:17:58Z ---- */
+    {
+      "slug": "nvidia-interim-crisis-team-sp-credit-rating-downgrade-aa-minus",
+      "title": "Nvidia forms interim crisis-continuity team as S&P cuts credit rating to AA- over export probes",
+      "dek": "CEO Jensen Huang revealed an emergency interim operating team without naming an heir on the same day S&P Global Ratings lowered Nvidia to AA- with a negative outlook.",
+      "category": "ai-business",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SANTA CLARA",
+      "dateISO": "2026-12-23T00:17:58Z",
+      "readMins": 3,
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "S&P Global Ratings",
+        "AI Chips",
+        "Export Controls",
+        "Semiconductors"
+      ],
+      "imageUrl": "assets/img/news/nvidia-interim-crisis-team-sp-credit-rating-downgrade-aa-minus.jpg",
+      "imageAlt": "Exterior of Nvidia Corporation headquarters in Santa Clara, California",
+      "imageCaption": "File photo: Nvidia headquarters on San Tomas Expressway in Santa Clara, California.",
+      "imageCredit": "Coolcaesar via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Nvidia forms interim crisis-continuity team, CEO Huang says",
+          "url": "https://x.com/Reuters/status/2135525924779053461"
+        },
+        {
+          "name": "SCMP News on X: S&P downgrades Nvidia credit rating over Jensen Huang scandal",
+          "url": "https://x.com/SCMPNews/status/2135517732745748898"
+        },
+        {
+          "name": "CNBC: Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+          "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+        },
+        {
+          "name": "The Next Web: Jensen Huang unveils an emergency succession plan as S&P cuts Nvidia",
+          "url": "https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "SANTA CLARA — Nvidia has formed an interim crisis-continuity team to run the chipmaker if Chief Executive Jensen Huang is suddenly incapacitated, Huang disclosed on Tuesday, the same day S&P Global Ratings cut Nvidia's long-term credit rating by one notch to AA- from AA, according to Reuters and CNBC."
+        },
+        {
+          "type": "p",
+          "text": "S&P kept a negative outlook on Nvidia, citing \"deficiencies in executive oversight\" and warning that another downgrade could follow if ongoing investigations materially harm the company's reputation or business prospects. Nvidia shares closed down 4.6% on Tuesday, while its five-year credit default swaps widened by 147 basis points to 126.852 and the yield on its 4.5% bond due in 2031 rose nearly 8 basis points to 5.71%, CNBC reported."
+        },
+        {
+          "type": "quote",
+          "text": "NVIDIA's business and financial fundamentals remain strong but potential export-control violations and ongoing investigations pose downside credit risks.",
+          "cite": "S&P Global Ratings report, via CNBC"
+        },
+        {
+          "type": "h2",
+          "text": "Emergency operating team, but no heir apparent"
+        },
+        {
+          "type": "p",
+          "text": "Speaking on the No Priors podcast with hosts Sarah Guo and Gavin Baker, Huang said Nvidia had no stand-in structure in place when he resigned on November 12 amid an extramarital affair scandal before being reinstated less than two weeks later, The Next Web reported."
+        },
+        {
+          "type": "quote",
+          "text": "In the event I'm hit by a bus, and recently it felt like I was, there wasn't an interim organisation that was put in place.",
+          "cite": "Jensen Huang, Nvidia CEO, on the No Priors podcast"
+        },
+        {
+          "type": "p",
+          "text": "During Huang's brief departure in November, Nvidia's board appointed Chief Financial Officer Colette Kress as interim chief executive. Huang said the new \"interim chief operating team\" is built around the executives responsible for closing each quarter — spanning sales, chip and systems supply chains, and finance — so the company can keep operating \"without missing a heartbeat.\" Although Huang shared a written succession plan with the board and senior leadership, he declined to name a single successor, saying that selecting an heir apparent demotivates other executives. He added that he wants the board to consider both internal and external candidates and hopes to give a year's notice when he eventually steps down."
+        },
+        {
+          "type": "h2",
+          "text": "Tighter chip oversight and broader AI credit impact"
+        },
+        {
+          "type": "p",
+          "text": "S&P had placed Nvidia's AA rating on CreditWatch with negative implications in late November shortly after Huang's reinstatement. Huang subsequently testified before the Senate Banking Committee and the House Intelligence Committee regarding his affair with Alice Huang, whose Singapore-based company is suspected of diverting Nvidia AI chips to China; Huang denied believing she was a Chinese intelligence asset, CNBC reported."
+        },
+        {
+          "type": "p",
+          "text": "To tighten controls, Huang said Nvidia has hired former intelligence officers, appointed a new compliance chief reporting directly to the board, and will retain ownership of systems — effectively renting them out — whenever it has doubts about a buyer, according to The Next Web. His comments came a day after the U.S. Congress passed tighter limits on China's access to AI chips, sending the bill to President Donald Trump."
+        },
+        {
+          "type": "p",
+          "text": "Market analysts warned the downgrade could ripple across the semiconductor sector. Ken Mahoney, CEO of Mahoney Asset Management, told CNBC that because Nvidia serves as a benchmark name for AI infrastructure, the rating cut raises the possibility that other chipmakers could face tougher credit terms when raising capital."
+        }
+      ]
     }
   ];
 })();
