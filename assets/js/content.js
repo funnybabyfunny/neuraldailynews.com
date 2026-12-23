@@ -13712,6 +13712,91 @@
           "text": "Patrick Wellington, vice chairman of equity advisory at Rothschild & Co, said on December 11 that scrutiny on CEO Jensen Huang and Nvidia's promise of \"rigorous evaluation\" of future deals could mean the peak era of \"Nvidia fuelled private market sponsorship\" has already passed. Patience similarly expects Nvidia to become more selective in 2027 and lean more heavily on asset managers and private credit firms it partnered with in August—though he noted the company cannot step back entirely because many customers rely on its backing to pay for chips."
         }
       ]
+    },
+    /* ---- published 2026-12-23T07:43:13Z ---- */
+    {
+      "slug": "moonshot-ai-kimi-k3-2-flash-number-one-open-weight-webdev-agent-arena",
+      "title": "Moonshot AI's Kimi K3.2 Flash Takes No. 1 Open-Weight Spot on WebDev and Agent Arena",
+      "dek": "Kimi K3.2 Flash (Max) ranks fifth overall on Code Arena: WebDev and leads open-weight models on Agent Arena at a median cost of $0.30 to $0.33 per task.",
+      "category": "ai-models",
+      "subcat": "Benchmarks",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "BEIJING",
+      "dateISO": "2026-12-23T07:43:13Z",
+      "readMins": 3,
+      "tags": [
+        "Moonshot AI",
+        "Kimi K3.2 Flash",
+        "Open-Weight Models",
+        "Arena",
+        "WebDev Arena",
+        "Agent Arena",
+        "Benchmarks"
+      ],
+      "imageUrl": "assets/img/news/moonshot-ai-kimi-k3-2-flash-number-one-open-weight-webdev-agent-arena.jpg",
+      "imageAlt": "Code Arena WebDev leaderboard chart highlighting Kimi K3.2 Flash (Max) score and cost per task",
+      "imageCaption": "Arena's Code Arena: WebDev leaderboard chart showing Kimi K3.2 Flash (Max) ranking No. 1 among open-weight models and No. 5 overall.",
+      "imageCredit": "Chart: @arena via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Kimi by Moonshot AI on X: highlighting Arena WebDev leaderboard results",
+          "url": "https://x.com/Kimi_Moonshot/status/2135641289777467569"
+        },
+        {
+          "name": "Arena on X: Kimi K3.2 Flash (Max) Code Arena: WebDev ranking",
+          "url": "https://x.com/arena/status/2135240297693266172"
+        },
+        {
+          "name": "Arena on X: Kimi K3.2 Flash (Max) Agent Arena Index ranking",
+          "url": "https://x.com/arena/status/2135216410515448056"
+        },
+        {
+          "name": "AlphaSignal: Moonshot AI's Kimi K3.2 Flash Beats Every Open-Weight Model in Web Coding",
+          "url": "https://alphasignal.ai/news/moonshot-ai-s-kimi-k3-2-flash-beats-every-open-weight-model-in-web-coding"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Moonshot AI's new Kimi K3.2 Flash (Max) has debuted as the highest-ranked open-weight model on both Arena's Code Arena: WebDev leaderboard and the Agent Arena Index, sharply lowering the cost of frontier-level coding and agentic performance, according to benchmark results published by Arena and highlighted by Moonshot AI on X."
+        },
+        {
+          "type": "p",
+          "text": "On Code Arena: WebDev, Kimi K3.2 Flash (Max) placed fifth overall and first among open-weight models, leading the second-place open-weight entry by 70 points, Arena reported. According to AlphaSignal's breakdown of the standings, Kimi K3.2 Flash (Max) trailed only proprietary models GPT-6.3 Astra (Max), Claude Opus 5.5 (Max), Claude Fable 5.2 (xHigh) and GPT-6.2 Astra (Max), while finishing roughly 70 points ahead of DeepSeek V4.1 Flash (Max)."
+        },
+        {
+          "type": "h2",
+          "text": "Cost-to-performance gains across coding and agents"
+        },
+        {
+          "type": "p",
+          "text": "Arena said Kimi K3.2 Flash (Max) recorded a median cost of $0.30 per task on Code Arena: WebDev, performing on par with GPT-6.2 Astra (Max) at 94.5% lower cost per task and ahead of Claude Sonnet 5.5 (xHigh) at 90.3% lower cost per task."
+        },
+        {
+          "type": "p",
+          "text": "Compared with Moonshot AI's previous variant, Kimi K3.1 Pro (Max) — which ranked 25th with 1,681 points — Kimi K3.2 Flash (Max) gained 95 points and climbed 20 places. Arena reported gains across every WebDev category, led by Simulations (rising from 27th to 4th, up 147 points to 1,871), Gaming (28th to 5th, up 141 points to 1,871), 3D (28th to 8th, up 131 points) and Frontend (25th to 6th, up 105 points)."
+        },
+        {
+          "type": "p",
+          "text": "In a separate evaluation on the Agent Arena Index, Arena reported that Kimi K3.2 Flash (Max) reached 1,245 points to become the No. 1 open-weight model, 88 points ahead of Kimi K3.1 Pro in second place at a 78% lower median cost per task. At a median cost of $0.33 per task on Agent Arena, Arena said K3.2 Flash (Max) was 91% cheaper than GPT-6.2 Astra (Max) ($3.60 per task) while scoring within 3 points, 65% cheaper than GPT-6.1 Terra (Max) ($0.97) while leading by 9 points, and 65% cheaper than Claude Sonnet 5.5 (High) ($0.95) while leading by 15 points."
+        },
+        {
+          "type": "h2",
+          "text": "Architecture, pricing and availability"
+        },
+        {
+          "type": "p",
+          "text": "Kimi K3.2 Flash is Moonshot AI's first Flash-tier model, featuring a 1-million-token context window alongside native image and video inputs, according to AlphaSignal. It is priced at $0.30 per million input tokens and $1.20 per million output tokens — roughly seven to eight times cheaper than Kimi K3.1 Pro — and is optimized for Huawei Ascend 950DT and Alibaba T-Head Zhenwu chips to run as parallel subagents under K3.1 Pro."
+        },
+        {
+          "type": "p",
+          "text": "While Arena classifies Kimi K3.2 Flash under its open-weight tier based on Moonshot AI's release commitment, AlphaSignal noted that the downloadable weights and public API are still pending and scheduled to arrive within weeks. The model is currently live across Kimi.ai, Kimi mobile apps, Kimi Work and Kimi Code."
+        }
+      ]
     }
   ];
 })();
