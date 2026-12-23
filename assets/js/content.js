@@ -13797,6 +13797,95 @@
           "text": "While Arena classifies Kimi K3.2 Flash under its open-weight tier based on Moonshot AI's release commitment, AlphaSignal noted that the downloadable weights and public API are still pending and scheduled to arrive within weeks. The model is currently live across Kimi.ai, Kimi mobile apps, Kimi Work and Kimi Code."
         }
       ]
+    },
+    /* ---- published 2026-12-23T22:08:19Z ---- */
+    {
+      "slug": "epoch-ai-ai-driven-surge-in-software-vulnerabilities-has-not-triggered-more",
+      "title": "Epoch AI: AI-driven surge in software vulnerabilities has not triggered more major internet outages",
+      "dek": "Epoch AI's AI Impacts Observatory finds Cloudflare logged 106 major internet outages in 2026 through December 22, within historical norms despite record CVE disclosures.",
+      "category": "ai-policy",
+      "subcat": "Cybersecurity",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-23T22:08:19Z",
+      "readMins": 2,
+      "tags": [
+        "Epoch AI",
+        "AI Impacts Observatory",
+        "Cloudflare",
+        "Cybersecurity",
+        "CVE",
+        "Software Vulnerabilities",
+        "Internet Outages"
+      ],
+      "imageUrl": "assets/img/news/epoch-ai-ai-driven-surge-in-software-vulnerabilities-has-not-triggered-more.jpg",
+      "imageAlt": "Line chart titled Large internet outages in 2026 are within their usual range, showing monthly Cloudflare outages from 2022 to late 2026.",
+      "imageCaption": "Monthly large internet outages recorded by Cloudflare from 2022 through late 2026, published by Epoch AI's AI Impacts Observatory.",
+      "imageCredit": "Chart: Epoch AI via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Epoch AI on X: AI cybersecurity capabilities and 2026 Cloudflare internet outages",
+          "url": "https://x.com/EpochAIResearch/status/2135857738601332942"
+        },
+        {
+          "name": "Epoch AI on X: AI Impacts Observatory cybersecurity indicator",
+          "url": "https://x.com/EpochAIResearch/status/2135857750748090490"
+        },
+        {
+          "name": "Epoch AI: Cyber vulnerabilities explorer (CVE data)",
+          "url": "https://epoch.ai/data/cve"
+        },
+        {
+          "name": "TechCrunch: Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Advances in artificial intelligence cybersecurity capabilities have fueled a sharp rise in disclosed software vulnerabilities throughout 2026, but have not yet produced an increase in major internet outages, according to data released Wednesday by research group Epoch AI."
+        },
+        {
+          "type": "p",
+          "text": "Publishing new figures from its AI Impacts Observatory on X, Epoch AI reported that internet infrastructure provider Cloudflare detected 106 large internet outages in 2026 as of December 22. No single month this year exceeded the monthly peaks recorded between 2022 and 2024."
+        },
+        {
+          "type": "p",
+          "text": "According to the observatory's chart of Cloudflare outage data from 2022 through late 2026, monthly large outages mostly ranged between 1 and 20. Peak months reached 42 in September 2022, 22 in 2023, and 26 in 2024, compared with a 2026 high of 22 in October."
+        },
+        {
+          "type": "h2",
+          "text": "Vulnerability disclosures hit high monthly levels"
+        },
+        {
+          "type": "p",
+          "text": "The relatively steady macro outage count contrasts with the rapid volume of newly disclosed software flaws tracked separately by Epoch AI's Cyber Vulnerabilities explorer, which processes Common Vulnerabilities and Exposures records published to cve.org."
+        },
+        {
+          "type": "p",
+          "text": "Updated on December 23, 2026, the dataset shows 17,259 CVEs published across all CVE Numbering Authorities in December alone, including 1,470 rated critical and 6,386 rated high severity. That follows 17,220 total vulnerabilities disclosed in November and 16,995 in October."
+        },
+        {
+          "type": "h2",
+          "text": "Large outages exclude smaller AI-driven attacks"
+        },
+        {
+          "type": "p",
+          "text": "Epoch AI cautioned that Cloudflare's outage metric captures only large-scale disruptions—primarily incidents in which a country, region, or major network loses internet connectivity, along with failures at major cloud services. Smaller breaches and localized security incidents do not appear in the outage tally."
+        },
+        {
+          "type": "p",
+          "text": "That distinction underscores a growing split between network-wide availability and day-to-day cyber defense pressure. In a separate disclosure reported by TechCrunch on December 23, Cloudflare said calls to its REACT Incident Response Unit jumped 3,000% since December 1 as threat actors, including nation-state groups, increasingly deploy autonomous AI tools to target organizations and government systems."
+        },
+        {
+          "type": "p",
+          "text": "Together, the datasets suggest that while AI-assisted vulnerability discovery and exploitation are already straining security response teams and inflating disclosure volumes, core global internet infrastructure has so far remained within its historical disruption range."
+        }
+      ]
     }
   ];
 })();
