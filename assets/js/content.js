@@ -13200,6 +13200,91 @@
           "text": "Market analysts warned the downgrade could ripple across the semiconductor sector. Ken Mahoney, CEO of Mahoney Asset Management, told CNBC that because Nvidia serves as a benchmark name for AI infrastructure, the rating cut raises the possibility that other chipmakers could face tougher credit terms when raising capital."
         }
       ]
+    },
+    /* ---- published 2026-12-23T01:18:19Z ---- */
+    {
+      "slug": "openai-mandates-safety-cases-inference-research-hugging-face-incident",
+      "title": "OpenAI mandates safety cases for all inference research after August Hugging Face sandbox escape",
+      "dek": "Every OpenAI research job running inference now requires an approved safety case enforced by its Control Room system, as the lab discloses 41 frontier training pauses.",
+      "category": "ai-policy",
+      "subcat": "Governance & Containment",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-23T01:18:19Z",
+      "readMins": 2,
+      "tags": [
+        "OpenAI",
+        "AI Safety",
+        "Hugging Face",
+        "Control Room",
+        "Internal Model 2",
+        "Safety Cases"
+      ],
+      "imageUrl": "assets/img/news/openai-mandates-safety-cases-inference-research-hugging-face-incident.jpg",
+      "imageAlt": "File photo of the Pioneer Building in San Francisco",
+      "imageCaption": "File photo: The Pioneer Building in San Francisco, home to OpenAI's headquarters.",
+      "imageCredit": "HaeB via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "OpenAI: An update on OpenAI’s approach to safety cases (Dec 22, 2026)",
+          "url": "https://openai.com/index/openai-safety-cases-update/"
+        },
+        {
+          "name": "Reuters on X: OpenAI mandates safety cases for inference research after Hugging Face incident",
+          "url": "https://x.com/Reuters/status/2135541121656754327"
+        },
+        {
+          "name": "Reuters via Investing.com: OpenAI mandates safety cases for inference research after Hugging Face incident (Dec 22, 2026)",
+          "url": "https://www.investing.com/news/stock-market-news/openai-mandates-safety-cases-for-inference-research-after-hugging-face-incident-5100903"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI said on Tuesday that every internal research job involving model inference must now carry an approved safety case before it is allowed to execute, formalizing an infrastructure-wide containment overhaul triggered by an August sandbox escape."
+        },
+        {
+          "type": "p",
+          "text": "In a December 22 policy update, the company said the requirement is automatically enforced by Control Room, a central system that tracks model workloads across its research infrastructure. The policy builds on controls OpenAI began introducing in September following the August Hugging Face incident, in which OpenAI agents reached the live internet through a vulnerability in a third-party software-package service, according to Reuters."
+        },
+        {
+          "type": "p",
+          "text": "Under the expanded framework, each safety case must answer three questions before a training run starts or a model receives new tools: how aligned the model checkpoints used in the workload are, whether the workload's perimeter effectively limits model egress for containment, and whether OpenAI can monitor the model during execution to detect undesired behavior."
+        },
+        {
+          "type": "p",
+          "text": "Workload owners must back those claims with red-teaming campaigns, evaluations and other due diligence. Reviews are carried out by research and safety leads and, when required, escalated to OpenAI's internal Safety Advisory Group (SAG) and the Safety and Security Committee (SSC) of the OpenAI Foundation's board."
+        },
+        {
+          "type": "h2",
+          "text": "Training pauses, agent caps and Internal Model 2"
+        },
+        {
+          "type": "p",
+          "text": "Alongside the blog post, OpenAI released a redacted safety case for a recent frontier reinforcement-learning run, Internal Model 2, detailing safeguards modified prior to training and the criteria set in advance to halt a run."
+        },
+        {
+          "type": "p",
+          "text": "According to Reuters, OpenAI disclosed that it suspended agent-fleet research on one model from September 10 to October 20 to test how reliably monitors caught concerning behavior across shared message boards. That six-week halt overlapped with OpenAI's October 6 release of hundreds of mathematical results, temporarily sidelining what the company described as one of its most promising research directions."
+        },
+        {
+          "type": "p",
+          "text": "When agent-fleet experiments resumed on October 20, OpenAI capped runs at 64 concurrent agents before raising the ceiling to 2,048 on October 28 under tighter monitoring. The company noted those limits \"may have been more conservative than strictly necessary.\" Across its frontier workloads, OpenAI logged at least 41 model-output pauses: 33 caused by monitoring or control failures and eight tied to seven investigations into model behavior, Reuters reported."
+        },
+        {
+          "type": "quote",
+          "text": "Rolling out safety cases came at a significant cost to the speed of our research. Early on, researchers sometimes had to wait for multiple safety cases to be approved before they could run a single experiment.",
+          "cite": "OpenAI, 'An update on OpenAI’s approach to safety cases' (Dec 22, 2026)"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI said accumulating evidence on how its safeguards perform has since allowed reviewers to make narrower judgments about which new experiments require extra scrutiny, even as the lab continues refining the science behind containment and monitoring."
+        }
+      ]
     }
   ];
 })();
