@@ -13627,6 +13627,91 @@
           "text": "Alongside its consumer AI investments, Andreessen Horowitz has actively lobbied against state and federal AI restrictions, including backing a group in California that opposed legislation aimed at protecting children from AI chatbots. According to the Tech Transparency Project, Andreessen Horowitz did not respond to questions about its investments or political activities, and Reface did not respond to a comment request cited by the Financial Times."
         }
       ]
+    },
+    /* ---- published 2026-12-23T06:42:52Z ---- */
+    {
+      "slug": "nvidia-70-billion-ai-investment-spree-2026-industry-reliance",
+      "title": "Nvidia's $70 billion AI investment spree in 2026 deepens industry reliance on its chips",
+      "dek": "Nvidia invested at least $70 billion across 148 funding rounds in 2026, cementing its role as the AI sector's financing engine even as analysts warn of a 2027 pullback.",
+      "category": "ai-business",
+      "subcat": "Investments",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SANTA CLARA",
+      "dateISO": "2026-12-23T06:42:52Z",
+      "readMins": 3,
+      "tags": [
+        "Nvidia",
+        "AI Financing",
+        "OpenAI",
+        "Anthropic",
+        "CoreWeave",
+        "AI Infrastructure"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "CNBC on X: Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker",
+          "url": "https://x.com/CNBC/status/2135617167517184431"
+        },
+        {
+          "name": "CNBC Tech on X: Nvidia's $70 billion investment spree in 2026",
+          "url": "https://x.com/CNBCtech/status/2135623479315529901"
+        },
+        {
+          "name": "CNBC: Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Nvidia has deployed at least $70 billion into artificial intelligence companies and infrastructure partners in 2026, dramatically expanding its role from dominant chip supplier to what industry observers have dubbed the \"central bank of AI,\" CNBC reported on Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "According to a December 9 regulatory filing cited by CNBC, Nvidia purchased $58.1 billion in equity securities during the first nine months of its 2027 financial year, which began in late January—a more than tenfold jump from just under $5 billion during the same period a year earlier. Data from Dealroom shows Nvidia participated in 148 funding rounds in 2026, up sharply from 97 in 2025."
+        },
+        {
+          "type": "h2",
+          "text": "Funding frontier labs, neoclouds, and data center hardware"
+        },
+        {
+          "type": "p",
+          "text": "The largest checks went to frontier AI labs raising unprecedented capital to build out compute clusters. CNBC reported that Nvidia participated in OpenAI's $122 billion funding round in March and xAI's $20 billion Series E in January. It also joined Anthropic's $30 billion Series G in February and later bought $10 billion of Anthropic shares in November following the lab's initial public offering, according to an Anthropic disclosure on November 20. In October, Nvidia also said it planned to invest $3 billion in Meta's equity offering."
+        },
+        {
+          "type": "p",
+          "text": "Beyond model developers, Nvidia channeled billions into specialized cloud providers and data center supply-chain firms. It closed a $2 billion stock purchase in CoreWeave on January 23, backed Nebius with $2 billion in March, and took roughly $1.5 billion in preferred shares and convertible notes in Nscale. In March, the chipmaker also committed $2 billion each to laser manufacturers Lumentum and Coherent, while networking chip designer Marvell received $2 billion."
+        },
+        {
+          "type": "h2",
+          "text": "Keeping customers locked into Nvidia's ecosystem"
+        },
+        {
+          "type": "p",
+          "text": "Analysts say the strategy serves a clear commercial purpose: recycling capital back into hardware demand while fending off competition from AMD and custom chips built by hyperscalers."
+        },
+        {
+          "type": "quote",
+          "text": "Most of Nvidia's investments return to the company as orders, which is the main reason it does it. Money that goes into a frontier lab, a neocloud or an infrastructure financier tends to return as purchases of Nvidia systems, and it keeps those companies on Nvidia's hardware and software when custom chips from the hyperscalers and AMD are credible alternatives.",
+          "cite": "Nick Patience, AI lead at The Futurum Group, speaking to CNBC"
+        },
+        {
+          "type": "h2",
+          "text": "Scrutiny and a potential 2027 slowdown"
+        },
+        {
+          "type": "p",
+          "text": "Whether Nvidia can maintain that pace in 2027 is an open question. AI infrastructure financing came under strain in the second half of 2026 amid rising interest rates, supply chain bottlenecks, and growing investor skepticism over capital spending returns. Nvidia is also facing export-compliance and disclosure investigations from the U.S. Securities and Exchange Commission, the Justice and Commerce departments, and multiple state authorities following scrutiny over chips reaching China. Nvidia declined to comment to CNBC."
+        },
+        {
+          "type": "p",
+          "text": "Patrick Wellington, vice chairman of equity advisory at Rothschild & Co, said on December 11 that scrutiny on CEO Jensen Huang and Nvidia's promise of \"rigorous evaluation\" of future deals could mean the peak era of \"Nvidia fuelled private market sponsorship\" has already passed. Patience similarly expects Nvidia to become more selective in 2027 and lean more heavily on asset managers and private credit firms it partnered with in August—though he noted the company cannot step back entirely because many customers rely on its backing to pay for chips."
+        }
+      ]
     }
   ];
 })();
