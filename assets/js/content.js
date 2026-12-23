@@ -13886,6 +13886,97 @@
           "text": "Together, the datasets suggest that while AI-assisted vulnerability discovery and exploitation are already straining security response teams and inflating disclosure volumes, core global internet infrastructure has so far remained within its historical disruption range."
         }
       ]
+    },
+    /* ---- published 2026-12-23T23:26:44Z ---- */
+    {
+      "slug": "us-senator-blumenthal-warns-meta-google-openai-spacex-whistleblower-retaliation",
+      "title": "US Senator Blumenthal warns Meta, Google, OpenAI and SpaceX against whistleblower retaliation",
+      "dek": "Connecticut Democrat Richard Blumenthal, slated to chair a Senate investigative subcommittee next year, sent letters warning four major tech and AI firms not to deter whistleblowers.",
+      "category": "ai-policy",
+      "subcat": "Policy & Regulation",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-23T23:26:44Z",
+      "readMins": 2,
+      "tags": [
+        "Richard Blumenthal",
+        "OpenAI",
+        "Google",
+        "Meta",
+        "SpaceX",
+        "AI policy",
+        "whistleblowers",
+        "US Senate"
+      ],
+      "imageUrl": "assets/img/news/us-senator-blumenthal-warns-meta-google-openai-spacex-whistleblower-retaliation.jpg",
+      "imageAlt": "U.S. Senator Richard Blumenthal of Connecticut speaking at a Senate event.",
+      "imageCaption": "File photo: U.S. Senator Richard Blumenthal (D-CT).",
+      "imageCredit": "Senate Democrats via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+          "url": "https://x.com/Reuters/status/2135873280540123251"
+        },
+        {
+          "name": "Reuters: US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+          "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/"
+        },
+        {
+          "name": "Yahoo Finance (Reuters): US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+          "url": "https://ca.finance.yahoo.com/news/us-senator-warns-meta-google-175357776.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "U.S. Senator Richard Blumenthal, a Connecticut Democrat, said on Wednesday, December 23, that he sent letters to the chief executives of Meta, Alphabet's Google, OpenAI and SpaceX warning the companies against retaliating against whistleblowers or discouraging employees from cooperating with congressional investigations, Reuters reported."
+        },
+        {
+          "type": "p",
+          "text": "The letters were sent ahead of the new congressional term in which Blumenthal is slated to chair a Senate subcommittee responsible for investigating misconduct across all branches of government, according to Reuters. Blumenthal, a longtime critic of the largest U.S. technology companies, has said he intends to use that chairmanship to examine wrongdoing across the industry."
+        },
+        {
+          "type": "h2",
+          "text": "Subcommittee warning on federal and state protections"
+        },
+        {
+          "type": "p",
+          "text": "In his letters to the four executives, Blumenthal emphasized that the subcommittee expects full adherence to existing statutory protections for insiders who raise concerns or speak with lawmakers."
+        },
+        {
+          "type": "quote",
+          "text": "The Subcommittee expects you to fully comply with state and federal whistleblower laws, and will treat any attempt to prevent or discourage employees and others from reporting misconduct, whistleblowing or cooperating with its investigations as a serious matter,",
+          "cite": "U.S. Senator Richard Blumenthal (D-CT), in letters to the CEOs of Meta, Google, OpenAI and SpaceX, as reported by Reuters"
+        },
+        {
+          "type": "p",
+          "text": "Reuters reported that the warning covers both direct retaliation and any effort to deter current or former employees and other individuals from reporting misconduct or assisting congressional inquiries."
+        },
+        {
+          "type": "h2",
+          "text": "Why the letters matter for AI and big tech oversight"
+        },
+        {
+          "type": "p",
+          "text": "The four recipients—Meta, Google, OpenAI and SpaceX—sit at the center of U.S. artificial intelligence development, cloud infrastructure and advanced technology deployment. Sending formal pre-session warnings to their chief executives signals that internal governance, employee disclosure policies and compliance with federal oversight will be early priorities when Blumenthal assumes the subcommittee gavel next year."
+        },
+        {
+          "type": "p",
+          "text": "For AI developers in particular, employee disclosures have become a focal point of policy debates in Washington as lawmakers weigh how to oversee frontier model safety, security practices and corporate accountability without relying solely on voluntary company statements. Earlier this year, Blumenthal also pressed the White House for answers on federal AI oversight following reported security incidents involving OpenAI."
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "Blumenthal is scheduled to take over as chair of the Senate investigative subcommittee next year, giving him formal authority to initiate probes and seek testimony or documents from major technology firms. Reuters did not report immediate public responses from Meta, Google, OpenAI or SpaceX to Wednesday's letters, and the subcommittee's specific initial investigation targets have not yet been announced."
+        }
+      ]
     }
   ];
 })();
