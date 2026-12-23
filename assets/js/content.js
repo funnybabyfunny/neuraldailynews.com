@@ -13372,6 +13372,99 @@
           "text": "Alibaba deleted many of the public files shortly after Gritsevskiy published his findings this month and did not respond to requests for comment from The Wall Street Journal. Nvidia Chief Executive Jensen Huang has previously acknowledged that some restricted Nvidia chips have reached China while describing the global supply chain as too vast and complex to police without dedicated intelligence work."
         }
       ]
+    },
+    /* ---- published 2026-12-23T03:25:55Z ---- */
+    {
+      "slug": "lg-sk-telecom-south-korea-sovereign-ai-foundation-model-race",
+      "title": "LG and SK Telecom vie to lead South Korea's sovereign AI foundation model race",
+      "dek": "LG AI Research's 750B K-EXAONE 2.0 and SK Telecom's 688B A.X K2 lead South Korea's state-backed sovereign AI push alongside Upstage as Seoul narrows the field to two finalists.",
+      "category": "ai-policy",
+      "subcat": "Sovereign AI",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SEOUL",
+      "dateISO": "2026-12-23T03:25:55Z",
+      "readMins": 3,
+      "tags": [
+        "South Korea",
+        "LG AI Research",
+        "SK Telecom",
+        "Upstage",
+        "K-EXAONE 2.0",
+        "A.X K2",
+        "Sovereign AI"
+      ],
+      "imageUrl": "assets/img/news/lg-sk-telecom-south-korea-sovereign-ai-foundation-model-race.jpg",
+      "imageAlt": "File photo of the Yeouido business district skyline in Seoul, South Korea",
+      "imageCaption": "File photo: The Yeouido business district skyline in Seoul, South Korea.",
+      "imageCredit": "Ox1997cow via Wikimedia Commons (CC BY 3.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Nikkei Asia on X: LG, SK vie to lead South Korea's sovereign AI effort",
+          "url": "https://x.com/NikkeiAsia/status/2135567516202140072"
+        },
+        {
+          "name": "Nikkei Asia: LG, SK vie to lead South Korea's sovereign AI effort",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-sovereign-ai-effort"
+        },
+        {
+          "name": "Ministry of Science and ICT (MSIT): Phase 2 Evaluation Results Unveiled for the Sovereign AI Foundation Model Project",
+          "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=42&nttSeqNo=1292&sCode=user"
+        },
+        {
+          "name": "The Korea Herald: LG, SKT, Upstage advance in Korea's sovereign AI race",
+          "url": "https://www.koreaherald.com/article/10844040"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "South Korean conglomerates LG and SK Group are competing to lead the country's state-backed sovereign artificial intelligence initiative, as Seoul draws on its semiconductor supply chain and engineering talent to build a homegrown foundation model that reduces reliance on U.S. and Chinese systems, Nikkei Asia reported on Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "The rivalry sits at the center of the Ministry of Science and ICT (MSIT) and National IT Industry Promotion Agency (NIPA) Sovereign AI Foundation Model project, which aims to position South Korea among the world's top three AI powers behind the United States and China. Following the program's second-stage evaluation, three contenders—LG AI Research Institute, SK Telecom, and AI startup Upstage—advanced, while Motif Technologies was eliminated after finishing fourth, according to official MSIT results and The Korea Herald."
+        },
+        {
+          "type": "h2",
+          "text": "Flagship open-source contenders"
+        },
+        {
+          "type": "p",
+          "text": "Each advancing team developed and open-sourced a large-scale foundation model during the first half of 2026 under resource constraints far tighter than those of major U.S. and Chinese labs. According to MSIT's Phase 2 release, LG AI Research Institute entered K-EXAONE 2.0, South Korea's largest domestic model at 750 billion total parameters with 37 billion active parameters (750B-A37B). Released under the Apache 2.0 license with support for 10 languages, K-EXAONE 2.0 posted a 10% gain on combined benchmarks over its predecessor, K-EXAONE 1.0."
+        },
+        {
+          "type": "p",
+          "text": "SK Telecom countered with A.X K2 (688B-A33B), which MSIT said achieved top-tier results among global open-source models on Korean-language and mathematics evaluations. SK Telecom has begun deploying the model across industrial sectors including manufacturing, defense, and biotechnology."
+        },
+        {
+          "type": "p",
+          "text": "The third remaining contender, Upstage, advanced with Solar Open2 (250B-A15B), an agent-oriented model featuring a 1-million-token context window capable of processing hundreds of pages in a single prompt while running on just two Nvidia H200 GPUs for cost efficiency."
+        },
+        {
+          "type": "h2",
+          "text": "Narrowing the global benchmark gap"
+        },
+        {
+          "type": "p",
+          "text": "MSIT reported that all four Phase 2 models were listed as Notable AI Models by U.S. nonprofit research group Epoch AI, making South Korea one of only three countries—alongside the United States and China—with models recognized in 2026. On the Artificial Analysis Intelligence Index (AAII), every Korean team scored 31 or higher, with the top-scoring domestic entry reaching 47 and placing sixth among global open-weight models."
+        },
+        {
+          "type": "p",
+          "text": "The ministry said the score narrowed South Korea's gap with leading global frontier models from 19 points in January 2026 to 16 points in August, while outperforming major European and Canadian open alternatives."
+        },
+        {
+          "type": "h2",
+          "text": "Expanded GPU backing ahead of final cut"
+        },
+        {
+          "type": "p",
+          "text": "To help the remaining three teams close the gap further, MSIT is expanding state-supplied computing capacity from the equivalent of roughly 768 Nvidia B200 GPUs in the first half of the year to about 1,000 in the second half, The Korea Herald reported. Upcoming government evaluation rounds will cut the field from three teams to two finalists as LG, SK Telecom, and Upstage compete for long-term national AI leadership."
+        }
+      ]
     }
   ];
 })();
