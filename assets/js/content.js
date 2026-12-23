@@ -13285,6 +13285,93 @@
           "text": "OpenAI said accumulating evidence on how its safeguards perform has since allowed reviewers to make narrower judgments about which new experiments require extra scrutiny, even as the lab continues refining the science behind containment and monitoring."
         }
       ]
+    },
+    /* ---- published 2026-12-23T02:22:45Z ---- */
+    {
+      "slug": "ai-agent-flags-fake-nvidia-l20d-alibaba-disguised-b300-gpus-china",
+      "title": "AI agent flags fake 'Nvidia L20D' chip in Alibaba files, uncovering B300 GPUs in China",
+      "dek": "A Promontory Labs AI agent spotted a nonexistent 'Nvidia L20D' label in public Alibaba code, revealing export-restricted Blackwell B300 chips running in China.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-23T02:22:45Z",
+      "readMins": 2,
+      "tags": [
+        "Nvidia",
+        "Alibaba",
+        "Blackwell B300",
+        "Export Controls",
+        "Promontory Labs",
+        "AI Agents",
+        "China"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Wall Street Journal on X: AI agent spots fake 'Nvidia L20D' chip in Alibaba files",
+          "url": "https://x.com/WSJ/status/2135550017259643049"
+        },
+        {
+          "name": "The Wall Street Journal: The Accidental Detective Who Discovered Banned Nvidia Chips Inside China",
+          "url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312"
+        },
+        {
+          "name": "Promontory Labs: Some weird things about chips: part 1",
+          "url": "https://promontorylabs.com/blog/chips-1/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "A semiautonomous AI agent scanning public open-source files for safety research stumbled onto a nonexistent \"Nvidia L20D\" processor label in Alibaba repositories, exposing export-restricted Nvidia Blackwell B300 chips operating inside China, according to The Wall Street Journal and primary technical disclosures published by Promontory Labs."
+        },
+        {
+          "type": "p",
+          "text": "Andrew Gritsevskiy, one of two employees at San Francisco startup Promontory Labs, deployed more than 10,000 semiautonomous AI agents to inspect AI models for safety ideas and instructed them to flag anything unusual, the Journal reported. One bot, designated Agent C3494, zeroed in on Alibaba technical files citing an \"Nvidia L20D\" and alerted Gritsevskiy that Nvidia makes no such GPU."
+        },
+        {
+          "type": "quote",
+          "text": "It was kind of an accident. We were doing totally unrelated research.",
+          "cite": "Andrew Gritsevskiy, Promontory Labs, to The Wall Street Journal"
+        },
+        {
+          "type": "h2",
+          "text": "Hardware specs and code comments gave away the disguise"
+        },
+        {
+          "type": "p",
+          "text": "Nvidia sells an export-compliant L20 processor in China, but Gritsevskiy's inspection of a September 28 PyTorch profiler trace in Alibaba's open-source RTP-LLM inference accelerator repository showed hardware far beyond an L20. The device properties listed for \"NVIDIA L20D\" reported 287.4 gigabytes of total global memory and CUDA compute capability 10.3 — specifications matching Nvidia's high-end Blackwell B300 SXM6 GPU, which carries 288 gigabytes of memory and is barred from export to China under U.S. rules."
+        },
+        {
+          "type": "p",
+          "text": "Gritsevskiy did not have to rely on telemetry alone. A handoff page in the same repository stated that experimental machines in the cluster each held eight B300 GPUs and explicitly noted that the machine name L20D did not represent an L20 GPU. Another line in a related file for Alibaba's open-source kernel-tuning agent read: \"vendor SMI is DESENSITIZED (e.g. a B300 is reporting as 'L20D').\""
+        },
+        {
+          "type": "quote",
+          "text": "I don't know who's working on this obfuscation, but their heart really isn't in it.",
+          "cite": "Andrew Gritsevskiy, Promontory Labs blog post"
+        },
+        {
+          "type": "p",
+          "text": "In his technical write-up, Gritsevskiy documented a broader set of disguised hardware labels appearing across public repositories, including L20C corresponding to B200 chips, L20B to GB300, L20A to GB200, L20X to H200, L20Y to H800 and L20Z to H100."
+        },
+        {
+          "type": "h2",
+          "text": "Traced to Inner Mongolia as files disappear"
+        },
+        {
+          "type": "p",
+          "text": "Server logs examined by Gritsevskiy contained a location code pointing to Alibaba's data center in Ulanqab, in China's Inner Mongolia region, the Journal reported. Gritsevskiy said he identified 87 high-end Nvidia chips belonging to Alibaba inside China, a small share of Nvidia's global shipments but concrete evidence of restricted hardware running on mainland clusters."
+        },
+        {
+          "type": "p",
+          "text": "Alibaba deleted many of the public files shortly after Gritsevskiy published his findings this month and did not respond to requests for comment from The Wall Street Journal. Nvidia Chief Executive Jensen Huang has previously acknowledged that some restricted Nvidia chips have reached China while describing the global supply chain as too vast and complex to police without dedicated intelligence work."
+        }
+      ]
     }
   ];
 })();
