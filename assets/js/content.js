@@ -14449,6 +14449,100 @@
           "text": "According to the Ministry of Home Affairs, police in consultation with the Attorney-General's Chambers concluded in February 2026 that there was insufficient evidence to show Alice Huang committed offences related to possible inaccurate declarations under investigation. However, investigators assessed that she had knowingly provided inaccurate information to police to downplay her role at Megaspeed. She was issued a stern warning, barred from re-entering Singapore, and left the country after her passport was returned."
         }
       ]
+    },
+    /* ---- published 2026-12-24T06:03:39Z ---- */
+    {
+      "slug": "tencent-releases-open-weight-hy4-1-flash-220b-moe-model-vllm-support",
+      "title": "Tencent releases open-weight Hy4.1 Flash 220B MoE model with 1M context and day-0 vLLM support",
+      "dek": "Tencent's open-weight Hy4.1 Flash activates 12B of 220B parameters, hits 74.9% on OSWorld 2.1, and ranks #10 open on Code Arena WebDev at $0.04 per task.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SHENZHEN",
+      "dateISO": "2026-12-24T06:03:39Z",
+      "readMins": 3,
+      "tags": [
+        "Tencent",
+        "Hunyuan",
+        "Hy4.1 Flash",
+        "Open-Weight AI",
+        "vLLM",
+        "Mixture of Experts",
+        "OSWorld",
+        "Code Arena"
+      ],
+      "imageUrl": "assets/img/news/tencent-releases-open-weight-hy4-1-flash-220b-moe-model-vllm-support.jpg",
+      "imageAlt": "Exterior view of the Tencent Qianhai Towers in Shenzhen, China",
+      "imageCaption": "File photo: Tencent Qianhai Towers in Shenzhen, China, in May 2022.",
+      "imageCredit": "Sparktour via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Tencent Hy on X: Hy4.1 Flash open weights release announcement",
+          "url": "https://x.com/TencentHunyuan/status/2135963306020180200"
+        },
+        {
+          "name": "Arena on X: Hy4.1 Flash (High) Code Arena WebDev benchmark results",
+          "url": "https://x.com/arena/status/2135964267312828881"
+        },
+        {
+          "name": "vLLM on X: Day-0 support for Tencent Hy4.1 Flash",
+          "url": "https://x.com/vllm_project/status/2135966844867768485"
+        },
+        {
+          "name": "GitHub: Tencent-Hunyuan/Hy4.1-flash model card and architecture specifications",
+          "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+        },
+        {
+          "name": "TechNode: Tencent opens Hy4.1 Flash beta through WorkBuddy",
+          "url": "https://technode.com/2026/12/22/tencent-opens-hy4-1-flash-beta-claiming-better-performance-at-one-twelfth-the-cost-of-hy4/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Tencent's Hunyuan team released open weights for Hy4.1 Flash on Thursday, December 24, unveiling a multimodal mixture-of-experts model built for low-cost agentic workflows, frontend code generation, and everyday office tasks. The weights were published on Hugging Face, GitHub, ModelScope, and AtomGit under the Tencent Hy License, with day-zero inference support in both vLLM and SGLang."
+        },
+        {
+          "type": "p",
+          "text": "According to technical documentation on the Tencent-Hunyuan GitHub repository, Hy4.1 Flash contains 220 billion total parameters—including 63.5 billion N-gram embedding parameters—while activating 12 billion parameters per token (11.3 billion for text and 0.43 billion for vision). The model natively accepts text and image inputs, outputs text, and supports a context window of up to 1 million tokens (1,048,576 tokens)."
+        },
+        {
+          "type": "h2",
+          "text": "Architecture and speculative decoding"
+        },
+        {
+          "type": "p",
+          "text": "Tencent describes Hy4.1 Flash as its most cost-effective Hy-series model to date, introducing three main architectural changes over its flagship Hy4 model. Its 42-layer language backbone pairs one dense feed-forward layer with 41 mixture-of-experts layers using hybrid attention that interleaves sparse attention (IndexPool) and sliding-window attention at a 1:3 ratio under Multi-head Latent Attention."
+        },
+        {
+          "type": "p",
+          "text": "The model also adopts LatentMoE, in which routed experts operate in a lower-dimensional latent space, activating 16 of 512 routed experts alongside one shared expert per token. In addition, an Engram N-gram embedding module augments four backbone layers with 63.4 billion parameters of learned bigrams and trigrams retrieved via multi-head hash lookups. A built-in five-layer drafter called DFly2.1 (0.85 billion parameters) reuses the target model's KV cache and sparse indices to enable long-context speculative decoding."
+        },
+        {
+          "type": "h2",
+          "text": "Benchmarks and pricing"
+        },
+        {
+          "type": "p",
+          "text": "In an announcement on X, Tencent Hunyuan said Hy4.1 Flash achieves a 74.9% task success rate on the OSWorld 2.1 computer-use benchmark, an increase of 6.8 percentage points over the earlier Hy4 Flash. In a separate post confirming day-zero support, the vLLM project noted that Tencent integrated its WorkBuddy desktop agent harness into the reinforcement learning loop to strengthen slide, document, and spreadsheet editing."
+        },
+        {
+          "type": "p",
+          "text": "Independent leaderboard results from Arena showed Hy4.1 Flash (High) debuting on Code Arena: WebDev with 1,633 points—ranking 10th among open models and 42nd overall—a 55-point gain over Hy4 Flash. Arena reported a median task cost of $0.04, 87% lower than flagship Hy4 at $0.30, with the sharpest category jumps in Simulations (#5 open, 1,717 points), 3D (#7 open, 1,672 points), and Gaming (#12 open, 1,684 points). On the Agent Arena index, Hy4.1 Flash placed sixth among open models in Coding and seventh overall, priced at $0.07 per million input tokens and $0.28 per million output tokens."
+        },
+        {
+          "type": "h2",
+          "text": "Rollout from beta to open release"
+        },
+        {
+          "type": "p",
+          "text": "The open-weight release follows a public beta Tencent opened on December 22 through its WorkBuddy desktop AI agent, where the company said the model slightly outperformed flagship Hy4 on routine office tasks at a fraction of the cost, according to TechNode. With open weights and immediate vLLM and SGLang recipes live, developers can now self-host the model or deploy it via OpenAI-compatible APIs."
+        }
+      ]
     }
   ];
 })();
