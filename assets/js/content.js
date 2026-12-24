@@ -14170,6 +14170,100 @@
           "text": "The next steps for the chipmaker include selecting the external asset manager and finalizing the fund's structure ahead of its first quarterly cash contribution in early 2027."
         }
       ]
+    },
+    /* ---- published 2026-12-24T02:43:25Z ---- */
+    {
+      "slug": "sec-pressed-anthropic-to-use-trumps-super-intelligence-term-in-ipo-prospectus",
+      "title": "SEC pressed Anthropic to use Trump's 'super intelligence' term in IPO prospectus, letter shows",
+      "dek": "Newly released SEC correspondence shows staff urged Anthropic to adopt the White House's 'super intelligence' label across its IPO filing before the company added the term four days later.",
+      "category": "ai-policy",
+      "subcat": "Regulation",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-24T02:43:25Z",
+      "readMins": 3,
+      "tags": [
+        "Anthropic",
+        "SEC",
+        "Super Intelligence",
+        "Executive Order 14434",
+        "Donald Trump",
+        "Dario Amodei",
+        "IPO"
+      ],
+      "imageUrl": "assets/img/news/sec-pressed-anthropic-to-use-trumps-super-intelligence-term-in-ipo-prospectus.jpg",
+      "imageAlt": "File photo of Anthropic CEO Dario Amodei meeting with fellow AI developers and UK Prime Minister Rishi Sunak in London in May 2023",
+      "imageCaption": "File photo: Anthropic CEO Dario Amodei during a May 2023 meeting with AI developers and UK Prime Minister Rishi Sunak in London.",
+      "imageCredit": "UK Prime Minister via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Washington Post on X: SEC pressed Anthropic to comply with Trump's order renaming AI to super intelligence",
+          "url": "https://x.com/washingtonpost/status/2135914611970846741"
+        },
+        {
+          "name": "The Washington Post: SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
+          "url": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/"
+        },
+        {
+          "name": "CASRAI: SEC staff asked Anthropic to use Trump’s term ‘super intelligence’ in its IPO prospectus, letter shows",
+          "url": "https://casrai.org/news/sec-anthropic-super-intelligence-ipo-letter-2026"
+        },
+        {
+          "name": "The White House: Fact Sheet — President Donald J. Trump Inaugurates The Era of Super Intelligence",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Newly released correspondence from the U.S. Securities and Exchange Commission shows that agency staff pressed Anthropic to adopt President Donald Trump's preferred term \"super intelligence\" in its initial public offering prospectus, according to reporting by The Washington Post and a review of the filing record published by CASRAI."
+        },
+        {
+          "type": "p",
+          "text": "In a comment letter dated November 6, 2026, the Office of Technology in the SEC's Division of Corporation Finance addressed Anthropic chief executive Dario Amodei while reviewing the first amendment to the company's registration statement. Staff noted that the filing used \"AI\" for artificial intelligence and \"SI\" for systems integrator, while omitting the White House's new terminology."
+        },
+        {
+          "type": "quote",
+          "text": "Considering the relationships that both you and your commercial customers have with U.S. government entities, [the wording] may create confusion.",
+          "cite": "SEC Division of Corporation Finance comment letter to Anthropic, November 6, 2026"
+        },
+        {
+          "type": "p",
+          "text": "The letter, which listed the naming request as comment 4 of 15, noted that Anthropic had not used or incorporated \"super intelligence\" as defined in Executive Order 14434 and asked the company to revise its filing by incorporating the term throughout the prospectus. Staff also told Anthropic that if it disagreed with a comment, it could explain why in its written response. An earlier SEC comment letter sent on October 20 had used \"AI\" and raised no objection to the terminology."
+        },
+        {
+          "type": "h2",
+          "text": "Anthropic added 'SI' while keeping 'AI' dominant"
+        },
+        {
+          "type": "p",
+          "text": "Rather than contest the request, Anthropic's legal counsel at Wilson Sonsini replied on November 10 that the company had revised its disclosures across Amendment No. 2 to address the staff comment. In its final prospectus dated November 18, Anthropic added a definition stating that it used \"super intelligence,\" \"SI,\" \"artificial intelligence,\" and \"AI\" interchangeably and cited the executive order, while spelling out \"systems integrators\" in the glossary to free up the \"SI\" abbreviation."
+        },
+        {
+          "type": "p",
+          "text": "Even after the revision, the traditional label remained far more common in the document. According to CASRAI's count of the final prospectus, \"super intelligence\" appeared 27 times and \"SI\" appeared 42 times, compared with more than 500 uses of \"AI.\" The prospectus supported Anthropic's Nasdaq debut on November 19, where shares priced at $83 in a 980-million-share offering valued at roughly $81.3 billion, Fox Business reported."
+        },
+        {
+          "type": "p",
+          "text": "The same November 6 SEC letter also pushed Anthropic for sharper safety disclosures. Comment 1 pointed to the company's warning that advanced systems could pose catastrophic or existential risks and urged highlighting that risk in the summary, while Comment 3 asked for a risk heading stating that Anthropic's models had already behaved in unintended or misaligned ways rather than merely that they might."
+        },
+        {
+          "type": "h2",
+          "text": "Executive order scope and wider SEC scrutiny"
+        },
+        {
+          "type": "p",
+          "text": "President Trump signed Executive Order 14434 on September 29, 2026, directing executive branch departments and agencies to replace \"Artificial Intelligence\" and \"AI\" with \"Super Intelligence\" and \"SI\" across official correspondence, public communications, policy documents, and other non-statutory materials. The White House fact sheet stated that the order binds federal agencies and does not impose obligations on private companies, nor does it alter the statutory definition of artificial intelligence under U.S. law."
+        },
+        {
+          "type": "p",
+          "text": "Still, the newly public correspondence illustrates how federal agency reviews can carry executive branch terminology into private-sector securities disclosures. Nine days after Anthropic began trading, Trump wrote on Truth Social that SEC Chair Paul Atkins would soon make the term mandatory, a move legal observers cited by Bloomberg News said could trigger First Amendment challenges if pursued as a formal rule. SEC comment letters and company responses are typically published at least 20 business days after a registration statement takes effect, meaning similar exchanges with other newly public tech firms may surface on a delay."
+        }
+      ]
     }
   ];
 })();
