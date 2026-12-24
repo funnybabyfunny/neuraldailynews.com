@@ -14810,6 +14810,102 @@
           "text": "xAI has not yet published technical benchmarks, pricing, or API availability details for the upcoming Grok 4.8 beta, nor has it specified an exact release date beyond the post-Christmas window."
         }
       ]
+    },
+    /* ---- published 2026-12-24T23:32:59Z ---- */
+    {
+      "slug": "trump-to-sign-us-ai-chip-export-controls-bill-chip-tracking-china",
+      "title": "Trump to Sign US AI Chip Export Controls Bill Mandating Chip Tracking as China Warns of Countermeasures",
+      "dek": "President Trump said he will sign bipartisan legislation expanding congressional oversight of AI chip exports, mandating chip tracking against smuggling, and tightening allied equipment curbs.",
+      "category": "ai-policy",
+      "subcat": "Export Policy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-24T23:32:59Z",
+      "readMins": 3,
+      "tags": [
+        "Donald Trump",
+        "AI Chips",
+        "Export Controls",
+        "Nvidia",
+        "Semiconductors",
+        "US-China",
+        "Congress",
+        "Rare Earths"
+      ],
+      "imageUrl": "assets/img/news/trump-to-sign-us-ai-chip-export-controls-bill-chip-tracking-china.jpg",
+      "imageAlt": "File photo of an Nvidia H100 PCIe data center GPU",
+      "imageCaption": "File photo: An Nvidia H100 data center GPU, part of the class of advanced AI accelerators targeted by US semiconductor export controls.",
+      "imageCredit": "极客湾Geekerwan via Wikimedia Commons (CC BY 3.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": true,
+      "sources": [
+        {
+          "name": "The New York Times on X: Trump says he will sign legislation tightening semiconductor export controls",
+          "url": "https://x.com/nytimes/status/2136242100022714671"
+        },
+        {
+          "name": "Reuters: Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+          "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+        },
+        {
+          "name": "CNN: Trump says he'll sign bill restricting export of advanced chips",
+          "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "US President Donald Trump said on Thursday that he will sign sweeping congressional legislation tightening controls on China's access to advanced American AI chips and semiconductor manufacturing equipment, ruling out a veto despite his stated reservations about the measure's impact on the chip industry and US-China relations."
+        },
+        {
+          "type": "quote",
+          "text": "I think it’s a bill that can cause lots of problems, but I’m going to sign it.",
+          "cite": "President Donald Trump, in a phone interview with NBC News, as reported by Reuters"
+        },
+        {
+          "type": "p",
+          "text": "The legislation passed unanimously in both chambers of Congress after lawmakers from both parties criticized the Trump administration's handling of Nvidia chip sales to China, according to Reuters. The unanimous vote underscored broad bipartisan support in Washington for restricting Beijing's access to frontier compute hardware in order to preserve the United States' lead in artificial intelligence."
+        },
+        {
+          "type": "h2",
+          "text": "Tracking mandates, congressional oversight and allied equipment curbs"
+        },
+        {
+          "type": "p",
+          "text": "The measure reshapes how the US governs high-end AI silicon and semiconductor supply chains in three key ways, per Reuters. First, it grants Congress expanded authority over advanced chip exports, reducing executive-branch latitude over licensing and export policy. Second, it requires semiconductor companies to track their chips to prevent smuggling and diversion into restricted markets. Third, it mandates tighter restrictions on exports of chipmaking equipment to China by US allies."
+        },
+        {
+          "type": "p",
+          "text": "According to Reuters, the legislation follows a scandal involving AI chip leader Nvidia and its dealings with China. As the bill and its provisions gained momentum in Washington over recent months, shares of major semiconductor manufacturing equipment makers have declined, reflecting investor concern over lost revenue and stricter compliance obligations across the global lithography and fabrication supply chain."
+        },
+        {
+          "type": "p",
+          "text": "The New York Times also reported on Thursday that Trump confirmed he would sign the semiconductor export-controls bill despite his reservations about its potential consequences for US chipmakers and bilateral ties with Beijing. CNN similarly reported that Trump plans to sign the advanced chip export measure despite concerns over its economic and diplomatic fallout."
+        },
+        {
+          "type": "h2",
+          "text": "Beijing warns of countermeasures amid trade truce extension"
+        },
+        {
+          "type": "p",
+          "text": "China responded sharply to Trump's announcement. In a statement cited by Reuters, the Chinese embassy in Washington urged the United States to abandon the legislation and warned of retaliation if it is enacted."
+        },
+        {
+          "type": "quote",
+          "text": "China once again calls on the US to stop politicizing and weaponizing trade and tech issues and halt the legislation process. Otherwise, China will respond with resolute countermeasures.",
+          "cite": "Chinese Embassy in Washington, statement reported by Reuters"
+        },
+        {
+          "type": "p",
+          "text": "Reuters reported on Wednesday that Beijing had been weighing broad new restrictions on rare earth exports—including a possible outright ban—if the US chip legislation became law. Rare earth elements are critical inputs across electronics, defense systems, and high-tech manufacturing."
+        },
+        {
+          "type": "p",
+          "text": "Trump's remarks came shortly after the United States said it had agreed to extend a trade truce with China by six months. A senior Trump administration official told Reuters that the chip export legislation was not a factor in that extension, noting that the truce agreement is narrowly focused and does not cover export controls."
+        }
+      ]
     }
   ];
 })();
