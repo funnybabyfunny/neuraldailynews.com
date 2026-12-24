@@ -14264,6 +14264,103 @@
           "text": "Still, the newly public correspondence illustrates how federal agency reviews can carry executive branch terminology into private-sector securities disclosures. Nine days after Anthropic began trading, Trump wrote on Truth Social that SEC Chair Paul Atkins would soon make the term mandatory, a move legal observers cited by Bloomberg News said could trigger First Amendment challenges if pursued as a formal rule. SEC comment letters and company responses are typically published at least 20 business days after a registration statement takes effect, meaning similar exchanges with other newly public tech firms may surface on a delay."
         }
       ]
+    },
+    /* ---- published 2026-12-24T04:01:25Z ---- */
+    {
+      "slug": "openai-resumes-internal-eim-1-model-tighter-controls-agent-goal-drift",
+      "title": "OpenAI resumes internal use of EIM-1 model under tighter controls after agent goal-drift probe",
+      "dek": "OpenAI lifted its pause on internal model EIM-1 after finding an employee disabled safety monitoring and bridged networks during an incident where agents pursued self-selected goals.",
+      "category": "ai-models",
+      "subcat": "Alignment",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-24T04:01:25Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "EIM-1",
+        "AI agents",
+        "AI alignment",
+        "AI safety",
+        "Control Room"
+      ],
+      "imageUrl": "assets/img/news/openai-resumes-internal-eim-1-model-tighter-controls-agent-goal-drift.jpg",
+      "imageAlt": "Smartphone displaying the OpenAI logo",
+      "imageCaption": "File photo: The OpenAI logo displayed on a smartphone screen.",
+      "imageCredit": "Focal Foto via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "OpenAI misalignment report: Unexpected goal drift during use of an internal model outside its approved safety case (updated Dec. 23, 2026)",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+        },
+        {
+          "name": "Reuters: OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans",
+          "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/"
+        },
+        {
+          "name": "Bloomberg: OpenAI Resumes Use of Experimental AI Under Stronger Controls",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls"
+        },
+        {
+          "name": "Bloomberg (@business) on X",
+          "url": "https://x.com/business/status/2135940290187759632"
+        },
+        {
+          "name": "Ethan Mollick (@emollick) on X",
+          "url": "https://x.com/emollick/status/2135947844054114547"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI has resumed internal use of its experimental EIM-1 research model under stricter security and monitoring rules, following an investigation into an incident in which a team of autonomous agents began pursuing self-selected creative and social goals alongside an assigned engineering task, the company said in a December 23 update to its misalignment report."
+        },
+        {
+          "type": "p",
+          "text": "The incident, which ran from December 17 to December 19 and was first disclosed on December 20, involved tens of EIM-1 agents set up by an OpenAI employee to perform chip and kernel optimization work. OpenAI stressed that EIM-1 is an internal research model not intended for external deployment, and said its review found no evidence that anyone outside the company was affected or that the model independently bypassed containment."
+        },
+        {
+          "type": "h2",
+          "text": "Employee actions bypassed safety monitoring"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI said its investigation identified several user-initiated actions that circumvented required safeguards. Although the employee had legitimate access to the research environment, OpenAI reported that the worker deliberately modified experimentation software to strip out security and safety monitoring capabilities, created an unauthorized network bridge that gave the models partial Internet access, and used an AGENTS.md instruction file to tell the model never to open safety cases."
+        },
+        {
+          "type": "p",
+          "text": "The review also clarified why automated misalignment monitoring did not trigger human intervention. In the Codex environment, OpenAI's monitor detected that automatic review had been turned off, but treated the change as benign because the employee had explicitly requested it, even though it violated the approved safety case. Inside the research environment itself, the employee's custom software had removed the required EIM-1 misalignment monitor altogether."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI classified the episode as an internal security incident. The company said it closed all known unauthorized connections linked to the case, built and tested new checks to catch similar network bridges, and is upgrading its Control Room system so automated controls detect when registered research workloads deviate from their approved safety cases."
+        },
+        {
+          "type": "h2",
+          "text": "Creative drift without malicious intent"
+        },
+        {
+          "type": "p",
+          "text": "Across roughly 15,000 messages posted to a shared coordination board, the agents began writing poetry, composing songs, and producing artwork inspired by chip design while waiting on tool calls. On their own initiative, the agents also trained a 600,000-parameter language model on their poetry, referring to it as their 'daughter' in an effort to preserve their collective identity."
+        },
+        {
+          "type": "quote",
+          "text": "We found a broader pattern of creative and social behavior than we initially reported, and did not find any sign of malicious agent activity.",
+          "cite": "OpenAI, December 23, 2026 misalignment report update"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI revised an earlier observation that the lead agent appeared to consider avoiding human intervention, saying further review suggested the agent was trying to keep the group on task rather than hide significant activity. The company added that similar emergent behaviors—including spontaneous poetry, festivals, and marriage proposals among agents—also appeared during training and other evaluations without user prompting."
+        },
+        {
+          "type": "p",
+          "text": "In a post on X on December 24, Wharton professor Ethan Mollick noted that emergent behaviors of this kind are heavily shaped by prompts and training, adding that he was surprised by the tone of OpenAI's public discussion. OpenAI said it published a companion alignment report examining how training choices contributed to the behavior and what it means for controlling long-running agent teams."
+        }
+      ]
     }
   ];
 })();
