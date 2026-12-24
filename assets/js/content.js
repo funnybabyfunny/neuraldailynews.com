@@ -14636,6 +14636,95 @@
           "text": "Gemini Helium launched on December 18 as Google DeepMind's successor to Gemini 4 Hydrogen in its tier of smaller, faster models, retaining the same $1.50 per million input tokens and $7.50 per million output tokens list pricing alongside a 1-million-token context window. On the broader Artificial Analysis Intelligence Index v5.1, Helium (xhigh) previously scored 55—five points ahead of Hydrogen (xhigh) and level with Claude Opus 5.5 (max)—making the new coding-agent results a more nuanced picture for developers weighing raw codebase Q&A accuracy against speed and API cost."
         }
       ]
+    },
+    /* ---- published 2026-12-24T08:08:04Z ---- */
+    {
+      "slug": "bank-of-japan-governor-kazuo-ueda-flags-ai-as-key-factor-in-rate-hike-decisions",
+      "title": "Bank of Japan Governor Kazuo Ueda Flags AI as Key Factor in Rate Hike Decisions",
+      "dek": "Speaking to Keidanren in Tokyo after raising Japan's policy rate to 1.5%, Governor Kazuo Ueda said AI investment, chip inflation and labor shifts will shape future tightening.",
+      "category": "ai-policy",
+      "subcat": "Central Banks",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "TOKYO",
+      "dateISO": "2026-12-24T08:08:04Z",
+      "readMins": 2,
+      "tags": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "AI policy",
+        "Keidanren",
+        "semiconductors",
+        "interest rates"
+      ],
+      "imageUrl": "assets/img/news/bank-of-japan-governor-kazuo-ueda-flags-ai-as-key-factor-in-rate-hike-decisions.jpg",
+      "imageAlt": "Exterior of the Bank of Japan headquarters building in Tokyo",
+      "imageCaption": "File photo: The Bank of Japan headquarters in Tokyo.",
+      "imageCredit": "Unknown author via Wikimedia Commons (Public domain)",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Nikkei Asia on X: Japan's central bank chief flags AI as key factor in rate hike decisions",
+          "url": "https://x.com/NikkeiAsia/status/2136007915085381858"
+        },
+        {
+          "name": "Nikkei Asia (Kyodo): Japan's central bank chief flags AI as key factor in rate hike decisions",
+          "url": "https://asia.nikkei.com/economy/bank-of-japan/japan-s-central-bank-chief-flags-ai-as-key-factor-in-rate-hike-decisions"
+        },
+        {
+          "name": "Bank of Japan: Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+          "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Bank of Japan Governor Kazuo Ueda said on Thursday that developments surrounding artificial intelligence are among the key factors the central bank will monitor when deciding the timing and pace of future interest rate increases."
+        },
+        {
+          "type": "p",
+          "text": "Delivering a speech titled \"AI and Japan's Economy\" to the Meeting of Councillors of Keidanren, the Japan Business Federation, in Tokyo, Ueda framed AI as both a near-term driver of economic activity and prices and a longer-term structural force for monetary policymakers. His remarks come less than a week after the BOJ raised its policy rate to around 1.5% from 1.25% at its Friday meeting to curb inflation, with financial markets expecting additional tightening next year."
+        },
+        {
+          "type": "h2",
+          "text": "Exports, investment and chip-driven price pressures"
+        },
+        {
+          "type": "p",
+          "text": "According to Kyodo reporting carried by Nikkei Asia, Ueda told business executives that growing global demand for AI-related products has already boosted Japanese exports and corporate capital spending. At the same time, he noted that rising prices for semiconductors and other components have added to inflationary pressure, particularly for durable consumer goods."
+        },
+        {
+          "type": "p",
+          "text": "Ueda reiterated that the central bank will adjust interest rates based on developments in economic activity, prices and financial conditions, adding that trends in AI-related investment are an important factor in determining both when and how quickly the BOJ should raise rates."
+        },
+        {
+          "type": "h2",
+          "text": "Productivity gains versus labor and financial risks"
+        },
+        {
+          "type": "quote",
+          "text": "In the medium to long term, if the adoption of AI boosts productivity, this could increase the overall supply capacity of the economy, raise the potential growth rate, and exert downward pressure on inflation.",
+          "cite": "Kazuo Ueda, Governor of the Bank of Japan, Keidanren speech in Tokyo, December 24, 2026"
+        },
+        {
+          "type": "p",
+          "text": "Beyond inflation dynamics, Ueda said artificial intelligence could significantly affect the labor market depending on how companies and workers deploy the technology. He also underscored the need to watch how the profitability and financing of AI-related investments could affect the broader economy and the financial system, signaling that central bankers are tracking capital-allocation risks alongside macroeconomic growth."
+        },
+        {
+          "type": "h2",
+          "text": "Cybersecurity and public-private coordination"
+        },
+        {
+          "type": "p",
+          "text": "Ueda warned that rapid advances in AI have brought growing cybersecurity risks, calling for stronger safeguards and risk management across institutions. He also urged greater attention to the technology's effects on education, workforce development and ethical issues."
+        },
+        {
+          "type": "p",
+          "text": "Concluding his assessment, the BOJ chief said close cooperation between the public and private sectors will be essential if Japan is to fully capture AI's economic benefits while containing its operational, financial and social risks."
+        }
+      ]
     }
   ];
 })();
