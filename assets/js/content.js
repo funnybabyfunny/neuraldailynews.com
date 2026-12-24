@@ -14725,6 +14725,91 @@
           "text": "Concluding his assessment, the BOJ chief said close cooperation between the public and private sectors will be essential if Japan is to fully capture AI's economic benefits while containing its operational, financial and social risks."
         }
       ]
+    },
+    /* ---- published 2026-12-24T22:12:37Z ---- */
+    {
+      "slug": "xai-grok-4-8-1-8t-looped-model-3-6t-training",
+      "title": "xAI switches Grok 4.8 to 1.8T looped model, begins training 3.6T model",
+      "dek": "Elon Musk says xAI chose its 1.8T looped model for Grok 4.8 after it outperformed a 1.7T unlooped version, with a beta due after Christmas as a 3.6T model begins training.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-24T22:12:37Z",
+      "readMins": 2,
+      "tags": [
+        "xAI",
+        "Grok 4.8",
+        "Elon Musk",
+        "Looped Models",
+        "Reinforcement Learning",
+        "Large Language Models"
+      ],
+      "imageUrl": "assets/img/news/xai-grok-4-8-1-8t-looped-model-3-6t-training.jpg",
+      "imageAlt": "File photo of xAI founder Elon Musk",
+      "imageCaption": "File photo: Elon Musk, founder of xAI.",
+      "imageCredit": "Tesla Owners Club Belgium via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Elon Musk on X: Grok 4.8 1.8T looped model decision and 3.6T training start",
+          "url": "https://x.com/elonmusk/status/2136222634945790377"
+        },
+        {
+          "name": "Elon Musk on X (Dec. 22, 2026): 1.8T training completion and 3.6T teacher/RL evaluator role",
+          "url": "https://x.com/elonmusk/status/2135246488980639990"
+        },
+        {
+          "name": "Elon Musk on X (Dec. 18, 2026): Earlier Grok 4.8, 4.9 and 3.6T roadmap",
+          "url": "https://x.com/elonmusk/status/2133743338071212488"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "xAI has changed its release plan for Grok 4.8, opting to ship its 1.8-trillion-parameter looped model instead of a previously planned 1.7-trillion-parameter unlooped version, founder Elon Musk said in a post on X late on December 24, 2026."
+        },
+        {
+          "type": "p",
+          "text": "Posting at 22:08 GMT, Musk said the 1.8T looped architecture delivered substantially stronger results than the unlooped alternative and has already entered reinforcement learning (RL), where its performance is still rising. He added that xAI plans to release at least a beta version of the model shortly after Christmas."
+        },
+        {
+          "type": "quote",
+          "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.",
+          "cite": "Elon Musk, xAI founder, in a post on X on December 24, 2026"
+        },
+        {
+          "type": "h2",
+          "text": "Shift from earlier Grok 4.8 and 4.9 roadmap"
+        },
+        {
+          "type": "p",
+          "text": "The announcement accelerates the arrival of xAI's looped-model architecture compared with the schedule Musk outlined six days earlier. In a December 18 post on X, Musk had said the 1.7T model was in reinforcement learning and slated to ship as Grok 4.8—describing it as a major improvement over Grok 4.7, though not yet a leading model—while the 1.8T looped model was expected to follow in three to four weeks as Grok 4.9."
+        },
+        {
+          "type": "p",
+          "text": "By December 22, Musk said the 1.8T looped model was finishing pre-training that week and described its results as \"legit.\" Promoting the 1.8T checkpoint directly to Grok 4.8 indicates xAI is bypassing a public rollout of the 1.7T unlooped model in favor of the looped design."
+        },
+        {
+          "type": "h2",
+          "text": "3.6T looped model begins training"
+        },
+        {
+          "type": "p",
+          "text": "In the same December 24 update, Musk confirmed that xAI has begun training a larger 3.6-trillion-parameter looped model built on what he called \"a lot more unique training data.\" He estimated the training run will take roughly 20 days to complete."
+        },
+        {
+          "type": "p",
+          "text": "Musk has previously indicated that the 3.6T model is unlikely to be served directly to end users at scale. In his December 22 post, he noted that the 3.6T looped model would be \"too big to serve efficiently, but it will be a great teacher / RL evaluator,\" pointing to its expected role in distilling and evaluating future production models. Earlier, on December 18, he said he would \"be surprised if it is not frontier competitive.\""
+        },
+        {
+          "type": "p",
+          "text": "xAI has not yet published technical benchmarks, pricing, or API availability details for the upcoming Grok 4.8 beta, nor has it specified an exact release date beyond the post-Christmas window."
+        }
+      ]
     }
   ];
 })();
