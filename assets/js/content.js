@@ -14543,6 +14543,99 @@
           "text": "The open-weight release follows a public beta Tencent opened on December 22 through its WorkBuddy desktop AI agent, where the company said the model slightly outperformed flagship Hy4 on routine office tasks at a fraction of the cost, according to TechNode. With open weights and immediate vLLM and SGLang recipes live, developers can now self-host the model or deploy it via OpenAI-compatible APIs."
         }
       ]
+    },
+    /* ---- published 2026-12-24T07:07:57Z ---- */
+    {
+      "slug": "google-gemini-helium-artificial-analysis-coding-agent-index-cost-time",
+      "title": "Google Gemini Helium scores 50 on Artificial Analysis Coding Agent Index while cutting task cost and time",
+      "dek": "Google DeepMind's Gemini Helium scores 50 at xhigh effort on the Coding Agent Index—two points below Gemini 4 Hydrogen—while cutting per-task cost 2.6x to $1.72 and wall time by 51%.",
+      "category": "ai-models",
+      "subcat": "Coding Agents",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "LONDON",
+      "dateISO": "2026-12-24T07:07:57Z",
+      "readMins": 3,
+      "tags": [
+        "Google DeepMind",
+        "Gemini Helium",
+        "Gemini 4 Hydrogen",
+        "Artificial Analysis",
+        "Coding Agents",
+        "Antigravity CLI",
+        "AI Benchmarks"
+      ],
+      "imageUrl": "assets/img/news/google-gemini-helium-artificial-analysis-coding-agent-index-cost-time.jpg",
+      "imageAlt": "Benchmark chart from Artificial Analysis comparing Gemini Helium Coding Agent Index score, cost per task, and time per task",
+      "imageCaption": "Artificial Analysis Coding Agent Index comparison of Google DeepMind's Gemini Helium against Gemini 4 Hydrogen and competing coding agents.",
+      "imageCredit": "Chart: Artificial Analysis via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Artificial Analysis on X: Gemini Helium Coding Agent Index v2.1 benchmark thread",
+          "url": "https://x.com/ArtificialAnlys/status/2135980859253825731"
+        },
+        {
+          "name": "Artificial Analysis on X: Cost comparison against Gemini 4 Hydrogen and GPT-6.2 Sol",
+          "url": "https://x.com/ArtificialAnlys/status/2135980867759857671"
+        },
+        {
+          "name": "Artificial Analysis: AI Coding Agent Benchmarks & Leaderboard",
+          "url": "https://artificialanalysis.ai/agents/coding-agents"
+        },
+        {
+          "name": "Artificial Analysis: Coding Agent Index v2.1 Methodology",
+          "url": "https://artificialanalysis.ai/methodology/coding-agents-benchmarking"
+        },
+        {
+          "name": "Artificial Analysis: Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index",
+          "url": "https://artificialanalysis.ai/articles/gemini-helium"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Google DeepMind's Gemini Helium scored 50 on the Artificial Analysis Coding Agent Index at its highest effort setting, finishing two points below its predecessor Gemini 4 Hydrogen while substantially lowering token usage, API spending, and wall-clock execution time, according to benchmark results published Thursday, December 24, by Artificial Analysis on X."
+        },
+        {
+          "type": "p",
+          "text": "Evaluated inside Google's Antigravity CLI harness, Gemini Helium at xhigh effort averaged $1.72 per task—2.6 times cheaper than Gemini 4 Hydrogen at xhigh effort ($4.42 per task)—and consumed 66% fewer tokens, dropping from roughly 18.5 million tokens per task to about 6.3 million. At the default high effort setting, Helium posted a composite score of 47 compared with Hydrogen's 50, while cutting average task cost by 43% ($1.27 versus $2.25) and reducing token consumption by 48% (~4.8 million versus ~9.3 million)."
+        },
+        {
+          "type": "h2",
+          "text": "Mixed results across the three index benchmarks"
+        },
+        {
+          "type": "p",
+          "text": "The Artificial Analysis Coding Agent Index v2.1 is an equal-weight composite of three evaluations—FrontierCode-AA 2.0 (132 repository software-engineering tasks), Terminal-Bench 4.1 (66 agentic terminal tasks), and SWE-Atlas-QnA-AA (124 codebase Q&A tasks)—each averaged over three attempts per task, according to the organization's published methodology."
+        },
+        {
+          "type": "p",
+          "text": "In the per-benchmark breakdown reported by Artificial Analysis, Gemini Helium (xhigh) outperformed Gemini 4 Hydrogen (xhigh) by three points on FrontierCode-AA 2.0 (40% versus 37%) and tied its predecessor on Terminal-Bench 4.1 at 60% each. However, Helium fell nine points behind Hydrogen on SWE-Atlas-QnA-AA (51% versus 60%), which evaluates a coding agent's ability to answer technical questions about codebases."
+        },
+        {
+          "type": "h2",
+          "text": "Faster execution, fewer turns, and competitive pricing"
+        },
+        {
+          "type": "p",
+          "text": "The efficiency gains stemmed largely from shorter agent trajectories. Artificial Analysis reported that Helium (xhigh) took roughly 70% fewer turns per task than Hydrogen (xhigh)—about 122 turns versus 403—and 41% fewer turns at high effort (~115 versus ~197). Tool calls fell from roughly 267 per task to about 76 at xhigh effort, driven mostly by fewer file reads. Wall-clock time dropped 51% at xhigh effort, from approximately 32 minutes per task to about 16 minutes, and fell from ~19 minutes to ~14 minutes at high effort. Artificial Analysis noted that Helium ran on Antigravity CLI 1.6.0, whereas Hydrogen was benchmarked on version 1.5.8."
+        },
+        {
+          "type": "p",
+          "text": "On a cost-matched basis at a score of 50, Helium (xhigh) at $1.72 per task was roughly 24% cheaper than Gemini 4 Hydrogen (high) at $2.25, though Artificial Analysis noted that OpenAI's GPT-6.2 Sol (xhigh) reached the same score of 50 at $0.90 per task."
+        },
+        {
+          "type": "h2",
+          "text": "Context in Google DeepMind's Gemini lineup"
+        },
+        {
+          "type": "p",
+          "text": "Gemini Helium launched on December 18 as Google DeepMind's successor to Gemini 4 Hydrogen in its tier of smaller, faster models, retaining the same $1.50 per million input tokens and $7.50 per million output tokens list pricing alongside a 1-million-token context window. On the broader Artificial Analysis Intelligence Index v5.1, Helium (xhigh) previously scored 55—five points ahead of Hydrogen (xhigh) and level with Claude Opus 5.5 (max)—making the new coding-agent results a more nuanced picture for developers weighing raw codebase Q&A accuracy against speed and API cost."
+        }
+      ]
     }
   ];
 })();
