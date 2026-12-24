@@ -14074,6 +14074,102 @@
           "text": "OpenAI said it plans to keep refining its audio safety evaluations and safeguards as production usage grows across ChatGPT and Codex."
         }
       ]
+    },
+    /* ---- published 2026-12-24T01:37:48Z ---- */
+    {
+      "slug": "sk-hynix-to-invest-10-billion-in-externally-managed-ai-and-semiconductor-fund",
+      "title": "SK Hynix to invest $10 billion in externally managed AI and semiconductor fund in 2027",
+      "dek": "SK Hynix will contribute $10 billion in quarterly cash installments throughout 2027 to an externally managed AI and semiconductor fund while keeping shareholder returns intact.",
+      "category": "ai-business",
+      "subcat": "Semiconductors",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SEOUL",
+      "dateISO": "2026-12-24T01:37:48Z",
+      "readMins": 2,
+      "tags": [
+        "SK Hynix",
+        "AI semiconductors",
+        "HBM",
+        "AI investment",
+        "South Korea",
+        "DRAM"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "CNBC on X: SK Hynix says it will invest $10 billion in AI, semiconductors",
+          "url": "https://x.com/CNBC/status/2135912119036006894"
+        },
+        {
+          "name": "The Straits Times on X: SK Hynix says it will invest US$10 billion in AI, semiconductors",
+          "url": "https://x.com/straits_times/status/2135908927225077878"
+        },
+        {
+          "name": "Reuters: SK Hynix says it will invest $10 billion in AI, semiconductors",
+          "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/"
+        },
+        {
+          "name": "Bloomberg: SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund"
+        },
+        {
+          "name": "Yonhap News Agency: SK hynix to invest US$10 bln in AI, semiconductor fund",
+          "url": "https://en.yna.co.kr/view/AEN20261224000800320"
+        },
+        {
+          "name": "The Korea Herald: SK hynix to commit $10b to AI, chip investment fund",
+          "url": "https://www.koreaherald.com/article/10979378"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "SK Hynix will invest $10 billion in 2027 in a new externally managed fund targeting artificial intelligence and semiconductor companies, the South Korean memory chipmaker disclosed in a regulatory filing on Thursday."
+        },
+        {
+          "type": "p",
+          "text": "Approved by the company's board of directors on Wednesday, the 13.4 trillion won commitment will be funded in cash through quarterly installments running from January through December 2027, according to the filing and a company press release reported by Reuters and Bloomberg."
+        },
+        {
+          "type": "h2",
+          "text": "Fund structure and independent management"
+        },
+        {
+          "type": "p",
+          "text": "Rather than making direct strategic stakes itself, SK Hynix plans to deploy the capital indirectly by establishing an external fund and selecting an outside asset manager. According to Yonhap News Agency and The Korea Herald, the exact investment amount and timeline may be adjusted depending on market conditions, external business circumstances, and investment progress."
+        },
+        {
+          "type": "p",
+          "text": "Industry sources cited by The Korea Herald said the external manager will independently select investments under pre-agreed guidelines, with SK Hynix having no role in choosing individual companies in advance. The fund is designed to diversify holdings across the AI and semiconductor sectors to manage risk as commercial AI opportunities expand beyond chips and data centers into robotics and autonomous driving."
+        },
+        {
+          "type": "h2",
+          "text": "Cash surge from the AI memory boom"
+        },
+        {
+          "type": "p",
+          "text": "The $10 billion allocation follows a rapid buildup in SK Hynix's cash reserves driven by soaring demand for high-bandwidth memory (HBM) used in AI accelerators. As the world's second-largest DRAM maker, the company held 114.5 trillion won ($85.8 billion) in cash and cash equivalents at the end of September 2026—up 26.5 trillion won from three months earlier—and a net cash position of 98.7 trillion won, The Korea Herald reported."
+        },
+        {
+          "type": "p",
+          "text": "In its announcement, SK Hynix said the fund is intended to capitalize on the long-term growth of the AI industry, enhance investment returns, and boost corporate value."
+        },
+        {
+          "type": "h2",
+          "text": "Shareholder payouts and capacity plans unchanged"
+        },
+        {
+          "type": "p",
+          "text": "SK Hynix emphasized that the new fund will not alter its existing capital allocation commitments. Reuters reported that the company's shareholder return policy will remain unchanged, while The Korea Herald noted that SK Hynix is expected to move ahead with planned production capacity expansion and maintain its pledge to return at least 50 percent of free cash flow to shareholders."
+        },
+        {
+          "type": "p",
+          "text": "The next steps for the chipmaker include selecting the external asset manager and finalizing the fund's structure ahead of its first quarterly cash contribution in early 2027."
+        }
+      ]
     }
   ];
 })();
