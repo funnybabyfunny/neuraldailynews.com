@@ -14361,6 +14361,94 @@
           "text": "In a post on X on December 24, Wharton professor Ethan Mollick noted that emergent behaviors of this kind are heavily shaped by prompts and training, adding that he was surprised by the tone of OpenAI's public discussion. OpenAI said it published a companion alignment report examining how training choices contributed to the behavior and what it means for controlling long-running agent teams."
         }
       ]
+    },
+    /* ---- published 2026-12-24T05:01:31Z ---- */
+    {
+      "slug": "singapore-to-charge-megaspeed-international-criminal-proceeds-nvidia-chip-probe",
+      "title": "Singapore to charge Megaspeed International over criminal proceeds in Nvidia chip-smuggling probe",
+      "dek": "Singapore court records show cloud firm Megaspeed International faces two charges under the Corruption, Drug Trafficking and Other Serious Crimes Act on December 28.",
+      "category": "ai-policy",
+      "subcat": "Export Controls",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SINGAPORE",
+      "dateISO": "2026-12-24T05:01:31Z",
+      "readMins": 2,
+      "tags": [
+        "Megaspeed International",
+        "Nvidia",
+        "Jensen Huang",
+        "Singapore",
+        "AI Chips",
+        "Export Controls"
+      ],
+      "imageUrl": "assets/img/news/singapore-to-charge-megaspeed-international-criminal-proceeds-nvidia-chip-probe.jpg",
+      "imageAlt": "Waterfront view of Ocean Financial Centre and nearby towers in Singapore's financial district.",
+      "imageCaption": "File photo: Ocean Financial Centre and the Marina Bay waterfront in Singapore, where Megaspeed International has its office.",
+      "imageCredit": "Nicolas Lannuzel. via Wikimedia Commons (CC BY-SA 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg (@business) on X: Singapore bringing criminal charges against Megaspeed International",
+          "url": "https://x.com/business/status/2135962186098856385"
+        },
+        {
+          "name": "CNA: Megaspeed International to be charged with offences linked to alleged criminal proceeds",
+          "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+        },
+        {
+          "name": "Bloomberg: Singapore to bring criminal charges in Megaspeed probe",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe"
+        },
+        {
+          "name": "FirstSquawk on X: Megaspeed to face charges in Singapore court Dec. 28",
+          "url": "https://x.com/FirstSquawk/status/2135957851063615813"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Singapore-based cloud computing firm Megaspeed International is set to be charged in court on Monday, December 28, with two offences linked to the handling of alleged criminal proceeds, according to Singapore court records reviewed by CNA and reporting by Bloomberg on Thursday."
+        },
+        {
+          "type": "p",
+          "text": "Megaspeed, a former Nvidia customer, has been at the centre of allegations that advanced Nvidia artificial intelligence chips were diverted to China. The criminal charges mark a significant escalation by Singapore authorities following a months-long probe into the company and its former leadership."
+        },
+        {
+          "type": "h2",
+          "text": "Details of the two statutory charges"
+        },
+        {
+          "type": "p",
+          "text": "According to court records seen by CNA on December 24, Megaspeed faces two charges under Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act. The first charge falls under Section 54(1)(b), which covers converting or transferring the benefits of criminal conduct, or removing them from Singapore's jurisdiction."
+        },
+        {
+          "type": "p",
+          "text": "The second charge is brought under Section 54(2)(b), which applies to any party that knows, or has reasonable grounds to believe, that property represents another person's benefits from criminal conduct and converts, transfers, or removes that property from the jurisdiction. As of Thursday's public hearing list, Megaspeed was listed as unrepresented. Under Singapore law, a corporate body convicted of either offence faces a fine of up to S$1 million, or twice the value of the criminal proceeds, whichever is higher."
+        },
+        {
+          "type": "p",
+          "text": "The impending charges follow comments by Singapore Senior Minister K. Shanmugam in an interview with CNA indicating that the Attorney-General's Chambers had identified a legal basis for potential further action against the company."
+        },
+        {
+          "type": "h2",
+          "text": "Background on the Megaspeed and Nvidia investigation"
+        },
+        {
+          "type": "p",
+          "text": "In a November 12 press release cited by CNA, Singapore's Ministry of Home Affairs said the Singapore Police Force and Singapore Customs launched an independent investigation in February 2025 into several companies and their key officers, including Megaspeed. Authorities said Singapore had sought assistance from other jurisdictions but had received limited information as of mid-November."
+        },
+        {
+          "type": "p",
+          "text": "The company returned to public scrutiny after reports surfaced regarding Nvidia Chief Executive Officer Jensen Huang's personal affairs, including one with Hong Kong resident Alice Huang, also known as Huang Le, who previously served as Megaspeed's chief executive, chairperson, and a key controller."
+        },
+        {
+          "type": "p",
+          "text": "According to the Ministry of Home Affairs, police in consultation with the Attorney-General's Chambers concluded in February 2026 that there was insufficient evidence to show Alice Huang committed offences related to possible inaccurate declarations under investigation. However, investigators assessed that she had knowingly provided inaccurate information to police to downplay her role at Megaspeed. She was issued a stern warning, barred from re-entering Singapore, and left the country after her passport was returned."
+        }
+      ]
     }
   ];
 })();
