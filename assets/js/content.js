@@ -14906,6 +14906,95 @@
           "text": "Trump's remarks came shortly after the United States said it had agreed to extend a trade truce with China by six months. A senior Trump administration official told Reuters that the chip export legislation was not a factor in that extension, noting that the truce agreement is narrowly focused and does not cover export controls."
         }
       ]
+    },
+    /* ---- published 2026-12-25T00:41:13Z ---- */
+    {
+      "slug": "ntt-hollow-core-fiber-optic-cables-ai-data-centers-2029",
+      "title": "Japan's NTT to install hollow-core fiber-optic cables for AI data centers from 2029",
+      "dek": "NTT plans to begin deploying hollow-core optical fiber as soon as 2029, cutting data latency by over 30% and expanding flexibility for AI data center siting.",
+      "category": "ai-hardware",
+      "subcat": "Optical Networking",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "TOKYO",
+      "dateISO": "2026-12-25T00:41:13Z",
+      "readMins": 2,
+      "tags": [
+        "NTT",
+        "NTT ME",
+        "Hollow-Core Fiber",
+        "AI Data Centers",
+        "IOWN",
+        "Optical Networking",
+        "Japan"
+      ],
+      "imageUrl": "assets/img/news/ntt-hollow-core-fiber-optic-cables-ai-data-centers-2029.jpg",
+      "imageAlt": "Close-up file photo of an optical fiber cable cross-section with signal cores",
+      "imageCaption": "File photo: Cross-section of a buried optical fiber cable showing multi-core signal lines.",
+      "imageCredit": "Asurnipal via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Nikkei Asia on X: Japan's NTT to install speedier fiber-optic cables for AI data centers",
+          "url": "https://x.com/NikkeiAsia/status/2136250819997511983"
+        },
+        {
+          "name": "Nikkei Asia: Japan's NTT to install speedier fiber-optic cables for AI data centers",
+          "url": "https://asia.nikkei.com/business/telecommunication/japan-s-ntt-to-install-speedier-fiber-optic-cables-for-ai-data-centers"
+        },
+        {
+          "name": "NTT Group: IOWN Functions and Characteristics",
+          "url": "https://group.ntt/en/group/iown/function/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "TOKYO — Japanese telecommunications group NTT plans to begin installing next-generation hollow-core fiber-optic cables as soon as 2029 to serve artificial intelligence data centers, Nikkei Asia reported on December 25, 2026."
+        },
+        {
+          "type": "p",
+          "text": "According to the report, which Nikkei Asia also shared in a post on X, the new cables are expected to cut data transmission latency by more than 30% compared with conventional optical fiber."
+        },
+        {
+          "type": "p",
+          "text": "Kei Ikeda, president of NTT ME, a network engineering and infrastructure unit within the NTT group, told Nikkei Asia that hollow-core fiber will expand flexibility in where data centers can be located."
+        },
+        {
+          "type": "h2",
+          "text": "How hollow-core fiber lowers latency"
+        },
+        {
+          "type": "p",
+          "text": "Conventional fiber-optic cables transmit light signals through a solid glass core. Hollow-core fiber instead guides light through an air-filled center, allowing optical signals to travel faster and reducing transmission delay over long distances."
+        },
+        {
+          "type": "p",
+          "text": "For AI workloads, lower network latency directly affects how closely compute clusters, storage systems and end users must sit. Cutting signal delay by more than 30% allows operators to place large AI facilities farther from crowded metropolitan hubs—where land, grid capacity and cooling are constrained—without the same penalty to real-time inference or distributed training."
+        },
+        {
+          "type": "h2",
+          "text": "Fitting into NTT's broader IOWN optical push"
+        },
+        {
+          "type": "p",
+          "text": "The planned 2029 rollout aligns with NTT's wider Innovative Optical and Wireless Network (IOWN) program. In its IOWN technical documentation, NTT describes an All-Photonics Network designed to keep data communications optical from end to end rather than repeatedly converting signals back into electricity at routers and switches, aiming for ultra-low latency and lower power consumption."
+        },
+        {
+          "type": "p",
+          "text": "NTT has also positioned its IOWN AI Computing Platform around disaggregated computing, allowing resources such as processors and memory to be shared across optical links while powering down unused components. Pairing all-optical switching with faster hollow-core transport cables addresses both the distance and energy bottlenecks facing next-generation AI infrastructure."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "With initial installation targeted for as early as 2029, NTT and its network engineering arm face a multi-year engineering and deployment window as AI data center demand continues to strain global optical supply chains. How rapidly operators adopt the links will depend on rollout schedules and construction costs once commercial installation begins."
+        }
+      ]
     }
   ];
 })();
