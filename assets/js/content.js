@@ -14995,6 +14995,94 @@
           "text": "With initial installation targeted for as early as 2029, NTT and its network engineering arm face a multi-year engineering and deployment window as AI data center demand continues to strain global optical supply chains. How rapidly operators adopt the links will depend on rollout schedules and construction costs once commercial installation begins."
         }
       ]
+    },
+    /* ---- published 2026-12-25T01:45:55Z ---- */
+    {
+      "slug": "bytedance-seed-asr-2-5-tops-artificial-analysis-speech-to-text-index",
+      "title": "ByteDance Seed ASR 2.5 takes No. 1 on Artificial Analysis speech-to-text accuracy index",
+      "dek": "ByteDance's Seed ASR 2.5 posts a 1.59% word error rate on the Artificial Analysis AA-WER non-streaming index, edging out Alibaba's Fun-Realtime-ASR-preview at $2.00 per 1,000 minutes.",
+      "category": "ai-models",
+      "subcat": "Benchmarks",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "BEIJING",
+      "dateISO": "2026-12-25T01:45:55Z",
+      "readMins": 2,
+      "tags": [
+        "ByteDance",
+        "Seed ASR 2.5",
+        "Artificial Analysis",
+        "Speech-to-Text",
+        "Alibaba",
+        "BytePlus"
+      ],
+      "imageUrl": "assets/img/news/bytedance-seed-asr-2-5-tops-artificial-analysis-speech-to-text-index.jpg",
+      "imageAlt": "Bar chart from Artificial Analysis showing ByteDance Seed ASR 2.5 word error rate results across speech-to-text datasets",
+      "imageCaption": "Artificial Analysis chart comparing non-streaming speech-to-text word error rates across benchmark datasets.",
+      "imageCredit": "Chart: Artificial Analysis via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Artificial Analysis on X: Seed ASR 2.5 ranks #1 on AA-WER Index at 1.59% WER",
+          "url": "https://x.com/ArtificialAnlys/status/2136262993071751595"
+        },
+        {
+          "name": "Artificial Analysis on X: Seed ASR 2.5 dataset breakdown, speed and pricing",
+          "url": "https://x.com/ArtificialAnlys/status/2136262996049682736"
+        },
+        {
+          "name": "Artificial Analysis: Speech to Text (ASR) Non-Streaming Leaderboard",
+          "url": "https://artificialanalysis.ai/speech-to-text/non-streaming"
+        },
+        {
+          "name": "Crypto Briefing: ByteDance Seed's ASR 2.5 tops Artificial Analysis speech-to-text accuracy index",
+          "url": "https://cryptobriefing.com/bytedance-seed-asr-2-5-tops-aa-wer-index/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "ByteDance's Seed research team has taken the top spot on the Artificial Analysis AA-WER Index for non-streaming speech-to-text, with its Seed ASR 2.5 model recording a 1.59% word error rate, Artificial Analysis said in a post on X on December 25."
+        },
+        {
+          "type": "p",
+          "text": "The score edges out Alibaba's Fun-Realtime-ASR-preview, which sits in second place at a 1.67% word error rate — a gap of 0.08 percentage points. Word error rate measures the share of words transcribed incorrectly, meaning Seed ASR 2.5 averaged roughly 1.59 errors per 100 words across the evaluation suite."
+        },
+        {
+          "type": "p",
+          "text": "Seed ASR 2.5 is accessible to developers through BytePlus Global's Audio File ASR API, according to Artificial Analysis. Because it is evaluated in the non-streaming category, the model is designed to transcribe pre-recorded audio files rather than live speech streams."
+        },
+        {
+          "type": "h2",
+          "text": "Mixed results across individual benchmarks"
+        },
+        {
+          "type": "p",
+          "text": "According to Artificial Analysis's published methodology for AA-WER v2.2, the overall index is an audio-duration-weighted average across roughly eight hours of English speech drawn from three datasets: AA-AgentTalk (50%), VoxPopuli-Cleaned-AA (25%), and Earnings22-Cleaned-AA (25%). The suite is built to test transcription accuracy across varied accents, domain-specific vocabulary, and challenging acoustic conditions."
+        },
+        {
+          "type": "p",
+          "text": "Seed ASR 2.5 did not lead every component test. Artificial Analysis reported that the model achieved the lowest word error rate on Earnings22, a dataset of corporate earnings call recordings, at 1.67%, narrowly ahead of Fun-Realtime-ASR-preview at 1.75%. On VoxPopuli, Seed ASR 2.5 ranked fifth with a 1.31% word error rate. On AA-AgentTalk, Artificial Analysis's dataset of voice-agent conversations, it placed thirteenth at 1.69%."
+        },
+        {
+          "type": "h2",
+          "text": "Pricing and throughput trade-offs"
+        },
+        {
+          "type": "p",
+          "text": "On cost, Seed ASR 2.5 is priced at $2.00 per 1,000 minutes of audio, or $0.12 per hour, Artificial Analysis said. That undercuts both Alibaba's Fun-Realtime-ASR-preview at $2.82 per 1,000 minutes and Scribe v3 at $3.33 per 1,000 minutes, though it costs more than MAI-Transcribe-2.5 at $1.67 per 1,000 minutes."
+        },
+        {
+          "type": "p",
+          "text": "Processing speed is where the model concedes ground to faster rivals. Seed ASR 2.5 transcribes pre-recorded audio at 28 times real time — roughly two minutes to process an hour of audio, as Crypto Briefing also noted in its coverage of the results. While faster than Fun-Realtime-ASR-preview at 21 times real time, it trails Scribe v3 at 107 times real time and MAI-Transcribe-2.5 at 284 times real time."
+        },
+        {
+          "type": "p",
+          "text": "The split between strong earnings-call accuracy, lower API pricing, and more moderate throughput leaves developers with clear trade-offs depending on workload. Teams transcribing financial recordings or batch archives gain top-ranked accuracy at $0.12 per hour, while high-volume pipelines or voice-agent applications may weigh faster or agent-focused alternatives on the leaderboard."
+        }
+      ]
     }
   ];
 })();
