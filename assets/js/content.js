@@ -15083,6 +15083,95 @@
           "text": "The split between strong earnings-call accuracy, lower API pricing, and more moderate throughput leaves developers with clear trade-offs depending on workload. Teams transcribing financial recordings or batch archives gain top-ranked accuracy at $0.12 per hour, while high-volume pipelines or voice-agent applications may weigh faster or agent-focused alternatives on the leaderboard."
         }
       ]
+    },
+    /* ---- published 2026-12-25T02:55:02Z ---- */
+    {
+      "slug": "softbank-pauses-sb-energy-ipo-500b-ohio-ai-data-center-financing",
+      "title": "SoftBank pauses SB Energy IPO, complicating financing for $500B Ohio AI data center",
+      "dek": "SoftBank has reportedly put its SB Energy US listing on hold amid investor valuation pushback, testing financing for its $500 billion Ohio AI campus and Nvidia's $105 billion credit backstop.",
+      "category": "ai-business",
+      "subcat": "Data Centers",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "TOKYO",
+      "dateISO": "2026-12-25T02:55:02Z",
+      "readMins": 2,
+      "tags": [
+        "SoftBank",
+        "SB Energy",
+        "Masayoshi Son",
+        "Nvidia",
+        "OpenAI",
+        "AI data centers",
+        "Ohio"
+      ],
+      "imageUrl": "assets/img/news/softbank-pauses-sb-energy-ipo-500b-ohio-ai-data-center-financing.jpg",
+      "imageAlt": "File photo showing rows of illuminated server racks inside a data center",
+      "imageCaption": "File photo: Rows of server racks inside a data center. SoftBank subsidiary SB Energy has reportedly paused its U.S. IPO, complicating financing for its planned $500 billion Ohio AI data center campus.",
+      "imageCredit": "BalticServers.com via Wikimedia Commons (CC BY-SA 3.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X (@business): SoftBank $500B Ohio data center financing cracks",
+          "url": "https://x.com/business/status/2136282293043954014"
+        },
+        {
+          "name": "Bloomberg: Masayoshi Son's $500 Billion Ohio Data Center Bet Tested by SB Energy IPO Pause",
+          "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause"
+        },
+        {
+          "name": "CryptoBriefing: SoftBank's SB Energy reportedly puts IPO on indefinite hold",
+          "url": "https://cryptobriefing.com/softbank-sb-energy-ipo-indefinite-hold/"
+        },
+        {
+          "name": "DataCenterFeed: SB Energy's Amended S-1 (Nov. 19, 2026) summary",
+          "url": "https://datacenterfeed.com/article/sb-energy-amended-s1-backlog-ohio-campus-nvidia-prepaid-forward-november-2026"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "SoftBank Group Corp. has put on hold plans to take its data center and power subsidiary SB Energy Inc. public in the United States, Bloomberg reported on Dec. 25, citing people familiar with the matter. The pause introduces fresh financing uncertainty for SoftBank founder Masayoshi Son's $500 billion AI data center project in Ohio."
+        },
+        {
+          "type": "p",
+          "text": "SB Energy has not publicly confirmed the suspension. SoftBank shares dropped as much as 3.7% in Tokyo trading following the report, according to Taiwan's Economic Daily News citing Bloomberg."
+        },
+        {
+          "type": "p",
+          "text": "Son broke ground on the PORTS-Pike Technology Campus in Piketon, Ohio, in March alongside U.S. Commerce Secretary Howard Lutnick and U.S. Energy Secretary Chris Wright. The campus has been positioned as a centerpiece of President Donald Trump's domestic AI infrastructure agenda, with most of its planned capacity committed to OpenAI."
+        },
+        {
+          "type": "h2",
+          "text": "Valuation pushback and zero operating capacity"
+        },
+        {
+          "type": "p",
+          "text": "SB Energy publicly filed for its U.S. initial public offering on Sept. 1, 2026, seeking to raise between $5 billion and $7 billion at a valuation of $50 billion to $60 billion, according to CryptoBriefing. The company applied to list on the Nasdaq Global Select Market and Nasdaq Texas under the ticker SBE, amending its Form S-1 registration statement on Sept. 21 and Nov. 19 without setting a price range."
+        },
+        {
+          "type": "p",
+          "text": "Institutional investors began pushing back on the target valuation in October. In its filings, SB Energy reported $139 million in revenue for the first half of 2026, generated primarily from power sales, implying a valuation exceeding 200 times annualized revenue. In its Nov. 19 S-1 amendment, summarized by DataCenterFeed, the company stated that no data center capacity was currently in operation."
+        },
+        {
+          "type": "p",
+          "text": "The investment case instead rested on a contracted backlog of roughly $439 billion. According to the November filing, the Piketon campus comprises 17 planned buildings totaling about 8.0 gigawatts of IT load under separate 20-year leases, backed by roughly 10 gigawatts of gross power load and an initial 9.2 gigawatts of gas-fired generation, alongside an additional development pipeline of about 30.6 gigawatts."
+        },
+        {
+          "type": "h2",
+          "text": "Nvidia credit backstop and contingency plans"
+        },
+        {
+          "type": "p",
+          "text": "Delaying the IPO complicates how SoftBank and SB Energy assemble capital for the multi-year buildout as SoftBank itself faces rising borrowing costs, Bloomberg reported. A crucial credit backstop of up to $105 billion from Nvidia Corp. depends on SB Energy's ability to finance and complete the underlying infrastructure, in addition to $1.5 billion in equity support Nvidia previously committed to the developer."
+        },
+        {
+          "type": "p",
+          "text": "According to the Bloomberg report summarized by Economic Daily News, SoftBank executives have weighed contingency options—including expanding data center capacity in Malaysia—if the Ohio campus falls years behind schedule. Separately, local opposition in Ohio has focused on environmental and community impacts, with reports on Dec. 21 alleging SB Energy offered payments to nearby residents tied to non-disclosure of concerns."
+        }
+      ]
     }
   ];
 })();
