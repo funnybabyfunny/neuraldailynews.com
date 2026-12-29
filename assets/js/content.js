@@ -15172,6 +15172,102 @@
           "text": "According to the Bloomberg report summarized by Economic Daily News, SoftBank executives have weighed contingency options—including expanding data center capacity in Malaysia—if the Ohio campus falls years behind schedule. Separately, local opposition in Ohio has focused on environmental and community impacts, with reports on Dec. 21 alleging SB Energy offered payments to nearby residents tied to non-disclosure of concerns."
         }
       ]
+    },
+    /* ---- published 2026-12-29T22:04:04Z ---- */
+    {
+      "slug": "google-antigravity-remote-forking-interactive-mcp-apps-synced-plugins",
+      "title": "Google Antigravity adds remote conversation forking, interactive MCP Apps and synced plugins",
+      "dek": "Google's agentic coding platform shipped four updates across web and desktop, letting users split remote agent sessions and use live MCP tool interfaces in chat.",
+      "category": "ai-tools",
+      "subcat": "Coding agents",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-29T22:04:04Z",
+      "readMins": 2,
+      "tags": [
+        "Google",
+        "Antigravity",
+        "MCP",
+        "Model Context Protocol",
+        "AI coding agents",
+        "Remote agents"
+      ],
+      "imageUrl": "assets/img/news/google-antigravity-remote-forking-interactive-mcp-apps-synced-plugins.jpg",
+      "imageAlt": "Announcement graphic for Google Antigravity's new features",
+      "imageCaption": "Google's announcement graphic for the latest Antigravity updates.",
+      "imageCredit": "Photo: @antigravity via X",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Google Antigravity on X: four new updates live across web and desktop",
+          "url": "https://x.com/antigravity/status/2138005673271075090"
+        },
+        {
+          "name": "Google Antigravity on X: remote conversation forking",
+          "url": "https://x.com/antigravity/status/2138005729738993972"
+        },
+        {
+          "name": "Google Antigravity on X: interactive MCP Apps in remote agents",
+          "url": "https://x.com/antigravity/status/2138005733710938573"
+        },
+        {
+          "name": "Google Antigravity on X: synced plugins",
+          "url": "https://x.com/antigravity/status/2138005739515846728"
+        },
+        {
+          "name": "Google Antigravity Docs: MCP Apps",
+          "url": "https://antigravity.google/docs/mcp-apps/"
+        },
+        {
+          "name": "Google Antigravity Blog: Bringing MCP Apps to Antigravity",
+          "url": "https://antigravity.google/blog/mcp-apps-in-antigravity/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Google has rolled out four updates to Antigravity, its agentic development platform, aimed at making remote coding agents easier to inspect, run in parallel and extend with tools, the official Antigravity account announced on X on Tuesday, December 29."
+        },
+        {
+          "type": "p",
+          "text": "The features are available now for personal Google Accounts on the web and in the latest version of the Antigravity desktop app, according to the announcement. One of them, the enhanced file viewer, is also live for Workspace and Enterprise plans in the desktop app."
+        },
+        {
+          "type": "h2",
+          "text": "Forking remote sessions"
+        },
+        {
+          "type": "p",
+          "text": "The most notable addition is remote conversation forking on the web. A \"Fork in New Sandbox\" button splits an active remote session into a fresh copy while keeping in-progress code and files intact, so two agents can work on the same starting point side by side, Google said. The feature targets a common workflow with coding agents: trying two approaches to a problem without one overwriting the other."
+        },
+        {
+          "type": "h2",
+          "text": "MCP Apps in remote chats"
+        },
+        {
+          "type": "p",
+          "text": "Interactive MCP Apps are now live in remote agents on the web. Instead of reading raw JSON or text returned by connected Model Context Protocol plugins, users can work with live dashboards, previews and tool interfaces directly inside browser chats and the side panel, the company said. Antigravity's documentation and blog already describe MCP Apps support; this update extends it to remote agent sessions on the web."
+        },
+        {
+          "type": "h2",
+          "text": "File viewer and plugin sync"
+        },
+        {
+          "type": "p",
+          "text": "The enhanced file viewer brings rich side-panel previews of output from remote agents, including HTML, charts, tables, Markdown, notebooks and images or SVGs, from the web to the desktop app."
+        },
+        {
+          "type": "p",
+          "text": "Plugins installed from the Antigravity Marketplace now sync across the desktop app and remote agents on the web after a single install and sign-in. Google said synced plugins that include hooks pause for local review before they activate on desktop, a safeguard against code that runs automatically arriving on a user's machine from another environment."
+        },
+        {
+          "type": "p",
+          "text": "The updates continue a steady run of Antigravity releases focused on remote agents and the MCP ecosystem, as Google competes with other AI coding tools for developers who hand longer tasks to autonomous agents. Google pointed users to its Antigravity site for more details."
+        }
+      ]
     }
   ];
 })();
