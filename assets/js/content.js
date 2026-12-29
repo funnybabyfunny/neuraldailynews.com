@@ -15268,6 +15268,99 @@
           "text": "The updates continue a steady run of Antigravity releases focused on remote agents and the MCP ecosystem, as Google competes with other AI coding tools for developers who hand longer tasks to autonomous agents. Google pointed users to its Antigravity site for more details."
         }
       ]
+    },
+    /* ---- published 2026-12-29T23:05:36Z ---- */
+    {
+      "slug": "google-hacker-stole-code-gemini-4-carbon-hydrogen-christmas-breach",
+      "title": "Google says hacker stole code from Gemini 4 Carbon and Gemini 4 Hydrogen in Christmas breach",
+      "dek": "An attacker used a flaw involving an employee credential to copy code from two Gemini models out of a cloud testing environment, Google said, in the first disclosed theft of its kind.",
+      "category": "ai-models",
+      "subcat": "Security",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-29T23:05:36Z",
+      "readMins": 2,
+      "tags": [
+        "Google",
+        "Gemini 4 Carbon",
+        "Gemini 4 Hydrogen",
+        "Alphabet",
+        "AI security",
+        "Data breach",
+        "FBI"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": true,
+      "sources": [
+        {
+          "name": "Reuters on X: Google says hacker stole code of two Gemini AI models",
+          "url": "https://x.com/Reuters/status/2138042400538755113"
+        },
+        {
+          "name": "Reuters: Google says hacker stole code of two Gemini AI models in data breach",
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+        },
+        {
+          "name": "PCMag: Hacker steals copies of code from 2 recent Google Gemini AI models",
+          "url": "https://www.pcmag.com/news/hacker-steals-copies-of-code-from-2-recent-google-gemini-ai-models"
+        },
+        {
+          "name": "The Guardian: Cyber-attackers steal code linked to Google's Gemini AI models",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+        },
+        {
+          "name": "Decrypt: FBI investigates hack that stole code from Google's most powerful AI model",
+          "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "A hacker stole copies of code from two of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the company said on Tuesday, December 29, in what experts quoted by Reuters described as the first disclosed theft of AI technology from a major Silicon Valley firm."
+        },
+        {
+          "type": "h2",
+          "text": "What Google disclosed"
+        },
+        {
+          "type": "p",
+          "text": "In a blog post signed by Heather Adkins, Google's vice president of security engineering, and Chris Betz, chief information security officer of Google Cloud, the company said it \"experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models\" on December 24 and 25, PCMag reported. \"The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models,\" the post said."
+        },
+        {
+          "type": "p",
+          "text": "Google said it found \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,\" and that its unreleased, next-generation models were not accessed. Alphabet also filed a disclosure with the US Securities and Exchange Commission under the category for material cybersecurity incidents, according to Reuters, without putting a figure on the damage."
+        },
+        {
+          "type": "p",
+          "text": "The company said it is working with law enforcement to identify the attacker. Decrypt, citing the Financial Times, reported that the FBI is investigating. Google told The Guardian it could not comment beyond its statement because of the law enforcement involvement."
+        },
+        {
+          "type": "h2",
+          "text": "Why Carbon matters"
+        },
+        {
+          "type": "p",
+          "text": "Gemini 4 Carbon, released in late October, was described by Google as a frontier model with \"state-of-the-art cybersecurity and long horizon capabilities.\" Reuters reported that Carbon has advanced cyber capabilities and, like similar cyber-focused models from other labs, has been withheld from the general public for safety reasons. Hydrogen, unveiled in mid-November, is optimised for speed and efficiency in everyday coding and agentic workflows, according to Google."
+        },
+        {
+          "type": "p",
+          "text": "Google did not say exactly what the stolen code contained. Several observers noted that its description did not mention model weights, the trained parameters that would let someone run a model independently, PCMag reported. Both models are closed-weight systems that customers access through Google's services."
+        },
+        {
+          "type": "h2",
+          "text": "Industry context"
+        },
+        {
+          "type": "p",
+          "text": "Google said the breach came amid \"a number of attempts\" to access or exfiltrate code used by AI models belonging to Google \"as well as other AI companies,\" according to The Guardian. Isaac Evans, founder and CEO of security firm Semgrep, told Reuters the incident was the first publicly known theft of code from a leading AI company, adding that this might be because Google's security strength makes it \"more likely to detect a leak like this than other players.\""
+        },
+        {
+          "type": "p",
+          "text": "Key open questions are how the employee credential was compromised, who was behind the intrusion and whether any stolen material could help recreate or misuse Carbon's restricted cyber capabilities. Google has not said when it will share further details."
+        }
+      ]
     }
   ];
 })();
