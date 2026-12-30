@@ -15735,6 +15735,103 @@
           "text": "Huawei has not yet published full-year financial results; the company usually reports audited figures in the spring."
         }
       ]
+    },
+    /* ---- published 2026-12-30T05:36:17Z ---- */
+    {
+      "slug": "samsung-sk-hynix-shares-worst-quarter-since-2000-ai-memory-doubts",
+      "title": "Samsung shares head for worst quarter since 2000 as AI memory doubts hit SK Hynix and Kospi",
+      "dek": "Samsung stock fell 34% this quarter and SK Hynix posted its biggest quarterly drop since 2008 as investors question how long AI-driven memory profits can last.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SEOUL",
+      "dateISO": "2026-12-30T05:36:17Z",
+      "readMins": 2,
+      "tags": [
+        "Samsung Electronics",
+        "SK Hynix",
+        "Kospi",
+        "HBM",
+        "Memory chips",
+        "AI bubble"
+      ],
+      "imageUrl": "assets/img/news/samsung-sk-hynix-shares-worst-quarter-since-2000-ai-memory-doubts.jpg",
+      "imageAlt": "Samsung Electronics headquarters building in Suwon",
+      "imageCaption": "File photo: Samsung Electronics headquarters in Suwon, South Korea.",
+      "imageCredit": "hyolee2 via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: Samsung shares poised for worst quarter in 26 years on AI doubts",
+          "url": "https://x.com/business/status/2138120657426620887"
+        },
+        {
+          "name": "Bloomberg: Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts"
+        },
+        {
+          "name": "Tech in Asia: Samsung, SK hynix shares fall as AI memory outlook weakens",
+          "url": "https://www.techinasia.com/news/samsung-sk-hynix-shares-fall-ai-memory-outlook-weakens"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Samsung Electronics shares are on track for their worst quarter since 2000, as fading confidence in the artificial intelligence boom weighs on the outlook for memory-chip profits, Bloomberg reported on Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "The stock fell more than 2% on December 30, the last trading day of the year in Seoul, leaving it down 34% for the October to December period, according to Bloomberg. Rival memory maker SK Hynix dropped more than 3% and is heading for its biggest quarterly loss since 2008."
+        },
+        {
+          "type": "h2",
+          "text": "From AI winners to AI casualties"
+        },
+        {
+          "type": "p",
+          "text": "The slide marks a sharp reversal for the two South Korean companies, which were among the biggest beneficiaries of the AI build-out earlier in the year. Heavy spending on data centres by the largest technology companies drove record profits at both firms, and their combined market value topped $1 trillion only a few months ago, Bloomberg said."
+        },
+        {
+          "type": "p",
+          "text": "Investors are now focused on weakening chip prices, new production capacity coming online and concerns that the pace of AI infrastructure spending could slow. Analysts have begun trimming their 2027 and 2028 earnings forecasts for Samsung and SK Hynix for those reasons, even though both companies are still expected to report record earnings for 2026."
+        },
+        {
+          "type": "p",
+          "text": "Tech in Asia, citing the same report, noted that SK Hynix has led the market for high-bandwidth memory (HBM), the stacked DRAM used alongside AI accelerators, while Samsung narrowed the gap in the third quarter. Separate forecasts suggest NAND flash supply could outpace demand in 2027."
+        },
+        {
+          "type": "h2",
+          "text": "Kospi drags"
+        },
+        {
+          "type": "p",
+          "text": "The chipmakers' slump has pulled down South Korea's benchmark Kospi index, which is also on course for its worst quarter in 26 years. Its 25% fall since the end of September makes it the weakest major global equity gauge over the period, followed by Taiwan's Taiex, according to Bloomberg. The Kospi remains up more than 20% for the full year."
+        },
+        {
+          "type": "p",
+          "text": "There has been little sign of bargain hunting, even though the sell-off has pushed the memory makers to their lowest valuations in decades."
+        },
+        {
+          "type": "quote",
+          "text": "Investors aren't concerned about what these two giants are earning today, they're concerned about how long it can last.",
+          "cite": "Josh Gilbert, lead analyst for Asia Pacific and the Middle East at eToro, quoted by Bloomberg"
+        },
+        {
+          "type": "p",
+          "text": "Gilbert added that a lot of bad news is already priced in, and that continued Big Tech spending and stable memory prices as new supply arrives could bring buyers back in 2027."
+        },
+        {
+          "type": "h2",
+          "text": "What to watch"
+        },
+        {
+          "type": "p",
+          "text": "Samsung typically publishes preliminary fourth-quarter results in early January, which will give the first read on whether memory pricing and HBM demand held up at the end of the year. Investors will also watch capital-spending guidance from the major cloud providers for signs of whether the AI infrastructure build-out is slowing."
+        }
+      ]
     }
   ];
 })();
