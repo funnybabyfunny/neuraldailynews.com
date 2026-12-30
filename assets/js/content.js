@@ -15461,6 +15461,95 @@
           "text": "Meta referred questions to the committee's statement, Politico reported, while Anthropic, OpenAI, SpaceX and Google did not immediately respond to its requests for comment. The Feb. 9 session is expected to focus on how Congress should write binding rules for frontier AI systems."
         }
       ]
+    },
+    /* ---- published 2026-12-30T02:33:37Z ---- */
+    {
+      "slug": "anthropic-claude-fraud-test-device-data-removed-umber-finch",
+      "title": "Anthropic pulls Claude fraud test that collected device data without telling users",
+      "dek": "Anthropic says a December 15-27 test in Claude Desktop and its mobile apps gathered hardware IDs and security settings from under 10% of personal accounts. It is deleting the data.",
+      "category": "ai-policy",
+      "subcat": "Data & Privacy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-30T02:33:37Z",
+      "readMins": 3,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Claude Desktop",
+        "Privacy",
+        "Device fingerprinting",
+        "Fraud prevention",
+        "Umber Finch"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Claude Help Center: Removing a fraud prevention test from Claude",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "name": "Business Insider: Anthropic broke down how much device data it collected in its controversial test",
+          "url": "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12"
+        },
+        {
+          "name": "MacRumors: Anthropic pulls Claude 'spyware' that scanned user devices",
+          "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
+        },
+        {
+          "name": "USA TODAY on X: what Anthropic collected from Claude users",
+          "url": "https://x.com/USATODAY/status/2138100337483338180"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic has switched off and is removing a fraud-prevention test from its Claude apps after users found code that collected detailed device information without any notice. The company says it is deleting the data it gathered. In a help-centre notice published on Monday, it said the code \"was broader than the test required, and could have allowed for access to data that we did not collect.\""
+        },
+        {
+          "type": "h2",
+          "text": "What the test collected"
+        },
+        {
+          "type": "p",
+          "text": "According to Anthropic, the test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app. It did not run on Team, Enterprise or API accounts, on Claude Code in the terminal, or on Claude for Government. The company said personal accounts used on work computers may still have been included."
+        },
+        {
+          "type": "p",
+          "text": "The notice lists what was gathered: machine IDs, hardware serial numbers and public keys from the computer's TPM security chip, all hashed on the device before they were sent. It also collected processor, memory, graphics card and disk models; operating system version, disk encryption and antivirus status; connection type, including whether a VPN or proxy was in use; time zone, language and country; whether the machine was accessed remotely or managed by an employer or school; and whether tools used to disguise a device were present. Anthropic said the test did not read chats, documents or anything users typed."
+        },
+        {
+          "type": "p",
+          "text": "Similar code shipped in Claude's iOS and Android apps. Anthropic said that code is now turned off, the data it collected is being deleted, and coming app updates will remove it."
+        },
+        {
+          "type": "h2",
+          "text": "How it came to light"
+        },
+        {
+          "type": "p",
+          "text": "MacRumors reported that a researcher found the code, known as Umber Finch, and shared it publicly on December 26. Some users called it spyware. Addy Osmani of the Claude Code team then said on X that it was a test to catch account farms and people who resell access to Claude, Business Insider reported. In a follow-up post he wrote: \"I want to say that we're sorry.\" He added that the check \"is something we should have been way more transparent about and the code was broader than it needed to be.\""
+        },
+        {
+          "type": "p",
+          "text": "Anthropic said it had seen a recent spike in account abuse, including fake accounts created in bulk and resold to banned users or to people in regions it does not serve. \"Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why,\" the company wrote."
+        },
+        {
+          "type": "h2",
+          "text": "What users should do"
+        },
+        {
+          "type": "p",
+          "text": "Anthropic said users don't need to take any action. The test is already off for everyone, but updating Claude Desktop removes the inactive code. The fix is in version 20.3155.2 on the default stable channel, 20.9373.0 or later on the latest channel, and 19.39161.8 or later on the staggered channel. Linux users who installed through apt need to update manually. The company also said that finding a file named Umber Finch on a computer does not mean the check ran or that any data was collected."
+        },
+        {
+          "type": "p",
+          "text": "Anthropic said it would \"find ways to be more transparent with users when conducting similar tests in the future.\" It has not said how many users were affected in total."
+        }
+      ]
     }
   ];
 })();
