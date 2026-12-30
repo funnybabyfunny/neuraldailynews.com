@@ -15832,6 +15832,99 @@
           "text": "Samsung typically publishes preliminary fourth-quarter results in early January, which will give the first read on whether memory pricing and HBM demand held up at the end of the year. Investors will also watch capital-spending guidance from the major cloud providers for signs of whether the AI infrastructure build-out is slowing."
         }
       ]
+    },
+    /* ---- published 2026-12-30T06:42:37Z ---- */
+    {
+      "slug": "oracle-broadcom-15-7-billion-loan-openai-jalapeno-chips",
+      "title": "Oracle lines up $15.7 billion Broadcom loan to buy OpenAI's Jalapeño chips, report says",
+      "dek": "Oracle could buy OpenAI's custom Broadcom-built Jalapeño inference chips and lease them to OpenAI, financed by a 5.5% supplier loan, The Information reports.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-30T06:42:37Z",
+      "readMins": 3,
+      "tags": [
+        "Oracle",
+        "OpenAI",
+        "Broadcom",
+        "Jalapeño",
+        "AI chips",
+        "Stargate",
+        "Nvidia"
+      ],
+      "imageUrl": "assets/img/news/oracle-broadcom-15-7-billion-loan-openai-jalapeno-chips.jpg",
+      "imageAlt": "Oracle office building",
+      "imageCaption": "File photo: Oracle offices.",
+      "imageCredit": "Peter Kaminski from San Francisco, California, USA via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+          "url": "https://x.com/Reuters/status/2138163210091937970"
+        },
+        {
+          "name": "CNBC: Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+        },
+        {
+          "name": "Investing.com via Yahoo Finance: Oracle seeks to borrow up to $16 bln to buy OpenAI's chips",
+          "url": "https://au.finance.yahoo.com/news/oracle-seeks-borrow-16-bln-033812857.html"
+        },
+        {
+          "name": "OpenAI: OpenAI and Broadcom unveil LLM-optimized inference chip",
+          "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Oracle has arranged to borrow as much as $15.7 billion from Broadcom to buy Jalapeño, the custom inference chip Broadcom builds for OpenAI, The Information reported on Wednesday, citing two people familiar with the deal. Under the arrangement, Oracle could buy the chips and lease them to OpenAI, according to the report, which Reuters and CNBC also carried."
+        },
+        {
+          "type": "h2",
+          "text": "What the filings show"
+        },
+        {
+          "type": "p",
+          "text": "Oracle and Broadcom disclosed matching financing terms in separate regulatory filings, CNBC reported, although neither filing named the counterparty or identified the chips. Oracle said it can draw on the facility until March 29, 2029, at a fixed annual interest rate of 5.5%, repaying each draw in quarterly instalments over five years. The loan is secured by the financed equipment, and Oracle reported no outstanding borrowings under it as of November 30."
+        },
+        {
+          "type": "p",
+          "text": "The total chip purchase could exceed the size of the loan, The Information reported. The outlet also said there were separate talks about financing more Nvidia chip purchases for OpenAI, whose models have so far run mostly on Nvidia GPUs in Oracle data centers."
+        },
+        {
+          "type": "h2",
+          "text": "Jalapeño and the push beyond Nvidia"
+        },
+        {
+          "type": "p",
+          "text": "OpenAI and Broadcom unveiled Jalapeño in June as OpenAI's first in-house accelerator, which OpenAI calls an Intelligence Processor. It is built for inference, the work of running trained models, rather than training them. OpenAI said at the time that early testing showed performance per watt \"substantially better than current state-of-the-art\" and that the chip would be deployed \"at gigawatt scale with data center partners, over multiple generations.\""
+        },
+        {
+          "type": "p",
+          "text": "A supplier-financed purchase by Oracle would be one of the first large-scale deployments of the chip announced so far. Earlier in December, The Information reported that OpenAI was in talks with SoftBank-backed SB Energy to deploy about 300 megawatts of Jalapeño chips at a data center it would lease from that company, according to CNBC."
+        },
+        {
+          "type": "h2",
+          "text": "Financing the AI build-out"
+        },
+        {
+          "type": "p",
+          "text": "The deal shows how cloud providers are leaning on debt and vendor financing to keep up with AI demand. OpenAI agreed to buy about $300 billion of computing capacity from Oracle over roughly five years, The Wall Street Journal previously reported. Oracle has disclosed $263 billion in additional lease commitments as of November 30, almost all tied to data centers, and said this month it had completed its Stargate campus for OpenAI in Abilene, Texas, ahead of schedule."
+        },
+        {
+          "type": "p",
+          "text": "Oracle finance chief Hilary Maxson said this month that the company had secured the funding needed for its build-out through fiscal 2030, excluding refinancing of existing debt, relying partly on customer prepayments, supplier financing and customers supplying their own hardware, CNBC reported."
+        },
+        {
+          "type": "p",
+          "text": "Oracle, Broadcom and OpenAI have not publicly commented on the report. Investors will look for any confirmation of the chip volumes involved and for when Jalapeño capacity starts coming online in Oracle data centers."
+        }
+      ]
     }
   ];
 })();
