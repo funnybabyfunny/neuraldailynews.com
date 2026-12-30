@@ -16013,6 +16013,91 @@
           "text": "Qwen said more details are available on its blog and through QwenCloud, where the model can be tried."
         }
       ]
+    },
+    /* ---- published 2026-12-30T22:41:28Z ---- */
+    {
+      "slug": "anthropic-failed-hacking-attempts-google-gemini-breach-reuters",
+      "title": "Anthropic saw failed hacking attempts around time of Google Gemini code theft, Reuters reports",
+      "dek": "Anthropic detected and blocked intrusion attempts around the time of Google's Christmas breach, a source told Reuters. Nothing was stolen, and its models and weights were unaffected.",
+      "category": "ai-business",
+      "subcat": "Security",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-30T22:41:28Z",
+      "readMins": 2,
+      "tags": [
+        "Anthropic",
+        "Google",
+        "Gemini 4",
+        "Claude",
+        "Cybersecurity",
+        "Model weights",
+        "Mistral AI"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach",
+          "url": "https://x.com/Reuters/status/2138402414143164851"
+        },
+        {
+          "name": "Reuters: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+        },
+        {
+          "name": "SiliconANGLE: Anthropic reportedly fends off intrusion attempts after Google model theft",
+          "url": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic detected unsuccessful attempts to break into its systems around the same time as the breach Google disclosed this week, in which an attacker copied code from two Gemini models, Reuters reported on Wednesday, citing a person familiar with the matter."
+        },
+        {
+          "type": "p",
+          "text": "According to the source, there is no indication that anything was taken. Anthropic's source code, models and model weights were not affected, and customer and employee data were also untouched, the report said."
+        },
+        {
+          "type": "h2",
+          "text": "Same attacker unclear"
+        },
+        {
+          "type": "p",
+          "text": "Reuters said it could not determine whether the same actor was behind both incidents. Anthropic has not publicly described the attempts, including when they happened or how they were stopped, SiliconANGLE noted in its write-up of the report. The FBI declined to comment to Reuters, and the US Cybersecurity and Infrastructure Security Agency did not immediately respond."
+        },
+        {
+          "type": "p",
+          "text": "Google said on Tuesday that an attacker had accessed a standalone cloud environment used for testing Gemini models on December 24 and 25. By exploiting a vulnerability involving an employee credential, the intruder obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, two models that are already widely available. Google said it found no evidence of model tampering, insider involvement or access to customer, user or training data, and that it is working with law enforcement. The company also warned that it had seen a number of attempts to access, distill or steal AI model code from Google and other firms."
+        },
+        {
+          "type": "h2",
+          "text": "A run of incidents at AI labs"
+        },
+        {
+          "type": "p",
+          "text": "The reported attempts on Anthropic add to a cluster of security incidents across the industry. French developer Mistral AI disclosed on Sunday that sandbox environments for its Vibe coding and work products were accessed without authorization in early November; it said the incident was contained within hours. No link between that breach and the Google attack has been reported."
+        },
+        {
+          "type": "p",
+          "text": "Anthropic has described being targeted before. In a threat intelligence report in September, it said a financially motivated, Russian-speaking actor went after roughly 30 AI companies in about four days while seeking access to a prerelease Claude model, and that every attempt against Anthropic failed."
+        },
+        {
+          "type": "p",
+          "text": "On December 10, the company said it had built highly restricted computing clusters designed to make model weights much harder to steal, and that these are now required to train and run its most capable models. In the same disclosure, Anthropic said it does not believe any frontier developer currently has security strong enough to stop the most sophisticated, well-resourced attackers from stealing weights."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "With law enforcement involved in the Google investigation, attention will turn to whether investigators connect the incidents, and whether other labs report similar activity from late December. Neither Anthropic nor Google has said whether the attempts are linked."
+        }
+      ]
     }
   ];
 })();
