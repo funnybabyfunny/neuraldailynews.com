@@ -16098,6 +16098,98 @@
           "text": "With law enforcement involved in the Google investigation, attention will turn to whether investigators connect the incidents, and whether other labs report similar activity from late December. Neither Anthropic nor Google has said whether the attempts are linked."
         }
       ]
+    },
+    /* ---- published 2026-12-30T23:47:26Z ---- */
+    {
+      "slug": "dario-amodei-anthropic-security-top-priority-2027-slow-model-development",
+      "title": "Dario Amodei says Anthropic will make security its top priority in 2027, even if it slows models",
+      "dek": "Anthropic's CEO said the company avoided this week's attacks on AI labs partly through luck and will shift more top staff to security, backing compute-for-security legislation.",
+      "category": "ai-policy",
+      "subcat": "Security",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-30T23:47:26Z",
+      "readMins": 3,
+      "tags": [
+        "Anthropic",
+        "Dario Amodei",
+        "AI security",
+        "Model weights",
+        "Google Gemini breach",
+        "AI regulation"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Dario Amodei on X: Anthropic is making security its top priority in the new year",
+          "url": "https://x.com/DarioAmodei/status/2138418069097906601"
+        },
+        {
+          "name": "Dario Amodei on X: almost zero geopolitical advantage at current AI company security levels",
+          "url": "https://x.com/DarioAmodei/status/2138362044403650810"
+        },
+        {
+          "name": "SiliconANGLE: Anthropic reportedly fends off intrusion attempts after Google model theft",
+          "url": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/"
+        },
+        {
+          "name": "Business Insider: takeaways from We Must Pace the Frontier, Part 2",
+          "url": "https://www.businessinsider.com/dario-amodei-essay-pacing-frontier-part-2-speed-limits-rsi-2026-11"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic chief executive Dario Amodei said on Wednesday that the company will make security its top priority in the new year, after a week in which Google disclosed the theft of Gemini model code and Anthropic was reported to have fended off intrusion attempts of its own."
+        },
+        {
+          "type": "p",
+          "text": "In a post on X, Amodei said Anthropic has been moving \"some of our best capabilities staff to security over the last few months\" and plans to \"increase this prioritization even further in January.\" He pointed to his essay We Must Pace the Frontier, Part 2, where he first described the shift."
+        },
+        {
+          "type": "h2",
+          "text": "\"A lot of luck\""
+        },
+        {
+          "type": "p",
+          "text": "Amodei confirmed that the company had not been breached in the latest wave of attacks, but stopped short of claiming its defences were sufficient. \"We have avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck, and we know that our security needs to get much, much stronger in the near future,\" he wrote."
+        },
+        {
+          "type": "p",
+          "text": "The post quoted an earlier message from the same day in which he wrote that \"there is almost zero geopolitical advantage from developing more powerful AIs at current AI company security levels.\""
+        },
+        {
+          "type": "h2",
+          "text": "Security over speed"
+        },
+        {
+          "type": "p",
+          "text": "Amodei, who has long argued that democracies should lead autocracies in AI, said he agreed with critics that \"having a lead is pointless if IP and models can simply be stolen.\" He said the right response is to \"greatly ramp up our investment in security, even if it slows down model development,\" and called for the industry to move together in what he described as a \"Race to the Top on security.\""
+        },
+        {
+          "type": "p",
+          "text": "He also said Anthropic is \"broadly supportive of legislation which ties the amount of available AI R&D compute to clear security milestones or standards\" as a way to push stronger security across the industry. He did not name a specific bill."
+        },
+        {
+          "type": "h2",
+          "text": "A week of breaches"
+        },
+        {
+          "type": "p",
+          "text": "The statement follows Google's disclosure on Tuesday that an attacker exploited a flaw involving an employee credential to copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon out of a cloud testing environment on December 24 and 25. On Wednesday, Reuters reported, citing a person familiar with the matter, that Anthropic detected unsuccessful hacking attempts around the same time, with no indication that anything was stolen. French developer Mistral AI separately disclosed unauthorized access in November to sandbox environments for some of its products."
+        },
+        {
+          "type": "p",
+          "text": "Earlier this month, Anthropic said it had built highly restricted computing clusters to make model weights harder to steal, and that it does not believe any frontier developer yet has security strong enough to stop the most sophisticated attackers."
+        },
+        {
+          "type": "p",
+          "text": "Amodei is among the AI chief executives due to testify before the House Energy and Commerce Committee on February 9, where security of frontier models is likely to come up."
+        }
+      ]
     }
   ];
 })();
