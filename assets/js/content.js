@@ -15361,6 +15361,106 @@
           "text": "Key open questions are how the employee credential was compromised, who was behind the intrusion and whether any stolen material could help recreate or misuse Carbon's restricted cyber capabilities. Google has not said when it will share further details."
         }
       ]
+    },
+    /* ---- published 2026-12-30T00:08:03Z ---- */
+    {
+      "slug": "ai-ceos-testify-house-energy-commerce-hearing-february-9-altman-amodei-musk",
+      "title": "Altman, Amodei, Musk, Pichai and Zuckerberg to testify at House AI hearing on February 9",
+      "dek": "The leaders of OpenAI, Anthropic, SpaceX, Google and Meta agreed to appear before the House Energy and Commerce Committee as Democrats prepare AI rules.",
+      "category": "ai-policy",
+      "subcat": "Congress",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2026-12-30T00:08:03Z",
+      "readMins": 3,
+      "tags": [
+        "Sam Altman",
+        "Dario Amodei",
+        "Elon Musk",
+        "Sundar Pichai",
+        "Mark Zuckerberg",
+        "House Energy and Commerce Committee",
+        "Bernie Sanders",
+        "AI regulation"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "NBC News on X: Top tech CEOs agree to testify at first major AI hearing of new Congress",
+          "url": "https://x.com/NBCNews/status/2138057510086926835"
+        },
+        {
+          "name": "The Hill on X: Sanders invites AI CEOs to testify before Senate Health panel",
+          "url": "https://x.com/thehill/status/2138053953161986361"
+        },
+        {
+          "name": "CNBC: House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+        },
+        {
+          "name": "Politico: House Dems summon AI CEOs for hearing",
+          "url": "https://www.politico.com/news/2026/12/29/house-democrats-ai-ceos-hearing-01229229"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "The chief executives of the five leading US artificial intelligence companies will testify before the House Energy and Commerce Committee on Feb. 9, the committee announced on Tuesday, in what is set to be the first major AI hearing of the incoming Democratic-controlled Congress."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei, SpaceX CEO Elon Musk, Meta CEO Mark Zuckerberg and Google CEO Sundar Pichai are all expected to appear, according to a press release shared by the panel and reported by CNBC and Politico. A committee spokesperson told Politico the executives agreed to appear voluntarily. NBC News also reported that the CEOs had agreed to testify."
+        },
+        {
+          "type": "h2",
+          "text": "Democrats promise 'enforceable guardrails'"
+        },
+        {
+          "type": "p",
+          "text": "The hearing was announced by Rep. Frank Pallone of New Jersey, who is due to take over as chair of the committee when the new Congress convenes in January."
+        },
+        {
+          "type": "quote",
+          "text": "The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails.",
+          "cite": "Rep. Frank Pallone, incoming chair of the House Energy and Commerce Committee, in a statement"
+        },
+        {
+          "type": "p",
+          "text": "Pallone added that Congress \"has a responsibility to establish governing rules for AI\" and said he was hopeful the companies would be a productive part of that process."
+        },
+        {
+          "type": "p",
+          "text": "Democrats won majorities in both the House and the Senate in the 2026 midterm elections and have pledged to rein in Big Tech. Presumptive House Speaker Hakeem Jeffries released an AI \"bill of rights\" in December setting out House Democrats' priorities, including AI safety, worker protections and cybersecurity, CNBC reported."
+        },
+        {
+          "type": "h2",
+          "text": "Sanders calls for a second, Senate hearing"
+        },
+        {
+          "type": "p",
+          "text": "On the same day, Sen. Bernie Sanders of Vermont, who is set to chair the Senate Health, Education, Labor and Pensions Committee, sent a letter to Altman, Amodei, Musk, Pichai, Zuckerberg and Microsoft CEO Satya Nadella asking them to testify publicly in the new year, without naming a date. The Hill also reported the invitation."
+        },
+        {
+          "type": "quote",
+          "text": "Left unchecked, the advanced AI systems your companies are developing could destroy tens of millions of jobs, eviscerate the privacy rights of every American, negatively impact the mental health of our children who are becoming increasingly addicted to screens, and endanger the retirement benefits of working families and seniors throughout the country.",
+          "cite": "Sen. Bernie Sanders, in a letter to tech CEOs, as reported by CNBC"
+        },
+        {
+          "type": "h2",
+          "text": "A rare joint appearance"
+        },
+        {
+          "type": "p",
+          "text": "Although frontier-lab leaders were frequent visitors to Capitol Hill during the last Congress, they were rarely asked to testify in public, Politico noted. Altman appeared before the Senate Commerce Committee in May 2025 for a hearing on winning the AI race, and the White House last summer stepped in to stop a Senate Judiciary hearing that would have summoned Zuckerberg and Pichai over children's online safety, according to Politico."
+        },
+        {
+          "type": "p",
+          "text": "Meta referred questions to the committee's statement, Politico reported, while Anthropic, OpenAI, SpaceX and Google did not immediately respond to its requests for comment. The Feb. 9 session is expected to focus on how Congress should write binding rules for frontier AI systems."
+        }
+      ]
     }
   ];
 })();
