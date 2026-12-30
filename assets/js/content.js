@@ -15550,6 +15550,98 @@
           "text": "Anthropic said it would \"find ways to be more transparent with users when conducting similar tests in the future.\" It has not said how many users were affected in total."
         }
       ]
+    },
+    /* ---- published 2026-12-30T03:35:44Z ---- */
+    {
+      "slug": "meta-alexandr-wang-apology-retreat-recording-ai-replace-humans",
+      "title": "Meta AI chief Alexandr Wang apologises after recording shows him saying AI will replace humans",
+      "dek": "A New York Times recording from a summer founders' retreat has Meta's chief AI officer using a slur, calling humans \"stupid\" and saying AI will make entrepreneurs obsolete.",
+      "category": "ai-business",
+      "subcat": "Leadership",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "MENLO PARK",
+      "dateISO": "2026-12-30T03:35:44Z",
+      "readMins": 3,
+      "tags": [
+        "Meta",
+        "Alexandr Wang",
+        "Meta Superintelligence Labs",
+        "Mark Zuckerberg",
+        "AI jobs",
+        "Muse"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "The Straits Times on X: Meta AI chief apologises for using dehumanising slur",
+          "url": "https://x.com/straits_times/status/2138108805363748914"
+        },
+        {
+          "name": "The Hill on X: Meta's chief AI officer suggested at a private retreat that AI would replace humans",
+          "url": "https://x.com/thehill/status/2138109318192918577"
+        },
+        {
+          "name": "The New York Times via Boston.com: At private retreat, Meta AI chief says AI will supplant humans",
+          "url": "https://www.boston.com/news/technology/2026/12/29/at-private-retreat-meta-ai-chief-says-ai-will-supplant-humans/"
+        },
+        {
+          "name": "TheWrap: Meta AI chief apologizes for calling humans offensive slur and 'stupid' at tech retreat",
+          "url": "https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Alexandr Wang, Meta's chief AI officer, apologised on Tuesday for remarks he made at a private retreat for startup founders last summer. A recording of the talk shows him using an ableist slur about people and predicting that AI would replace human entrepreneurs."
+        },
+        {
+          "type": "p",
+          "text": "The New York Times obtained the recording and verified it independently. In the 45-minute session, Wang told the founders: \"We will all recognize that obviously the AI is going to be better at making money than us.\" He added, \"Humans are so stupid. AI is definitely going to be better at building businesses than humans,\" the Times reported."
+        },
+        {
+          "type": "h2",
+          "text": "What Wang said at the retreat"
+        },
+        {
+          "type": "p",
+          "text": "According to the Times, Wang said he had developed a \"sinking feeling\" that a few tech giants would become a \"siphon\" that \"slowly hollowed out the entirety of human society and economy, kind of like slurping a bone marrow.\" He said he joined Meta rather than \"be left as a skeleton, as a dry bone\" so he could \"be part of the most important event in the history of humanity.\""
+        },
+        {
+          "type": "p",
+          "text": "He also told the room that \"capitalism is a false aim.\" He said AI would create so much wealth that governments would turn into welfare states. He described Meta's AI work before he arrived as a \"shit show\" and said he aimed to \"completely disempower\" the people running it and replace them with researchers hired from OpenAI and Google."
+        },
+        {
+          "type": "p",
+          "text": "Mark Zuckerberg picked Wang last year to lead Meta Superintelligence Labs. The Times noted that the remarks contrast with Zuckerberg's recent public argument that leading AI labs should empower human workers, not replace them."
+        },
+        {
+          "type": "h2",
+          "text": "The apology"
+        },
+        {
+          "type": "p",
+          "text": "In a post on X on Tuesday, Wang wrote: \"I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me.\" He said he had been \"specifically asked to explore provocative scenarios about the future of AI in a small private setting and challenge the group's thinking,\" TheWrap reported."
+        },
+        {
+          "type": "p",
+          "text": "In a statement to the Times, Wang said the excerpts were \"clearly taken out of context.\" He added: \"As Meta's Chief AI Officer, I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated, which is the work we're doing every day in our lab.\" He pointed to Muse, Meta's AI personal assistant, as an example of the technology's positive effects."
+        },
+        {
+          "type": "p",
+          "text": "TheWrap reported that most online responses to the apology were sceptical."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The recording surfaces as public worry grows over AI's effect on jobs. The Times reported that those fears have led Congress to summon Zuckerberg and other tech leaders to hearings scheduled for early February. Meta has not said whether it will take any action over the remarks."
+        }
+      ]
     }
   ];
 })();
