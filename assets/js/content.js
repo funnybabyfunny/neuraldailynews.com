@@ -15925,6 +15925,94 @@
           "text": "Oracle, Broadcom and OpenAI have not publicly commented on the report. Investors will look for any confirmation of the chip volumes involved and for when Jalapeño capacity starts coming online in Oracle data centers."
         }
       ]
+    },
+    /* ---- published 2026-12-30T08:15:52Z ---- */
+    {
+      "slug": "alibaba-releases-qwen-image-3-5-image-model-ranks-tied-third-in-lmarena-image",
+      "title": "Alibaba releases Qwen-Image-3.5 image model, ranks tied third in LMArena Image Edit at $0.01 per edit",
+      "dek": "Qwen-Image-3.5 adds 10-image reference fusion, native transparency and 100-round editing stability. Arena places it in the top tier for image editing.",
+      "category": "ai-models",
+      "subcat": "Image models",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-30T08:15:52Z",
+      "readMins": 2,
+      "tags": [
+        "Alibaba",
+        "Qwen",
+        "Qwen-Image-3.5",
+        "image generation",
+        "LMArena",
+        "AI image editing"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Alibaba Qwen on X: releasing Qwen-Image-3.5",
+          "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281"
+        },
+        {
+          "name": "Alibaba Qwen on X: multilingual and world-aware rendering",
+          "url": "https://x.com/Alibaba_Qwen/status/2138184701609386002"
+        },
+        {
+          "name": "Arena on X: Qwen-Image-3.5 enters the Image Edit Arena with 1481 points",
+          "url": "https://x.com/arena/status/2138185083374764109"
+        },
+        {
+          "name": "Arena on X: #8 in the Text-to-Image Arena",
+          "url": "https://x.com/arena/status/2138185100260975048"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Alibaba's Qwen team released Qwen-Image-3.5 on Wednesday, Dec. 30. The team announced it in a post on X as a new model for image generation and editing. It handles text-to-image, image-to-image and multi-turn editing, and Qwen said it brings \"deeper understanding, stronger reasoning, and more precise execution.\""
+        },
+        {
+          "type": "h2",
+          "text": "What's new"
+        },
+        {
+          "type": "p",
+          "text": "Qwen listed four main upgrades. The model stays consistent at the pixel level through more than 100 rounds of edits. It can combine up to 10 reference images of people, objects, scenes and styles into one output. It produces four-channel RGBA images with native transparency, which the team says can go straight into posters and game engines. And it renders dozens of languages natively, with what the team calls stronger world knowledge and reasoning."
+        },
+        {
+          "type": "p",
+          "text": "Pricing on Qwen's cloud is $0.008 per input image at both 1K and 2K resolution. Output costs $0.012 per image at 1K and $0.024 at 2K, according to the announcement."
+        },
+        {
+          "type": "h2",
+          "text": "Leaderboard placement"
+        },
+        {
+          "type": "p",
+          "text": "Arena, the crowd-sourced evaluation platform formerly known as LMArena, added the model to its leaderboards the same morning. In the Image Edit Arena, Qwen-Image-3.5 is tied for third overall with 1,481 points, at a median cost of $0.01 per edit. Arena said the result puts it on the cost-performance Pareto frontier and makes Alibaba's Qwen the number-two lab overall in that arena."
+        },
+        {
+          "type": "p",
+          "text": "Arena said the score is 118 points above the predecessor, Qwen-Image-2.1, which ranks 26th with 1,363 points. By category, the new model ranks second in cartoon, anime and fantasy, third in text rendering and in portraits, fourth in 3D imaging and in product and commercial design, fifth in photorealistic and cinematic imagery, and tenth in agentic tasks."
+        },
+        {
+          "type": "p",
+          "text": "The model also ranks fourth in Arena's Multi-Image Edit leaderboard with 1,476 points. In text-to-image generation it ranks eighth with 1,338 points, which Arena said is 93 points above Qwen-Image-3.0-Pro."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The release adds to Alibaba's run of open and commercial models under the Qwen brand. It targets the professional editing and localisation work where Google, OpenAI and other labs have been competing hard. Its low per-image price and its native transparency output are aimed at designers and game developers who would otherwise need extra tools to cut out backgrounds or keep a character consistent across many edits."
+        },
+        {
+          "type": "p",
+          "text": "Qwen said more details are available on its blog and through QwenCloud, where the model can be tried."
+        }
+      ]
     }
   ];
 })();
