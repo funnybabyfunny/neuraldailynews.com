@@ -15642,6 +15642,99 @@
           "text": "The recording surfaces as public worry grows over AI's effect on jobs. The Times reported that those fears have led Congress to summon Zuckerberg and other tech leaders to hearings scheduled for early February. Meta has not said whether it will take any action over the remarks."
         }
       ]
+    },
+    /* ---- published 2026-12-30T04:36:12Z ---- */
+    {
+      "slug": "huawei-new-year-letter-eric-xu-ai-computing-2027-1-trillion-yuan-sales",
+      "title": "Huawei bets 2027 on AI computing after record 1 trillion yuan year, Eric Xu warns of chip supply squeeze",
+      "dek": "Huawei's rotating chairman says the company will fund AI factories and Ascend-based Atlas clusters first, and may exit non-core businesses to do it.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SHENZHEN",
+      "dateISO": "2026-12-30T04:36:12Z",
+      "readMins": 2,
+      "tags": [
+        "Huawei",
+        "Eric Xu",
+        "Ascend",
+        "Atlas 950",
+        "AI chips",
+        "China",
+        "US export controls"
+      ],
+      "imageUrl": "assets/img/news/huawei-new-year-letter-eric-xu-ai-computing-2027-1-trillion-yuan-sales.jpg",
+      "imageAlt": "Huawei headquarters campus in Shenzhen",
+      "imageCaption": "File photo: Huawei's headquarters campus in Shenzhen, China.",
+      "imageCredit": "RG72 via Wikimedia Commons (CC BY-SA 4.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: Huawei reached 1 trillion yuan in 2026 sales, commits to investing to overcome AI supply bottlenecks",
+          "url": "https://x.com/business/status/2138128205953282308"
+        },
+        {
+          "name": "Bloomberg: Huawei touts sales record and massive AI chip demand",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand"
+        },
+        {
+          "name": "South China Morning Post: In annual letter, Huawei vows to bet big on AI computing infrastructure next year",
+          "url": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year"
+        },
+        {
+          "name": "Bloomberg via Yahoo Finance: Samsung shares poised for worst quarter in 26 years on AI doubts",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-shares-poised-worst-quarter-030343190.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Huawei Technologies will concentrate its resources in 2027 on AI computing infrastructure and on easing chip supply bottlenecks, rotating chairman Eric Xu said in the company's annual New Year letter, published on Wednesday after the Shenzhen-based group reached a record 1 trillion yuan (about $150 billion) in sales in 2026, according to Bloomberg and the South China Morning Post."
+        },
+        {
+          "type": "h2",
+          "text": "AI factories first"
+        },
+        {
+          "type": "p",
+          "text": "In the letter, Xu said Huawei would focus its \"limited resources\" on AI factories, resolving supply constraints and capturing the surge in computing build-outs, the SCMP reported. \"Computing infrastructure will be a definitive, massive opportunity for the company, and 2027 will be critical to development moving forward,\" he wrote."
+        },
+        {
+          "type": "p",
+          "text": "Xu added that keeping AI priorities \"fully funded\" would mean scaling back or exiting some non-core businesses \"where needed\". He also said the company's Atlas 950 supernode, a cluster built on Huawei's Ascend processors and its UnifiedBus interconnect and positioned against Nvidia's rack-scale systems, had been deployed \"at scale\" by internet companies and frontier labs for training and inference, according to the SCMP."
+        },
+        {
+          "type": "p",
+          "text": "Huawei said it would push harder on monetising hardware next year, from smartphones to Ascend chips and Atlas clusters, while keeping its underlying software ecosystem open to partners and developers. The company has previously said Ascend shipments passed 1 million units this year and projected tenfold growth over the next five years."
+        },
+        {
+          "type": "h2",
+          "text": "Supply risk"
+        },
+        {
+          "type": "p",
+          "text": "Xu warned staff that none of Huawei's businesses were immune to supply disruption. \"There is a heated scramble for resources critical to AI around the world,\" he wrote. \"In the meantime, geopolitical uncertainty will keep the supply of advanced semiconductor processes, underlying equipment, and materials tight for the foreseeable future.\" He pledged deeper cooperation with strategic suppliers on joint innovation."
+        },
+        {
+          "type": "p",
+          "text": "Huawei, which remains under US sanctions, sits at the centre of China's push for technological self-reliance. In November, Washington moved to cut off Chinese companies' remote access to advanced AI processors through overseas data centres, and this month the US Congress passed a bill further restricting China's access to chipmaking equipment, the SCMP reported."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The letter lands as investor sentiment on the AI hardware trade has cooled. Bloomberg reported on Wednesday that Samsung Electronics shares were heading for their worst quarter since 2000, down 34% over three months, as doubts about the durability of AI-driven memory demand weighed on Korean chipmakers. Huawei, by contrast, is signalling that demand for domestic AI compute in China remains strong enough to justify reallocating resources away from other businesses."
+        },
+        {
+          "type": "p",
+          "text": "Huawei has not yet published full-year financial results; the company usually reports audited figures in the spring."
+        }
+      ]
     }
   ];
 })();
