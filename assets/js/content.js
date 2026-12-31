@@ -16742,6 +16742,107 @@
           "text": "Xing4.1-Flash follows a Xing4.1-Preview release that China Telecom made public in late November, according to Technology.org. The company has also published a technical report alongside the weights. Developers can download the model from Hugging Face and ModelScope, and China Telecom says it is available through its TeleAI open platform."
         }
       ]
+    },
+    /* ---- published 2026-12-31T18:34:54Z ---- */
+    {
+      "slug": "river-ai-river-1-base-2-66t-open-weight-model-gb300",
+      "title": "River AI releases River-1-Base, a 2.66T-parameter open-weight model trained in 60 days on Nvidia GB300s",
+      "dek": "River-1-Base activates 52.8B parameters per token, has a 1M-token context, and River says it beats other open models on held-out code loss. Perplexity plans to adopt it.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-31T18:34:54Z",
+      "readMins": 2,
+      "tags": [
+        "River AI",
+        "River-1-Base",
+        "open-weight models",
+        "mixture of experts",
+        "Nvidia GB300",
+        "Perplexity",
+        "Hugging Face"
+      ],
+      "imageUrl": "assets/img/news/river-ai-river-1-base-2-66t-open-weight-model-gb300.jpg",
+      "imageAlt": "Still from River AI's River-1-Base launch video",
+      "imageCaption": "A frame from River AI's River-1-Base announcement video.",
+      "imageCredit": "Image: @River_AI_inc via X",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "River AI on X: announcing River-1-Base",
+          "url": "https://x.com/River_AI_inc/status/2138699333369495631"
+        },
+        {
+          "name": "River AI blog: Introducing River-1-Base",
+          "url": "https://river.ai/river-1-base"
+        },
+        {
+          "name": "River AI on X: Rust training stack and RuCCL",
+          "url": "https://x.com/River_AI_inc/status/2138699341154111556"
+        },
+        {
+          "name": "River AI on X: weights on Hugging Face",
+          "url": "https://x.com/River_AI_inc/status/2138699343855341718"
+        },
+        {
+          "name": "Aravind Srinivas on X: Perplexity to post-train River-1-Base",
+          "url": "https://x.com/AravSrinivas/status/2138703493225722043"
+        },
+        {
+          "name": "NVIDIA AI on X: congratulations to River AI",
+          "url": "https://x.com/NVIDIAAI/status/2138703305237041183"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "US startup River AI on Wednesday released River-1-Base, an open-weight foundation model with 2.66 trillion total parameters that it says it pretrained from scratch in about 60 days with a team of four engineers, according to the company's announcement on X and an accompanying technical blog post."
+        },
+        {
+          "type": "h2",
+          "text": "A 50x-sparse mixture of experts"
+        },
+        {
+          "type": "p",
+          "text": "River-1-Base is a mixture-of-experts model that activates 52.8 billion parameters per token, a ratio of roughly 50 to 1 that River describes as the highest sparsity of any public autoregressive foundation model. Each of its 62 layers routes across 1,536 fine-grained experts, with 16 active per token, and the model supports a native context window of about one million tokens, the blog post says."
+        },
+        {
+          "type": "p",
+          "text": "The company said the model was trained on 15.42 trillion tokens using 2,304 Nvidia GB300 GPUs. River reports sustained model FLOPs utilisation of 57.3% and a 24-hour median goodput of 97.7%, figures it says are more than double the utilisation of earlier open mixture-of-experts runs on Blackwell racks. To get there, the team wrote its training stack from scratch in Rust and CUDA and replaced Nvidia's NCCL communications library with a custom library it calls RuCCL, according to a thread on the company's X account."
+        },
+        {
+          "type": "p",
+          "text": "River puts the whole run at about 1.38 million GB300 GPU-hours, which it estimates at roughly $7.5 million all-in at an example market rate of $5.45 per GPU-hour."
+        },
+        {
+          "type": "h2",
+          "text": "Performance claims"
+        },
+        {
+          "type": "p",
+          "text": "River said River-1-Base achieves lower held-out loss on unseen code and scientific text than any other open model it tested, including models trained with two to ten times more pretraining compute. Its comparison table lists models such as DeepSeek-V4 Pro and Kimi K3.1 Pro. These results come from River's own private evaluation set, built from open-source code published between December 23 and 29, and have not yet been independently reproduced. As a base model, River-1-Base has not been instruction-tuned or post-trained for chat."
+        },
+        {
+          "type": "p",
+          "text": "The weights are available on Hugging Face under what River calls a permissive license, whose only stated requirement is that downstream models keep \"River\" in their name. The company is also offering post-training through its River API, covering supervised fine-tuning and asynchronous reinforcement learning on customers' own data."
+        },
+        {
+          "type": "h2",
+          "text": "Early adopters"
+        },
+        {
+          "type": "p",
+          "text": "Perplexity chief executive Aravind Srinivas called the release an \"incredible technical accomplishment\" in a post on X and said Perplexity would \"start post training on this model shortly and roll it onto Perplexity Computer.\" Nvidia's AI account congratulated River on a model \"pretrained from scratch on NVIDIA GB300 GPUs.\""
+        },
+        {
+          "type": "p",
+          "text": "River describes itself as a US company building open-weight models so organisations can own the models they use instead of renting closed APIs. It called River-1-Base \"just our warm-up\" and said more model results are coming soon."
+        }
+      ]
     }
   ];
 })();
