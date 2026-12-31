@@ -16456,6 +16456,111 @@
           "text": "Qwen has shipped a steady run of releases in recent weeks, including image and multimodal research models. Independent testing of the new audio models' latency and recognition accuracy across its 153 languages will show whether the leaderboard results hold up in production use."
         }
       ]
+    },
+    /* ---- published 2026-12-31T05:24:26Z ---- */
+    {
+      "slug": "qwen-audio-4-asr-tops-artificial-analysis-speech-to-text-leaderboard",
+      "title": "Qwen-Audio-4-ASR tops Artificial Analysis speech-to-text leaderboard at 1.58% word error rate",
+      "dek": "Alibaba's new transcription model edged ByteDance's Seed ASR 2.5 on the independent AA-WER Index, while costing $1.68 per 1,000 minutes.",
+      "category": "ai-models",
+      "subcat": "Benchmarks",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "HANGZHOU",
+      "dateISO": "2026-12-31T05:24:26Z",
+      "readMins": 2,
+      "tags": [
+        "Alibaba",
+        "Qwen",
+        "Qwen-Audio-4-ASR",
+        "Artificial Analysis",
+        "Speech to text",
+        "ASR",
+        "Seed ASR"
+      ],
+      "imageUrl": "assets/img/news/qwen-audio-4-asr-tops-artificial-analysis-speech-to-text-leaderboard.jpg",
+      "imageAlt": "Bar chart ranking speech-to-text models by word error rate",
+      "imageCaption": "Artificial Analysis chart of AA-WER Index results for non-streaming speech-to-text models.",
+      "imageCredit": "Chart: Artificial Analysis via X",
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Artificial Analysis (@ArtificialAnlys) on X: Qwen-Audio-4-ASR ranks #1 on AA-WER Index",
+          "url": "https://x.com/ArtificialAnlys/status/2138504748340740273"
+        },
+        {
+          "name": "Artificial Analysis on X: AA-AgentTalk, Earnings22 and VoxPopuli results",
+          "url": "https://x.com/ArtificialAnlys/status/2138504751377682524"
+        },
+        {
+          "name": "Artificial Analysis on X: speed factor",
+          "url": "https://x.com/ArtificialAnlys/status/2138504753806189019"
+        },
+        {
+          "name": "Artificial Analysis on X: pricing",
+          "url": "https://x.com/ArtificialAnlys/status/2138504755609813405"
+        },
+        {
+          "name": "Artificial Analysis: Speech to Text leaderboard",
+          "url": "https://artificialanalysis.ai/speech-to-text/non-streaming"
+        },
+        {
+          "name": "Artificial Analysis: Speech to Text benchmarking methodology",
+          "url": "https://artificialanalysis.ai/methodology/speech-to-text"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Alibaba's Qwen-Audio-4-ASR has taken first place on Artificial Analysis' word error rate index for non-streaming speech-to-text, the independent benchmarking firm said in a series of posts on X on Thursday, days after the Qwen team released the model as part of its Qwen-Audio-4 speech family."
+        },
+        {
+          "type": "h2",
+          "text": "A one-hundredth-of-a-point lead"
+        },
+        {
+          "type": "p",
+          "text": "According to Artificial Analysis, Qwen-Audio-4-ASR scored a 1.58% word error rate on its AA-WER Index, just ahead of Seed ASR 2.5 at 1.59%. The firm tested the model on pre-recorded audio sent through Alibaba Cloud's Model Studio API."
+        },
+        {
+          "type": "p",
+          "text": "The index is a duration-weighted average across about eight hours of audio from three datasets, according to the firm's published methodology: its own AA-AgentTalk set of voice-agent conversations, which carries half the weight, plus cleaned versions of VoxPopuli and Earnings22 at a quarter each. The leaderboard notes that Qwen-Audio-4-ASR's Earnings22 recordings were split into chunks of roughly nine minutes because the model cannot reliably process full-length files."
+        },
+        {
+          "type": "p",
+          "text": "The dataset results were uneven. Artificial Analysis said the model posted the second-lowest error rate on AA-AgentTalk, at 1.37%, just behind Zoom Scribe V2.1 Pro. It ranked third on Earnings22, at 2.21%, but only ninth on VoxPopuli."
+        },
+        {
+          "type": "h2",
+          "text": "Speed and price"
+        },
+        {
+          "type": "p",
+          "text": "On speed, the firm measured Qwen-Audio-4-ASR transcribing audio 38 times faster than real time. That beats Seed ASR 2.5, the next most accurate model, at 28 times, but trails Scribe v3 at 104 times and MAI-Transcribe-2.5 at 295 times."
+        },
+        {
+          "type": "p",
+          "text": "Pricing came in at $1.68 per 1,000 minutes of audio, or about $0.10 per hour, according to Artificial Analysis, which said the figure applies to Alibaba Cloud's Beijing region. That undercuts Seed ASR 2.5 at $2.00 and matches MAI-Transcribe-2.5."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The result gives outside validation to claims Alibaba made at launch. The Qwen team said this week that Qwen-Audio-4-ASR recognises speech in 153 languages and adds speaker diarization and context-aware refinement of transcripts, alongside a full-duplex voice model and a text-to-speech model in the same release."
+        },
+        {
+          "type": "p",
+          "text": "The margin at the top is thin, and the ranking rests on one firm's datasets and weighting. But a weighted error rate below 1.6%, combined with a price near ten cents an hour, puts pressure on rivals selling transcription to developers who build voice agents, call-centre tools and meeting software, where AA-AgentTalk-style conversational audio is the main workload."
+        },
+        {
+          "type": "p",
+          "text": "Artificial Analysis publishes the full results and methodology on its speech-to-text leaderboard, which it updates as new models and providers are added."
+        }
+      ]
     }
   ];
 })();
