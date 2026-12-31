@@ -16363,6 +16363,99 @@
           "text": "Independent results, from Artificial Analysis or from public leaderboards, will be the first outside test of whether Grok 5 has closed the gap with the leading models from Anthropic, OpenAI and Google."
         }
       ]
+    },
+    /* ---- published 2026-12-31T03:02:08Z ---- */
+    {
+      "slug": "alibaba-qwen-audio-4-live-asr-tts-speech-models-release",
+      "title": "Alibaba releases Qwen-Audio-4: full-duplex voice, 153-language ASR and 138-language TTS models",
+      "dek": "Alibaba's Qwen team launched Qwen-Audio-4 Live, ASR and TTS models, partly post-trained on its own Zhenwu chips and priced from RMB 0.18 per minute.",
+      "category": "ai-models",
+      "subcat": "Speech",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "HANGZHOU",
+      "dateISO": "2026-12-31T03:02:08Z",
+      "readMins": 2,
+      "tags": [
+        "Alibaba",
+        "Qwen",
+        "Qwen-Audio-4",
+        "Text-to-speech",
+        "Speech recognition",
+        "Voice AI",
+        "T-Head"
+      ],
+      "imageUrl": "assets/img/news/alibaba-qwen-audio-4-live-asr-tts-speech-models-release.jpg",
+      "imageAlt": "Qwen-Audio-4 launch graphic from Alibaba's Qwen team",
+      "imageCaption": "Qwen-Audio-4 announcement graphic released by the Qwen team.",
+      "imageCredit": "Image: @Alibaba_Qwen via X",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Qwen (@Alibaba_Qwen) on X: Qwen-Audio-4 series release",
+          "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687"
+        },
+        {
+          "name": "TechNode: Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips",
+          "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Alibaba's Qwen team has released Qwen-Audio-4, a family of three speech models covering real-time voice conversation, speech recognition and speech synthesis, the team said in a post on X on Thursday. The launch follows a domestic rollout reported by Chinese tech outlets on Wednesday."
+        },
+        {
+          "type": "h2",
+          "text": "Three models, three jobs"
+        },
+        {
+          "type": "p",
+          "text": "According to the Qwen announcement, Qwen-Audio-4-Live is a native full-duplex model built for real-time voice interaction and agent collaboration. The team said it \"listens and speaks at the same time,\" with conversation and task execution running in parallel rather than taking strict turns."
+        },
+        {
+          "type": "p",
+          "text": "TechNode, citing IT Home, reported that the Live model uses conversational context, tone and pauses to judge when to respond, and that users can issue, modify or cancel coding tasks by voice while the model is still working on them."
+        },
+        {
+          "type": "p",
+          "text": "Qwen-Audio-4-ASR handles speech recognition in 153 languages, according to the team. It adds what Qwen calls multimodal context-enhanced recognition, with real-time speaker diarization, use of visual context and controllable refinement of the transcribed text."
+        },
+        {
+          "type": "p",
+          "text": "Qwen-Audio-4-TTS generates speech in 138 languages, with independent control of voice identity and speaking style, the team said. TechNode reported that the text-to-speech model also supports 24 dialects and ranked first in both speech synthesis and voice cloning in Artificial Analysis' latest evaluations."
+        },
+        {
+          "type": "h2",
+          "text": "Trained partly on Alibaba's own chips"
+        },
+        {
+          "type": "p",
+          "text": "One detail stands out beyond the benchmarks. TechNode reported that part of the models' post-training was carried out on Zhenwu AI chips, developed by Alibaba's semiconductor subsidiary T-Head. Chinese AI developers have been under pressure to reduce reliance on imported accelerators as US export controls restrict access to the most advanced Nvidia hardware, and in-house silicon running part of a frontier training pipeline is a signal Alibaba is likely to keep emphasising."
+        },
+        {
+          "type": "h2",
+          "text": "Pricing and availability"
+        },
+        {
+          "type": "p",
+          "text": "All three models are available through Alibaba's Qwen API platform, according to TechNode, with real-time voice interaction priced from RMB 0.18 (about $0.027) per minute. The Qwen post linked separate access pages for the Live, ASR and TTS models and said the series is available now."
+        },
+        {
+          "type": "p",
+          "text": "The release puts Alibaba in direct competition with voice offerings from OpenAI, Google and ElevenLabs in the market for low-latency voice agents, where full-duplex conversation, broad language coverage and per-minute cost are the main points of comparison. Developers building customer-service bots, live translation and voice-driven coding assistants are the obvious early targets."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "Qwen has shipped a steady run of releases in recent weeks, including image and multimodal research models. Independent testing of the new audio models' latency and recognition accuracy across its 153 languages will show whether the leaderboard results hold up in production use."
+        }
+      ]
     }
   ];
 })();
