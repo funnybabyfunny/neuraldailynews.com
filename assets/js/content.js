@@ -16281,6 +16281,88 @@
           "text": "The dispute shows how labs are policing distillation as coding assistants become central to engineering work. The Times said SpaceX also restricted internal use of OpenAI models this month. Anthropic had not commented publicly on Musk's posts at the time of writing."
         }
       ]
+    },
+    /* ---- published 2026-12-31T01:49:10Z ---- */
+    {
+      "slug": "grok-5-beta-musk-select-users-tesla-spacex-benchmarks",
+      "title": "Musk says new Grok model will be called Grok 5, opens beta to select users",
+      "dek": "Elon Musk says the new Grok model beats every publicly released frontier model on some Tesla and SpaceX engineering benchmarks. A Grok 5 beta is open to a small group.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-31T01:49:10Z",
+      "readMins": 2,
+      "tags": [
+        "Grok 5",
+        "Grok",
+        "Elon Musk",
+        "SpaceX",
+        "Tesla",
+        "Frontier models",
+        "Artificial Analysis"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Elon Musk on X: the new Grok model will be called Grok 5; beta opened to select users",
+          "url": "https://x.com/elonmusk/status/2138440381725319215"
+        },
+        {
+          "name": "Sulat: Elon Musk shares early scores for the next Grok",
+          "url": "https://news.sulat.com/2026/12/27/grok-early-scores/"
+        },
+        {
+          "name": "Reuters: Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Elon Musk said on Thursday that the next Grok model will be called Grok 5, and that a beta version has been opened to a select number of users. He said the model now beats every publicly released frontier model on some internal engineering benchmarks."
+        },
+        {
+          "type": "quote",
+          "text": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. Makes sense to call it Grok 5.",
+          "cite": "Elon Musk, in a post on X"
+        },
+        {
+          "type": "p",
+          "text": "Musk said the beta is meant to gather feedback \"on what rough edges still need to be addressed.\" He did not say who is in the beta, when wider access will follow, or how it will be priced."
+        },
+        {
+          "type": "h2",
+          "text": "A change of name"
+        },
+        {
+          "type": "p",
+          "text": "The new name breaks with recent plans. On Christmas Eve Musk said the 1.8-trillion-parameter model in development would become Grok 4.8, Sulat reported. On December 27 he posted Artificial Analysis Intelligence Index scores for five unreleased Grok models. The best scored 56.8, against 34.4 for Grok 4.7, the newest publicly available version."
+        },
+        {
+          "type": "p",
+          "text": "That score would place the model sixth on the index, behind Claude Opus 5.6, Claude Fable 5.2, GPT-6.3 Astra, Gemini 4 Neon and Claude Sonnet 5.6, according to Sulat's comparison with public rankings. Musk said at the time that the team had made \"many improvements\" since those tests."
+        },
+        {
+          "type": "h2",
+          "text": "What the claim rests on"
+        },
+        {
+          "type": "p",
+          "text": "Thursday's claim rests on Tesla and SpaceX engineering benchmarks that have not been published, so outsiders cannot check it yet. Musk named no specific tasks, scores or rival models."
+        },
+        {
+          "type": "p",
+          "text": "The announcement comes a day after a New York Times report said SpaceX engineers had used outputs from Anthropic's Claude in Grok training. Musk dismissed those examples as irrelevant next to a training corpus of about 130 trillion tokens."
+        },
+        {
+          "type": "p",
+          "text": "Independent results, from Artificial Analysis or from public leaderboards, will be the first outside test of whether Grok 5 has closed the gap with the leading models from Anthropic, OpenAI and Google."
+        }
+      ]
     }
   ];
 })();
