@@ -16649,6 +16649,99 @@
           "text": "ByteDance said it will widen access gradually based on partner feedback and will work on improving simulation fidelity, control precision and interaction latency. It has not announced pricing or a date for general availability."
         }
       ]
+    },
+    /* ---- published 2026-12-31T15:48:28Z ---- */
+    {
+      "slug": "china-telecom-xing4-1-flash-open-model-huawei-ascend",
+      "title": "China Telecom releases Xing4.1-Flash, a 285B open model trained entirely on Huawei Ascend chips",
+      "dek": "China Telecom's AI unit published Xing4.1-Flash under Apache 2.0: a 285B mixture-of-experts model with 1M context, trained on 8,192 Ascend 910C chips.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "BEIJING",
+      "dateISO": "2026-12-31T15:48:28Z",
+      "readMins": 3,
+      "tags": [
+        "China Telecom",
+        "Xing4.1-Flash",
+        "Huawei Ascend",
+        "Open-weight models",
+        "Artificial Analysis",
+        "MindSpore",
+        "Hugging Face"
+      ],
+      "imageUrl": "assets/img/news/china-telecom-xing4-1-flash-open-model-huawei-ascend.jpg",
+      "imageAlt": "China Telecom office building in Haikou, China",
+      "imageCaption": "File photo: a China Telecom building in Haikou, Hainan.",
+      "imageCredit": "Anna Frodesiak via Wikimedia Commons (CC0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Xing4.1-Flash model card on Hugging Face (China Telecom Artificial Intelligence Technology)",
+          "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
+        },
+        {
+          "name": "Nathan Lambert on X: new top-10 open model on Artificial Analysis index",
+          "url": "https://x.com/natolambert/status/2138661255640416536"
+        },
+        {
+          "name": "TrustTheBench: Xing4.1-Flash scores 33 on Artificial Analysis Intelligence Index",
+          "url": "https://trustthebench.com/news/xing4-1-flash-china-telecom-open-weights"
+        },
+        {
+          "name": "Technology.org: China Telecom Xing4.1 Preview, 285B open model trained on Huawei Ascend 910C",
+          "url": "https://www.technology.org/2026/12/01/china-telecom-xing4-1-preview-285b-open-model-huawei-ascend-910c/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "China Telecom's artificial intelligence subsidiary has released Xing4.1-Flash, an open-weight large language model that the company says was trained entirely on Huawei's Ascend 910C chips with the MindSpore framework, without Nvidia hardware. The weights went up on Hugging Face on 30 December under the XingChen-AGI organisation and carry an Apache 2.0 licence."
+        },
+        {
+          "type": "h2",
+          "text": "What the model card says"
+        },
+        {
+          "type": "p",
+          "text": "According to the model card published by China Telecom Artificial Intelligence Technology Co., Ltd., Xing4.1-Flash is a sparse mixture-of-experts model with 285 billion total parameters, of which 17 billion are active for each token. It supports a native context length of 1 million tokens and is pitched at agentic coding and long-running agent tasks. The company describes the release as \"Advancing Frontier Agentic Models On Domestic Chips And Framework\"."
+        },
+        {
+          "type": "p",
+          "text": "Training ran on 8,192 Ascend 910C chips. The developers say they designed the architecture around the chip's strengths, which they describe as strong matrix compute and relatively constrained vector compute, rather than porting an existing design. The result is a \"wide-and-shallow\" network of 45 layers with a hidden size of 4,096."
+        },
+        {
+          "type": "p",
+          "text": "The model combines Multi-head Latent Attention with DeepSeek Sparse Attention and a technique the team calls IndexShare, in which every four layers share one set of top-k attention indices. The card says this cuts the number of indexer runs within each group by 75%, reducing overhead on long sequences. A custom vocabulary built from agent trajectories, tool calls and code repositories improves token compression by 16% in agent scenarios and 23% in coding, according to the company."
+        },
+        {
+          "type": "p",
+          "text": "The native weights are in MindSpore format, but the repository provides converted PyTorch safetensors that load in Transformers, SGLang and vLLM. China Telecom also says the model works with agent harnesses including Codex, OpenCode, Claude Code and WorkBuddy."
+        },
+        {
+          "type": "h2",
+          "text": "Independent ranking"
+        },
+        {
+          "type": "p",
+          "text": "Benchmark figures in the release are self-reported. The independent evaluator Artificial Analysis gives Xing4.1-Flash a score of 33 on its Intelligence Index, ninth of 22 open-weight models above 150 billion parameters, according to a TrustTheBench summary of the results. Nathan Lambert, a researcher at the Allen Institute for AI, said in a post on X that the model is a \"new top 10 open model on Artificial Analysis Intelligence Index\" and came \"from an org none of us have been following\"."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "US export controls have limited Chinese developers' access to Nvidia's most advanced accelerators, pushing labs to prove that frontier-scale training can run on domestic hardware. A model of this size trained end to end on Ascend chips and ranked among the stronger open-weight releases is one of the clearer public data points that Huawei's stack can carry that load."
+        },
+        {
+          "type": "p",
+          "text": "Xing4.1-Flash follows a Xing4.1-Preview release that China Telecom made public in late November, according to Technology.org. The company has also published a technical report alongside the weights. Developers can download the model from Hugging Face and ModelScope, and China Telecom says it is available through its TeleAI open platform."
+        }
+      ]
     }
   ];
 })();
