@@ -16941,6 +16941,88 @@
           "text": "Starcloud now has a licence; the next test is whether it can finance and launch hardware at that scale within the FCC's deadlines."
         }
       ]
+    },
+    /* ---- published 2026-12-31T22:42:19Z ---- */
+    {
+      "slug": "microsoft-mai-cyber-2-flash-mdash-vulnerability-discovery-gpt-6-cyber-cost",
+      "title": "Microsoft rolls out MAI Cyber 2 Flash in MDASH, near GPT-6 Cyber bug-finding at about 11% of the cost",
+      "dek": "Microsoft's purpose-built security model is now live in its agentic vulnerability discovery tool in three regions, with a 50% inference discount through May 2027.",
+      "category": "ai-models",
+      "subcat": "Security models",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "REDMOND",
+      "dateISO": "2026-12-31T22:42:19Z",
+      "readMins": 3,
+      "tags": [
+        "Microsoft",
+        "MAI Cyber 2 Flash",
+        "MDASH",
+        "Microsoft Foundry",
+        "Satya Nadella",
+        "GPT-6 Cyber",
+        "cybersecurity AI",
+        "vulnerability discovery"
+      ],
+      "featured": false,
+      "trending": false,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Satya Nadella on X: MAI Cyber 2 Flash is now in MDASH",
+          "url": "https://x.com/satyanadella/status/2138738489374245137"
+        },
+        {
+          "name": "Microsoft Security Blog: Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Microsoft has made MAI Cyber 2 Flash, its purpose-built cybersecurity model, available in MDASH, the company's agentic vulnerability discovery service, according to a post on the Microsoft Security Blog published on December 31 and an announcement on X by chief executive Satya Nadella."
+        },
+        {
+          "type": "p",
+          "text": "\"MAI Cyber 2 Flash is now in MDASH,\" Nadella wrote, adding that Microsoft's focus heading into 2027 is to \"continuously deliver models and model systems to defenders that let them stay ahead on the cost-to-outcome frontier.\""
+        },
+        {
+          "type": "h2",
+          "text": "Near-frontier recall at a fraction of the cost"
+        },
+        {
+          "type": "p",
+          "text": "In Microsoft's internal MDASH evaluation suite, which measures how many known vulnerabilities a model finds across complex software projects, MAI Cyber 2 Flash achieved an 85.14% task success rate, compared with 90.70% for GPT-6 Cyber, at approximately 11% of the model inference cost, the blog post said. With a promotional discount applied, Microsoft put that figure at about 5% of the cost."
+        },
+        {
+          "type": "p",
+          "text": "The company also said the new model outscored its predecessor, MAI Cyber 1.1 Flash, by roughly 10% on the same internal suite. Microsoft first introduced MAI Cyber 2 Flash at its Ignite 2026 conference."
+        },
+        {
+          "type": "p",
+          "text": "The post, written by David Weston, Microsoft's corporate vice president for AI security, framed the release around the economics of AI-driven attacks. It cited CyberWarBench research in which the top-scoring open-weight attacker ran at a median inference cost of $0.58 per run while the top-scoring defender, Claude Mythos 5.2, cost $13.05 per run, while cautioning that the figures reflect different tasks and do not establish a universal ratio. It also referenced a Microsoft Threat Intelligence finding of a five-day campaign against 25 hostnames at financial institutions with an estimated AI inference cost of about $30."
+        },
+        {
+          "type": "h2",
+          "text": "Availability and pricing"
+        },
+        {
+          "type": "p",
+          "text": "MAI Cyber 2 Flash is available now to MDASH preview customers using the MAI profile in three Azure regions, Japan East, France Central and West US, with more regions planned for January 2027, according to Microsoft. Existing MAI profile customers are being upgraded automatically from MAI Cyber 1.1, while new customers can request access through Microsoft Foundry. Eligible customers can receive a 50% discount on applicable inference charges through May 31, 2027."
+        },
+        {
+          "type": "h2",
+          "text": "Pen testing next"
+        },
+        {
+          "type": "p",
+          "text": "Microsoft said the model is targeted for Microsoft Perception in the first quarter of 2027, starting with its Web App Pen Test Agent. In preliminary guided and white-box web application evaluations, MAI Cyber 2 Flash achieved verified exploitation success rates of 60.2% and 39.3%, against 64.9% and 42.9% for GPT 5.5, the agent's primary model in preview. Combining verified findings from both models raised white-box exploit coverage on a 28-task benchmark from 42.9% to 53.6%, the company said."
+        },
+        {
+          "type": "p",
+          "text": "Microsoft estimated the new model's inference costs in those scenarios at roughly 25 to 70 times lower than GPT 5.5 based on list pricing, and said both models passed all 11 hard-boundary safety checks in the evaluations. It noted that model costs do not represent total scan costs or customer pricing. All benchmark figures are Microsoft's own and have not been independently verified."
+        }
+      ]
     }
   ];
 })();
