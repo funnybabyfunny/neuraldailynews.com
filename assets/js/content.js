@@ -16843,6 +16843,104 @@
           "text": "River describes itself as a US company building open-weight models so organisations can own the models they use instead of renting closed APIs. It called River-1-Base \"just our warm-up\" and said more model results are coming soon."
         }
       ]
+    },
+    /* ---- published 2026-12-31T19:35:13Z ---- */
+    {
+      "slug": "fcc-approves-starcloud-orbital-data-centers-88000-satellites-nvidia",
+      "title": "FCC approves Starcloud orbital data centers: Nvidia-backed startup cleared for 88,000 satellites",
+      "dek": "The FCC has authorized Nvidia-backed Starcloud to operate up to 88,000 data-center satellites in low-Earth orbit, its second space compute approval after SpaceX.",
+      "category": "ai-hardware",
+      "subcat": "Data centers",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2026-12-31T19:35:13Z",
+      "readMins": 3,
+      "tags": [
+        "Starcloud",
+        "FCC",
+        "Orbital data centers",
+        "Nvidia",
+        "Brendan Carr",
+        "SpaceX",
+        "AI compute",
+        "Satellites"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: Nvidia-backed Starcloud wins FCC approval for orbital data centers",
+          "url": "https://x.com/business/status/2138719354317390328"
+        },
+        {
+          "name": "FCC: FCC Authorizes Starcloud Data Centers in Space (DA-26-1400)",
+          "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space"
+        },
+        {
+          "name": "Al Jazeera: FCC approves second US data centre project in space",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+        },
+        {
+          "name": "PCMag: FCC approves startup's request for 88,000-satellite orbital data center",
+          "url": "https://www.pcmag.com/news/fcc-approves-startups-request-for-88000-satellite-orbital-data-center"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "The US Federal Communications Commission on Thursday authorized Starcloud, a startup backed by Nvidia, to operate as many as 88,000 satellites that will function as data centers in low-Earth orbit, according to a Report and Order released by the agency on December 31. Bloomberg reported that it is the FCC's second approval for an orbital data center network."
+        },
+        {
+          "type": "h2",
+          "text": "What the FCC approved"
+        },
+        {
+          "type": "p",
+          "text": "The order, numbered DA-26-1400, covers Starcloud's application for its Starcloud Orbital Data Center System. The FCC described it as approving Starcloud \"to Operate 88,000 Orbital Data Centers\", framing the move as advancing US leadership in space and what the agency called super intelligence."
+        },
+        {
+          "type": "p",
+          "text": "According to PCMag, the decision requires Starcloud to begin deploying and operating its satellites by December 30, 2033, and to complete the deployment by December 30, 2040. The company may use radio links for backup and emergency telemetry, tracking and command, and can supplement optical inter-satellite links with radiofrequency communications in the 18.8 to 19.3 GHz downlink and 28.6 to 29.1 GHz uplink bands."
+        },
+        {
+          "type": "p",
+          "text": "\"Data centers are essential to sustaining America's leadership in SI, and Starcloud and its competitors are looking to leverage both America's strength in space and advanced technology to meet the moment,\" FCC Chair Brendan Carr said in a statement quoted by PCMag and Al Jazeera."
+        },
+        {
+          "type": "h2",
+          "text": "Why orbit"
+        },
+        {
+          "type": "p",
+          "text": "Starcloud's pitch is that power, not chips, is becoming the bottleneck for AI. In its application filed in February, quoted by Al Jazeera, the company wrote that orbital data centers \"are the only truly scalable way to meet the ever-accelerating demand for electricity to meet the coming demands for AI compute.\" Al Jazeera reported that the satellites would operate in separate altitude shells, each no more than 50 km thick, and that deployment is expected to begin in 2028."
+        },
+        {
+          "type": "p",
+          "text": "PCMag has previously reported that Starcloud launched a test satellite carrying an Nvidia H100 GPU, which it used to train a small open-source model in orbit and run a chatbot."
+        },
+        {
+          "type": "p",
+          "text": "Al Jazeera described Starcloud as a two-year-old company based in Washington state. Chief executive Philip Johnston thanked Carr in a post on X, writing: \"A thriving orbital economy is a huge win for America and the world!\""
+        },
+        {
+          "type": "h2",
+          "text": "Context and concerns"
+        },
+        {
+          "type": "p",
+          "text": "The approval follows the FCC's authorization in November for SpaceX to deploy up to one million orbital computing modules for its own space data center project, according to Al Jazeera. For scale, PCMag noted that only about 14,500 satellites currently orbit Earth."
+        },
+        {
+          "type": "p",
+          "text": "The plan has drawn scrutiny from scientists. Al Jazeera reported that the American Astronomical Society told the FCC in April that each Starcloud satellite has an estimated five-year lifespan, meaning roughly 17,600 would need to be replaced every year at full deployment, and that metal particles released during re-entry could affect the upper atmosphere."
+        },
+        {
+          "type": "p",
+          "text": "Starcloud now has a licence; the next test is whether it can finance and launch hardware at that scale within the FCC's deadlines."
+        }
+      ]
     }
   ];
 })();
