@@ -16561,6 +16561,94 @@
           "text": "Artificial Analysis publishes the full results and methodology on its speech-to-text leaderboard, which it updates as new models and providers are added."
         }
       ]
+    },
+    /* ---- published 2026-12-31T09:27:28Z ---- */
+    {
+      "slug": "bytedance-seedworld-1-0-preview-programmable-world-model",
+      "title": "ByteDance launches SeedWorld 1.0 Preview, a programmable world model for games and robots",
+      "dek": "ByteDance Seed's SeedWorld builds explorable 4D worlds from images, video or 3D layouts, with native audio. Access is limited to invited enterprise partners.",
+      "category": "ai-models",
+      "subcat": "World models",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "BEIJING",
+      "dateISO": "2026-12-31T09:27:28Z",
+      "readMins": 3,
+      "tags": [
+        "ByteDance",
+        "SeedWorld",
+        "ByteDance Seed",
+        "World models",
+        "Robotics",
+        "Doubao"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "ByteDance Seed blog: World Model SeedWorld Launch",
+          "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"
+        },
+        {
+          "name": "ByteDance Seed: SeedWorld model page",
+          "url": "https://seed.bytedance.com/en/seedworld"
+        },
+        {
+          "name": "ByteDance Seed on X: SeedWorld announcement",
+          "url": "https://x.com/ByteDanceSeed_/status/2138299437063733306"
+        },
+        {
+          "name": "TestingCatalog on X: SeedWorld 1.0 Preview benchmark summary",
+          "url": "https://x.com/testingcatalog/status/2138566084261298636"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "ByteDance's Seed research team has launched SeedWorld 1.0 Preview, a world model that generates interactive scenes people can steer with code, text instructions, or a keyboard and mouse. The company announced it in a blog post dated December 29, 2026, and said the preview is open for now only to invited enterprise partners, with a waitlist for everyone else."
+        },
+        {
+          "type": "p",
+          "text": "A world model tries to simulate how an environment behaves, not only how it looks. ByteDance said SeedWorld is built around what it calls a \"Programmable World Model\" paradigm, in which users can set a scene's spatial layout, object motion, camera viewpoints and event logic, and that this control could later be exposed as an interface for other systems."
+        },
+        {
+          "type": "h2",
+          "text": "What SeedWorld does"
+        },
+        {
+          "type": "p",
+          "text": "According to the Seed blog, the model can build worlds from images, videos, sketches and 3D shapes, and can link several static scenes along a motion path to create a 4D world that unfolds over time. Given a video and a camera trajectory, it renders new viewpoints of the same scene, and it can freeze a moment in time while the camera keeps moving, producing a bullet-time effect."
+        },
+        {
+          "type": "p",
+          "text": "Users can drive a character with the keyboard and then switch to a natural-language command within the same session, or drag an object on screen to set its path. ByteDance said the model infers how other elements react, and that it simulates effects such as gravity, inertia and collisions on its own. It also says SeedWorld remembers objects that leave the frame, so scenes stay consistent when the camera returns, and that it generates ambient sound, dialogue and music alongside the video."
+        },
+        {
+          "type": "h2",
+          "text": "Benchmarks and robotics"
+        },
+        {
+          "type": "p",
+          "text": "ByteDance said SeedWorld 1.0 Preview beat the best previously published results on five public benchmarks covering physical prediction, audio-visual physics, camera control, interactive navigation and long-horizon simulation, with data as of December 15. A summary of the launch figures posted on X by TestingCatalog lists 1,612 Elo on Rapidata's camera-movement leaderboard against 1,434 for Atlas, 61 on Physics-IQ Verified against 55.1 for Cosmos3-Super, 82.5% on AV-Phys against 63.4% for Seedance 2.5, and 87.64 on WBench."
+        },
+        {
+          "type": "p",
+          "text": "The company also tested a robotics-adapted version as a simulator. A vision-language-action policy picked actions, SeedWorld predicted how the environment would change, and the policy was then refined with reinforcement learning. ByteDance said success on physical robot tasks rose steadily as that training scaled from 1x to 64x compute. TestingCatalog's summary puts the gain at 41.6% to 71% real-robot success."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "World models have become a crowded race as labs look for ways to generate training environments for robots and interactive content for games and design. Nvidia's Cosmos models, which SeedWorld is compared against, are aimed at the same robotics simulation use. ByteDance, which already ships the Seedance video models, is pitching SeedWorld at both creators and embodied AI."
+        },
+        {
+          "type": "p",
+          "text": "ByteDance said it will widen access gradually based on partner feedback and will work on improving simulation fidelity, control precision and interaction latency. It has not announced pricing or a date for general availability."
+        }
+      ]
     }
   ];
 })();
