@@ -16190,6 +16190,97 @@
           "text": "Amodei is among the AI chief executives due to testify before the House Energy and Commerce Committee on February 9, where security of frontier models is likely to come up."
         }
       ]
+    },
+    /* ---- published 2026-12-31T00:48:12Z ---- */
+    {
+      "slug": "musk-anthropic-spacex-tesla-cutoff-claude-grok-distillation-report",
+      "title": "Musk says he cut off Anthropic at SpaceX and Tesla after report Claude outputs were used to train Grok",
+      "dek": "A New York Times report says SpaceX engineers used Anthropic's Claude outputs to train Grok. Musk says he cut off Anthropic over a 'tainted data' dispute.",
+      "category": "ai-business",
+      "subcat": "Labs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2026-12-31T00:48:12Z",
+      "readMins": 2,
+      "tags": [
+        "Elon Musk",
+        "Anthropic",
+        "SpaceX",
+        "Tesla",
+        "Grok",
+        "Claude",
+        "New York Times",
+        "Distillation"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+          "url": "https://x.com/Reuters/status/2138432487420301776"
+        },
+        {
+          "name": "Reuters: Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+        },
+        {
+          "name": "Boston Globe (New York Times report): How Elon Musk copied Anthropic's AI and got caught",
+          "url": "https://www.bostonglobe.com/2026/12/30/business/musk-spacex-anthropic-ai/"
+        },
+        {
+          "name": "OfficeChai: Musk's posts responding to the report",
+          "url": "https://officechai.com/ai/elon-musk-calls-new-york-times-a-sht-rag-says-he-had-cut-anthropics-usage-off-at-spacex-tesla-instead-of-other-way-around/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Elon Musk said he was the one who cut off Anthropic's models at SpaceX and Tesla, not the other way round. He was responding to a New York Times report that SpaceX engineers had used outputs from Anthropic's Claude to help train Grok, Reuters reported on Wednesday."
+        },
+        {
+          "type": "h2",
+          "text": "What the report says"
+        },
+        {
+          "type": "p",
+          "text": "According to the Times, teams at SpaceX compared Grok's answers with those of Anthropic's models for more than a year. Three people told the paper that engineers sometimes uploaded Claude's answers directly into Grok. This practice, known as distillation, is banned by AI labs' terms of service when it is used to build competing models."
+        },
+        {
+          "type": "p",
+          "text": "The report describes a later project to train Grok's coding model on Anthropic's output. The plan was to collect 1 million step-by-step examples of Claude completing coding tasks, roughly half a trillion tokens. One person said the team stopped after about 100,000 examples."
+        },
+        {
+          "type": "p",
+          "text": "The Times also reported that Anthropic cut SpaceX's access to its tools in January, according to an internal memo. Relations improved in April, when SpaceX agreed to lease computing power to Anthropic. According to the report, Anthropic executives later raised new concerns. Last month SpaceX and Tesla engineers were told that access to Anthropic models had been disabled \"per executive leadership.\" Tesla's access was restored days later, but SpaceX staff working on Grok training were permanently cut off, and Anthropic gained the right to audit SpaceX's use of its models, the paper said."
+        },
+        {
+          "type": "h2",
+          "text": "Musk's response"
+        },
+        {
+          "type": "p",
+          "text": "Musk attacked the Times in posts on X and disputed how much the practice mattered. \"Regarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant,\" he wrote."
+        },
+        {
+          "type": "quote",
+          "text": "I was the one who briefly cut Anthropic usage off at SpaceX and Tesla recently over a dispute regarding what I would call 'tainted data'. To be clear, they did not cut us off, I cut them off.",
+          "cite": "Elon Musk, in a post on X"
+        },
+        {
+          "type": "p",
+          "text": "He argued that company data processed by an outside AI model should not become that provider's property. \"It simply cannot be the case that any SpaceX/Tesla data that is touched by Anthropic, OpenAI or Google means that they now own that data in any way shape or form,\" he wrote. Musk did not deny that Claude outputs had been used in training."
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters"
+        },
+        {
+          "type": "p",
+          "text": "The dispute shows how labs are policing distillation as coding assistants become central to engineering work. The Times said SpaceX also restricted internal use of OpenAI models this month. Anthropic had not commented publicly on Musk's posts at the time of writing."
+        }
+      ]
     }
   ];
 })();
