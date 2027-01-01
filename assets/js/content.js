@@ -17417,6 +17417,109 @@
           "text": "The message did not give a launch date, pricing or customer details for the planned AI model and compute services. Those details, and whether the group will offer its own models or host third-party ones, will show how directly Adani intends to compete with global cloud platforms in India's fast-growing AI market."
         }
       ]
+    },
+    /* ---- published 2027-01-01T11:54:49Z ---- */
+    {
+      "slug": "new-york-raise-act-takes-effect-ai-safety-incident-reporting-72-hours",
+      "title": "New York RAISE Act takes effect: frontier AI developers must report safety incidents within 72 hours",
+      "dek": "New York's RAISE Act is now in force, requiring frontier AI developers to publish safety frameworks and report critical incidents to the state within 72 hours.",
+      "category": "ai-policy",
+      "subcat": "Regulation",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "NEW YORK",
+      "dateISO": "2027-01-01T11:54:49Z",
+      "readMins": 3,
+      "tags": [
+        "RAISE Act",
+        "New York",
+        "Kathy Hochul",
+        "AI safety",
+        "Frontier AI",
+        "OpenAI",
+        "Anthropic",
+        "SB 53"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: New York's AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+          "url": "https://x.com/Reuters/status/2138962204837748977"
+        },
+        {
+          "name": "Financial Times on X: AI giants must rapidly report safety breaches under US states' new laws",
+          "url": "https://x.com/FT/status/2138964203406819775"
+        },
+        {
+          "name": "CNBC on X: AI companies to be regulated under New York's RAISE Act from Jan. 1",
+          "url": "https://x.com/CNBC/status/2138959171168948564"
+        },
+        {
+          "name": "Reuters: New York's AI safety law takes effect",
+          "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/"
+        },
+        {
+          "name": "Office of the Governor of New York: Governor Hochul signs RAISE Act (Dec. 19, 2025)",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models"
+        },
+        {
+          "name": "AI Compliance Atlas: New York RAISE Act summary",
+          "url": "https://aicomplianceatlas.com/law/new-york-raise-act"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "New York's Responsible AI Safety and Education (RAISE) Act took effect on January 1, putting the developers of the most powerful AI systems under state rules that require them to report critical safety incidents within 72 hours, Reuters reported. CNBC said OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under the law, and the Financial Times reported that AI groups now face rapid breach-reporting duties under new US state laws."
+        },
+        {
+          "type": "h2",
+          "text": "What the law requires"
+        },
+        {
+          "type": "p",
+          "text": "The law applies to frontier models, defined as foundation models trained with more than 10^26 integer or floating-point operations, according to a summary of the statute published by the compliance reference AI Compliance Atlas. Every frontier developer must publish a transparency report when it deploys a new or substantially modified frontier model and notify the state of critical safety incidents within 72 hours."
+        },
+        {
+          "type": "p",
+          "text": "Large frontier developers, those with more than $500 million in annual revenue including affiliates, carry extra duties: they must publish a frontier AI framework describing their safety protocols, file a disclosure statement with a new oversight office inside the New York State Department of Financial Services, and pay assessments to fund it. The office will publish annual reports, with the first report on critical safety incidents due on January 1, 2028, according to the same summary."
+        },
+        {
+          "type": "p",
+          "text": "Enforcement rests with the state Attorney General, who can bring civil actions for failing to submit required reports or for making false statements. Penalties run up to $1 million for a first violation and up to $3 million for subsequent violations, according to the governor's office. There is no private right of action."
+        },
+        {
+          "type": "h2",
+          "text": "A two-step law modelled on California"
+        },
+        {
+          "type": "p",
+          "text": "Governor Kathy Hochul signed the original bill, S6953-B/A6453-B sponsored by State Senator Andrew Gounardes, on December 19, 2025, together with agreed chapter amendments. Those amendments, passed as S8828 and signed in March 2026, replaced the original text and set the January 1, 2027 start date, according to the legislative record summarised by AI Compliance Atlas."
+        },
+        {
+          "type": "p",
+          "text": "The final version closely tracks California's SB 53, using the same compute threshold and revenue test, while adding the New York oversight office, a disclosure and assessment regime and higher maximum penalties."
+        },
+        {
+          "type": "quote",
+          "text": "By enacting the RAISE Act, New York is once again leading the nation in setting a strong and sensible standard for frontier AI safety, holding the biggest developers accountable for their safety and transparency protocols.",
+          "cite": "Governor Kathy Hochul, statement at signing, December 19, 2025"
+        },
+        {
+          "type": "p",
+          "text": "Hochul said at the time that the law builds on California's framework to create a unified benchmark among leading tech states while the federal government has not set comparable rules."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "With the law now in force, covered developers must have their frameworks and disclosures in place and route incident reports to the new state office. The law is focused on catastrophic risks and does not regulate how consumer chatbots handle users' conversations. How actively the Attorney General enforces the new reporting duties, and whether other states follow New York and California, will shape how the rules play out for the largest AI labs this year."
+        }
+      ]
     }
   ];
 })();
