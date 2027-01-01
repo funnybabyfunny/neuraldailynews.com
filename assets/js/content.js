@@ -17619,6 +17619,103 @@
           "text": "The next markers are the publication of Anthropic's privacy principles, the results of its vendor audit and how courts handle the class actions. Anthropic has not said when the audit findings will be released."
         }
       ]
+    },
+    /* ---- published 2027-01-01T17:51:19Z ---- */
+    {
+      "slug": "hakeem-jeffries-pause-advanced-ai-models-safety",
+      "title": "Hakeem Jeffries calls for pause on advanced AI models until safety measures are in place",
+      "dek": "The incoming House Speaker told the Financial Times AI companies should pause their most advanced models until the safety of Americans is put first.",
+      "category": "ai-policy",
+      "subcat": "Regulation",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "WASHINGTON",
+      "dateISO": "2027-01-01T17:51:19Z",
+      "readMins": 3,
+      "tags": [
+        "Hakeem Jeffries",
+        "AI pause",
+        "AI regulation",
+        "US Congress",
+        "AI Bill of Rights",
+        "Financial Times",
+        "AI safety"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: Jeffries calls on AI companies to pause advanced models, citing the FT",
+          "url": "https://x.com/business/status/2139055331976052981"
+        },
+        {
+          "name": "Walter Bloomberg (@DeItaone) on X: relays FT report on Jeffries AI pause call",
+          "url": "https://x.com/DeItaone/status/2139054956338352440"
+        },
+        {
+          "name": "Financial Times on X: Hakeem Jeffries calls for pause of advanced AI models",
+          "url": "https://x.com/FT/status/2139027874011083176"
+        },
+        {
+          "name": "MLQ.ai: Hakeem Jeffries calls for a temporary pause on advanced AI development",
+          "url": "https://mlq.ai/news/incoming-house-speaker-hakeem-jeffries-calls-for-pause-on-advanced-ai-model-development/"
+        },
+        {
+          "name": "The Hill: Jeffries says Congress should act urgently on AI safeguards (Sept 2026)",
+          "url": "https://thehill.com/homenews/house/6086761-jeffries-urges-ai-regulation/"
+        },
+        {
+          "name": "IBTimes: House Democrats' AI Bill of Rights",
+          "url": "https://www.ibtimes.com/jeffries-democratic-ai-bill-rights-data-centers-3810976"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Hakeem Jeffries, the Democratic leader who is poised to become Speaker of the US House of Representatives, has called on artificial intelligence companies to pause development of their most advanced models until stronger safety measures are in place, the Financial Times reported on Friday, January 1."
+        },
+        {
+          "type": "p",
+          "text": "\"We need to slow down the development of these advanced models and pause them until we can center the safety of the American people and humanity,\" Jeffries said in the interview, according to the FT's account as summarised by MLQ.ai. Bloomberg and the financial news account Walter Bloomberg (@DeItaone) also relayed the FT report on X on Friday evening."
+        },
+        {
+          "type": "h2",
+          "text": "Why Jeffries wants a pause"
+        },
+        {
+          "type": "p",
+          "text": "According to the report, Jeffries pointed to repeated incidents of rogue AI behaviour and to cybersecurity vulnerabilities that have surfaced after years of largely unchecked development. He also said he is closely watching market concerns about a possible AI bubble linked to heavy spending on data centres and other infrastructure."
+        },
+        {
+          "type": "p",
+          "text": "The remarks matter because of the office Jeffries is about to hold. As Speaker he would control which bills reach the House floor, giving a pause demand from him far more weight than similar calls from researchers or advocacy groups. Shares of large AI spenders including Nvidia, Microsoft, Alphabet and Meta were tagged in the squawk posts that spread the headline, a sign that traders were paying attention to the report."
+        },
+        {
+          "type": "h2",
+          "text": "Builds on the Democrats' AI Bill of Rights"
+        },
+        {
+          "type": "p",
+          "text": "The call extends a policy line House Democrats have been developing for months. On December 16, 2026, the House Democratic Commission on AI and the Innovation Economy, which Jeffries launched in December 2025, released a 10-point \"AI Bill of Rights\" framework. According to coverage of the framework, it calls for mandatory federal reviews of frontier models before they are deployed, kill-switch controls, and local veto power over new data centres. The commission is co-chaired by Representatives Ted Lieu, Josh Gottheimer and Valerie Foushee."
+        },
+        {
+          "type": "p",
+          "text": "Jeffries has pressed the theme throughout the autumn. In a September 2026 interview on ABC's This Week, reported by The Hill, he said Congress should \"act urgently\" and argued for decisive action \"so that we can slow down … the pace of development in order to protect the American people and ensure that AI is proceeding safely.\" In October he called a voluntary AI safety pact backed by President Donald Trump \"entirely unenforceable\", arguing that industry self-regulation would not protect Americans."
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "A call for a pause is not legislation. Jeffries did not set out, in the reported remarks, how a pause would be defined, which models it would cover or how it would be enforced. Any binding measure would still need to pass the Senate and be signed by the president, and the White House has so far favoured voluntary commitments from industry over mandatory limits."
+        },
+        {
+          "type": "p",
+          "text": "The first test will come as the new Congress organises its committees and Democrats decide which parts of the AI Bill of Rights to turn into bills. AI developers had not publicly responded to the report at the time of publication."
+        }
+      ]
     }
   ];
 })();
