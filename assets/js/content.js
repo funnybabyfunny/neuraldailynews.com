@@ -17023,6 +17023,107 @@
           "text": "Microsoft estimated the new model's inference costs in those scenarios at roughly 25 to 70 times lower than GPT 5.5 based on list pricing, and said both models passed all 11 hard-boundary safety checks in the evaluations. It noted that model costs do not represent total scan costs or customer pricing. All benchmark figures are Microsoft's own and have not been independently verified."
         }
       ]
+    },
+    /* ---- published 2027-01-01T02:44:12Z ---- */
+    {
+      "slug": "anthropic-claude-chat-titles-location-data-sift-fraud-vendor",
+      "title": "Anthropic admits Claude sent chat titles and location data to fraud vendor Sift",
+      "dek": "Anthropic says Claude sent chat, project and artifact titles, page addresses and some mobile location data to Sift from as early as June 2024. It is deleting the data and auditing vendors.",
+      "category": "ai-policy",
+      "subcat": "Privacy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2027-01-01T02:44:12Z",
+      "readMins": 3,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Sift",
+        "Privacy",
+        "Rahul Patil",
+        "Claude Desktop",
+        "Data protection"
+      ],
+      "imageUrl": "assets/img/news/anthropic-claude-chat-titles-location-data-sift-fraud-vendor.jpg",
+      "imageAlt": "Visitors inside Anthropic's San Francisco office",
+      "imageCaption": "File photo: Anthropic's offices in San Francisco during a UK government visit in October 2024.",
+      "imageCredit": "Department for Science, Innovation and Technology via Wikimedia Commons (CC BY 2.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Anthropic on X: Rahul Patil on privacy and anti-fraud mistakes",
+          "url": "https://x.com/AnthropicAI/status/2138823724597948788"
+        },
+        {
+          "name": "Anthropic on X: help center articles on the two incidents",
+          "url": "https://x.com/AnthropicAI/status/2138823726552809906"
+        },
+        {
+          "name": "Claude Help Center: Chat titles and location data erroneously shared with our fraud prevention provider",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "name": "Claude Help Center: Removing a fraud prevention test from Claude",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "name": "StockAnalysis: Anthropic falls 5.7%, researcher says Claude Desktop sent private chat titles to fraud firm Sift",
+          "url": "https://stockanalysis.com/news/anthropic-claude-desktop-sift-chat-titles/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic says it unintentionally sent the titles of users' Claude chats, projects and artifacts to Sift, the outside vendor it uses to detect fake accounts and fraud, and in some cases also shared mobile location data. The company disclosed the problem in a Claude Help Center article published on January 1, alongside a post on X from its head of engineering, Rahul Patil."
+        },
+        {
+          "type": "p",
+          "text": "\"It's been a tough process, and we've found some mistakes,\" Patil wrote, saying he had spent the past few days going deep with the team \"on all the questions around user privacy and our anti-fraud systems.\""
+        },
+        {
+          "type": "h2",
+          "text": "What was shared"
+        },
+        {
+          "type": "p",
+          "text": "According to the help center notice, the data sent to Sift included chat titles, which are usually short summaries generated automatically by Claude but can quote prompts word for word or be edited by users. Full conversations were not shared, Anthropic said, and Sift has told the company it does not use the title data to train its models."
+        },
+        {
+          "type": "p",
+          "text": "The exposure windows run long. Anthropic lists Claude on the web and Claude Desktop, on all plans, from June 2024 to December 2026; Claude Code on the web from January to May 2026; Claude Code on Claude Desktop from January to December 2026; and Claude Duet on the web and desktop from September to December 2026."
+        },
+        {
+          "type": "p",
+          "text": "Page addresses were also sent, which could include a pre-filled prompt when Claude was opened from a link, and on Claude Console could include search text, usage filters or the start of a prompt from a shared Playground link. Where users had granted the Claude mobile app location access, Sift may have collected device location on app versions released between September 2025 and July 2026."
+        },
+        {
+          "type": "p",
+          "text": "Anthropic said titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal, Claude Desktop in third-party mode, or Claude for Government."
+        },
+        {
+          "type": "h2",
+          "text": "How it came to light"
+        },
+        {
+          "type": "p",
+          "text": "The disclosure follows reports on December 30 and 31 from users who inspected files stored by Claude Desktop. StockAnalysis reported that one former user published evidence on GitHub of background requests to Sift carrying his account ID, a hardware fingerprint, chat links and plaintext chat titles, and that Anthropic shares fell 5.7% on December 31. Sift appears on Anthropic's public list of subprocessors, but that list does not say what data the vendor receives."
+        },
+        {
+          "type": "p",
+          "text": "It is the second privacy incident tied to Anthropic's anti-fraud work in a week. The company recently pulled an internal fraud prevention test in Claude Desktop and its mobile apps that collected device data from some personal accounts. Patil's post linked help center articles on both incidents."
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "Anthropic says it is fixing the issue for all users and that Sift is working with it to delete the data. It asks mobile users to update to app version 1.260709 or later, and web and desktop users to refresh open tabs and restart Claude Desktop. The company says it is auditing the data it shares with all other vendors and will update the notice if it finds further erroneous sharing with Sift."
+        }
+      ]
     }
   ];
 })();
