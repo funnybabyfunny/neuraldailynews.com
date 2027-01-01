@@ -17327,6 +17327,96 @@
           "text": "The claims now go to the mathematical community for checking. TechCrunch reported on December 31 that top mathematicians, including Oxford number theorist James Maynard, say AI systems are starting to build real theories whose methods look strange even to experts. Until independent verification or formal proofs arrive, the New Year's Eve results remain claims."
         }
       ]
+    },
+    /* ---- published 2027-01-01T10:53:19Z ---- */
+    {
+      "slug": "gautam-adani-ai-model-compute-as-a-service-2027-new-year-message",
+      "title": "Gautam Adani plans AI model-as-a-service and compute platforms in 2027 New Year message",
+      "dek": "Adani Group chairman Gautam Adani says the conglomerate will go beyond AI data centres to offer AI models and computing power as services in India.",
+      "category": "ai-business",
+      "subcat": "AI infrastructure",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "AHMEDABAD",
+      "dateISO": "2027-01-01T10:53:19Z",
+      "readMins": 2,
+      "tags": [
+        "Gautam Adani",
+        "Adani Group",
+        "AI data centres",
+        "Sovereign AI",
+        "India",
+        "Google",
+        "Model-as-a-service"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Bloomberg on X: Gautam Adani outlines plans to offer AI models and computing power as services",
+          "url": "https://x.com/business/status/2138948864904233070"
+        },
+        {
+          "name": "Bharat Express: Gautam Adani outlines five big bets: AI, nuclear and aircraft",
+          "url": "https://english.bharatexpress.com/business/from-ai-to-aircraft-manufacturing-gautam-adani-outlines-five-big-bets-for-indias-future-318273"
+        },
+        {
+          "name": "Business Standard: AI, nuclear power, aircraft: Gautam Adani's 5 big bets for India in 2027",
+          "url": "https://www.business-standard.com/companies/news/ai-nuclear-power-aircraft-gautam-adani-s-5-big-bets-for-india-in-2027-127010100485_1.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Indian billionaire Gautam Adani has outlined plans for the Adani Group to offer artificial intelligence models and computing power as services, Bloomberg reported on Friday, in a New Year message that put AI at the top of the conglomerate's priorities for 2027."
+        },
+        {
+          "type": "p",
+          "text": "The message to employees, reported by Bloomberg and several Indian outlets on 1 January, listed five long-term \"generational bets\" for the group: AI data centres, renewable energy and battery storage, nuclear power, aluminium and aircraft manufacturing. According to Bharat Express, Adani said the AI push would extend beyond building infrastructure to compute-as-a-service and model-as-a-service platforms."
+        },
+        {
+          "type": "h2",
+          "text": "From data centres to AI services"
+        },
+        {
+          "type": "p",
+          "text": "The plan builds on the group's existing AI infrastructure commitment. According to Bharat Express, the Adani Group committed $100 billion in 2026 to build 5 gigawatts of green-powered sovereign AI data centres by 2035, with 3 GW targeted by 2030. The report said a partnership with Google in Visakhapatnam and an AI hardware alliance with Jabil will support that build-out."
+        },
+        {
+          "type": "p",
+          "text": "Offering models and compute as services would move the ports-to-power conglomerate into a market led by global cloud providers, which rent out GPU capacity and host AI models for business customers. Adani framed the move as a question of national capability."
+        },
+        {
+          "type": "quote",
+          "text": "a sovereign creator of intelligence and not a tenant on someone else's algorithms",
+          "cite": "Gautam Adani, New Year message, as reported by Bharat Express"
+        },
+        {
+          "type": "p",
+          "text": "He described energy, infrastructure and intelligence as \"the new currency of national power\" in the coming decade, according to the same report. He presented the five bets as linked, saying cheap energy would power computing and AI would improve what the group builds: \"These five bets are not separate verticals; they are a single flywheel.\""
+        },
+        {
+          "type": "h2",
+          "text": "AI-first management push"
+        },
+        {
+          "type": "p",
+          "text": "The message also set four priorities for the group in 2027, led by what Adani called AI-first thinking. Bharat Express reported that he asked every leader to explore how autonomous AI agents can improve planning, decisions and execution, and said the task should not be left to technology teams alone. The other priorities were fewer management layers, growth through partnerships and developing leaders from within."
+        },
+        {
+          "type": "p",
+          "text": "Energy supply is central to the AI plans. The group says it will scale round-the-clock green power from its Khavda renewable project for industry and the AI ecosystem, and it is committing more than Rs 2.5 lakh crore to 10 GW of nuclear capacity, Bharat Express reported."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "The message did not give a launch date, pricing or customer details for the planned AI model and compute services. Those details, and whether the group will offer its own models or host third-party ones, will show how directly Adani intends to compete with global cloud platforms in India's fast-growing AI market."
+        }
+      ]
     }
   ];
 })();
