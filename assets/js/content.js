@@ -17124,6 +17124,107 @@
           "text": "Anthropic says it is fixing the issue for all users and that Sift is working with it to delete the data. It asks mobile users to update to app version 1.260709 or later, and web and desktop users to refresh open tabs and restart Claude Desktop. The company says it is auditing the data it shares with all other vendors and will update the notice if it finds further erroneous sharing with Sift."
         }
       ]
+    },
+    /* ---- published 2027-01-01T06:31:48Z ---- */
+    {
+      "slug": "south-korea-exports-record-2026-ai-memory-chip-boom",
+      "title": "South Korea exports hit record $1.19 trillion in 2026 as AI memory chip boom triples chip sales",
+      "dek": "South Korea's 2026 exports rose 68% to a record $1.19 trillion as AI data-centre demand tripled semiconductor shipments to $534 billion.",
+      "category": "ai-hardware",
+      "subcat": "Chips",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SEOUL",
+      "dateISO": "2027-01-01T06:31:48Z",
+      "readMins": 3,
+      "tags": [
+        "South Korea",
+        "Semiconductors",
+        "Samsung Electronics",
+        "SK Hynix",
+        "DRAM",
+        "AI data centers",
+        "Exports"
+      ],
+      "imageUrl": "assets/img/news/south-korea-exports-record-2026-ai-memory-chip-boom.jpg",
+      "imageAlt": "Shipping containers and cranes at a cargo terminal in Busan harbour",
+      "imageCaption": "File photo: the cargo container terminal at Busan, South Korea's largest port.",
+      "imageCredit": "Martin Pueschel Eastberliner via Wikimedia Commons (CC BY-SA 3.0)",
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Reuters on X: South Korea exports post best year in more than half a century on AI boom",
+          "url": "https://x.com/Reuters/status/2138882955560784372"
+        },
+        {
+          "name": "Reuters: South Korea exports post best year in more than half a century on AI boom",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
+        },
+        {
+          "name": "The Korea Times (Yonhap): Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales",
+          "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+        },
+        {
+          "name": "Seoul Economic Daily: Korea's 2026 exports hit record $1.19 trillion on chip boom",
+          "url": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "South Korea's exports hit a record $1.19 trillion in 2026, up 68.2% from a year earlier, as the global build-out of artificial intelligence infrastructure drove a surge in memory chip sales, according to annual trade data released by the Ministry of Trade, Industry and Resources on January 1. Reuters described it as the country's best export year in more than half a century."
+        },
+        {
+          "type": "h2",
+          "text": "Chips did most of the work"
+        },
+        {
+          "type": "p",
+          "text": "Semiconductor exports reached $534.2 billion for the year, up 208% from $173.4 billion in 2025, the Seoul Economic Daily reported, citing the ministry's figures. That one product category alone was larger than South Korea's entire export total in 2020. Chips accounted for 74.6% of the year's export growth, and their share of total exports rose to 44.8% from 24.4% a year earlier."
+        },
+        {
+          "type": "p",
+          "text": "December was the strongest month on record. Total exports more than doubled, up 103.3% year on year to $141.3 billion, and semiconductor shipments jumped 258% to $74.45 billion, the first time a single item has topped $70 billion in a month, according to the ministry data reported by Yonhap and the Seoul Economic Daily. Exports have now grown for 19 consecutive months."
+        },
+        {
+          "type": "h2",
+          "text": "Memory prices and AI servers"
+        },
+        {
+          "type": "p",
+          "text": "The main driver was a sharp rise in memory chip prices as large technology companies expanded spending on AI data centres. The fixed contract price of DDR5 16Gb DRAM averaged $7.70 in 2025 and climbed to $49 in the fourth quarter of 2026, the Seoul Economic Daily reported. Demand for enterprise solid-state drives used in AI servers also pushed computer exports up 358% to $62.9 billion."
+        },
+        {
+          "type": "p",
+          "text": "South Korea is home to Samsung Electronics and SK Hynix, the two largest makers of memory chips, including the high-bandwidth memory used alongside AI accelerators."
+        },
+        {
+          "type": "p",
+          "text": "AI demand lifted shipments to every major market in December. Exports to the United States rose 163% to $32.44 billion and exports to China rose 146.7% to $31.98 billion, according to Yonhap. Shipments to Southeast Asia more than doubled to $26.01 billion, driven by semiconductors and displays."
+        },
+        {
+          "type": "h2",
+          "text": "Record surplus, fourth-largest exporter"
+        },
+        {
+          "type": "p",
+          "text": "Imports rose 25% to $788.3 billion in 2026, leaving a record annual trade surplus of $404.8 billion. The ministry believes South Korea overtook the Netherlands to become the world's fourth-largest exporter for the first time, behind China, the United States and Germany, the Seoul Economic Daily reported. World Trade Organization data for January to September had South Korea in fifth place, about $2 billion behind the Netherlands."
+        },
+        {
+          "type": "p",
+          "text": "Not every sector shared in the boom. Automobile exports fell 1% for the year to $71.1 billion, while cosmetics and agricultural and marine food exports set records."
+        },
+        {
+          "type": "h2",
+          "text": "What comes next"
+        },
+        {
+          "type": "p",
+          "text": "The ministry warned exporters of protectionism, supply-chain realignment and geopolitical uncertainty in 2027, according to Yonhap. Industry Minister Kim Jung-kwan said the government would work to keep the semiconductor industry's technological edge while strengthening automobiles and shipbuilding and developing consumer goods as new export drivers."
+        }
+      ]
     }
   ];
 })();
