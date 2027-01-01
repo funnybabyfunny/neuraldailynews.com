@@ -17225,6 +17225,108 @@
           "text": "The ministry warned exporters of protectionism, supply-chain realignment and geopolitical uncertainty in 2027, according to Yonhap. Industry Minister Kim Jung-kwan said the government would work to keep the semiconductor industry's technological edge while strengthening automobiles and shipbuilding and developing consumer goods as new export drivers."
         }
       ]
+    },
+    /* ---- published 2027-01-01T08:51:22Z ---- */
+    {
+      "slug": "openai-math-repo-navier-stokes-blowup-cosmic-censorship-grand-riemann-hypothesis",
+      "title": "OpenAI claims its AI solved Navier-Stokes blowup and broke cosmic censorship in New Year's Eve math drop",
+      "dek": "An unreleased OpenAI model produced new manuscripts claiming stable unforced 3D Navier-Stokes blowup, cosmic censorship failure and the Grand Riemann Hypothesis. None are peer reviewed.",
+      "category": "machine-learning",
+      "subcat": "AI for Math",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2027-01-01T08:51:22Z",
+      "readMins": 3,
+      "tags": [
+        "OpenAI",
+        "Navier-Stokes",
+        "Millennium Prize Problems",
+        "Cosmic censorship",
+        "Riemann hypothesis",
+        "AI for math",
+        "Lean",
+        "Dan Roberts"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Dan Roberts (OpenAI) on X: \"We made a singular update to our math repo\"",
+          "url": "https://x.com/danintheory/status/2138766014485864878"
+        },
+        {
+          "name": "Ethan Mollick on X: on AI discoveries posted to X, GitHub and arXiv",
+          "url": "https://x.com/emollick/status/2138919072696000573"
+        },
+        {
+          "name": "OpenAI math repository: changelog, December 31, 2026",
+          "url": "https://github.com/openai/math/blob/main/history.md#december-31-2026"
+        },
+        {
+          "name": "OfficeChai: OpenAI ends 2026 with claims on Navier-Stokes blowup, cosmic censorship and the Grand Riemann Hypothesis",
+          "url": "https://officechai.com/ai/openai-ends-2026-with-claims-on-navier-stokes-blowup-cosmic-censorship-and-the-grand-riemann-hypothesis/"
+        },
+        {
+          "name": "superobserver.ai: OpenAI posts new AI-generated math preprints on Navier-Stokes, gravity and cosmic censorship",
+          "url": "https://superobserver.ai/story/openai-math-preprints-navier-stokes-cosmic-censorship-december-31/"
+        },
+        {
+          "name": "TechCrunch: AI is coming up with math that even experts find strange",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "OpenAI has closed out 2026 with its most ambitious batch of AI-generated mathematics yet, adding manuscripts to its public openai/math repository on December 31 that claim to settle the unforced three-dimensional Navier-Stokes problem, show that cosmic censorship fails in general relativity, and prove the Grand Riemann Hypothesis."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI researcher Dan Roberts announced the release in a post on X late on New Year's Eve: \"We made a singular update to our math repo.\" The pun was deliberate, as three of the four new families of results deal with singularities, points where solutions to equations blow up. The post had been viewed more than 1.7 million times by Friday morning, according to X's public metrics."
+        },
+        {
+          "type": "p",
+          "text": "According to the repository, the manuscripts and supporting proof artifacts were produced by an unnamed internal OpenAI model. OpenAI cautions that the papers are at different stages of verification, that not all of them have Lean formalizations, and that some unformalized results could have issues. None has been peer reviewed."
+        },
+        {
+          "type": "h2",
+          "text": "Navier-Stokes, without an outside force"
+        },
+        {
+          "type": "p",
+          "text": "The headline claim is a five-paper series on robust blowup in the unforced 3D Navier-Stokes equations, which describe how viscous fluids such as water and air move. Whether smooth solutions can develop a singularity in finite time is one of the Clay Mathematics Institute's seven Millennium Prize Problems, each carrying a $1 million prize."
+        },
+        {
+          "type": "p",
+          "text": "As described in the changelog and summarised by OfficeChai, the fourth paper constructs finite-time blowup on all of three-dimensional space that is stable, meaning small changes to the starting flow do not prevent it, and that works at every positive viscosity. If it holds up, the result would answer the Millennium problem in the negative: smooth fluid flow in three dimensions does not always stay smooth."
+        },
+        {
+          "type": "p",
+          "text": "OpenAI has been here before. OfficeChai notes that the company's September Navier-Stokes result relied on an external force acting on the fluid, the easier version of the question, and drew a public dispute with NYU mathematician Tristan Buckmaster. In November, Buckmaster and Anthropic researcher Levent Alpöge claimed their own proof of the unforced problem with help from Claude."
+        },
+        {
+          "type": "h2",
+          "text": "Gravity and number theory"
+        },
+        {
+          "type": "p",
+          "text": "A second group of papers claims to construct an open set of smooth vacuum initial data in four spacetime dimensions for which both weak and strong cosmic censorship fail. The conjectures, which date back to Roger Penrose, hold that singularities formed by gravitational collapse are hidden behind event horizons and that Einstein's equations predict the future of spacetime. An open set would mean the counterexamples are not finely tuned accidents."
+        },
+        {
+          "type": "p",
+          "text": "A third group addresses Newtonian gravity and claims to settle Simon's conjecture on almost-everywhere global motion, according to a summary of the repository by superobserver.ai. The fourth, a series on what OpenAI calls the arithmetic tensor curve, claims a proof of the Grand Riemann Hypothesis. The repository notes that proofs of some results in that series have also been established elsewhere."
+        },
+        {
+          "type": "h2",
+          "text": "What happens next"
+        },
+        {
+          "type": "p",
+          "text": "The claims now go to the mathematical community for checking. TechCrunch reported on December 31 that top mathematicians, including Oxford number theorist James Maynard, say AI systems are starting to build real theories whose methods look strange even to experts. Until independent verification or formal proofs arrive, the New Year's Eve results remain claims."
+        }
+      ]
     }
   ];
 })();
