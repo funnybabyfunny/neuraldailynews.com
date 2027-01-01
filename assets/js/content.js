@@ -17716,6 +17716,91 @@
           "text": "The first test will come as the new Congress organises its committees and Democrats decide which parts of the AI Bill of Rights to turn into bills. AI developers had not publicly responded to the report at the time of publication."
         }
       ]
+    },
+    /* ---- published 2027-01-01T22:41:34Z ---- */
+    {
+      "slug": "grok-5-beta-expands-10000-users-musk",
+      "title": "Musk says Grok 5 beta is expanding from 1,000 to 10,000 users as bug fixes roll out",
+      "dek": "Elon Musk says the Grok 5 beta is growing tenfold, from 1,000 to 10,000 users, a day after testing began. He says bug fixes are landing many times a day.",
+      "category": "ai-models",
+      "subcat": "LLMs",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "",
+      "dateISO": "2027-01-01T22:41:34Z",
+      "readMins": 2,
+      "tags": [
+        "Grok 5",
+        "Elon Musk",
+        "SpaceXAI",
+        "Grok",
+        "LMArena",
+        "Artificial Analysis"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Elon Musk on X: Grok 5 Beta now expanding from 1k to 10k users",
+          "url": "https://x.com/elonmusk/status/2139127433043341772"
+        },
+        {
+          "name": "LMArena on X: Grok 5 generations, availability and scores to come",
+          "url": "https://x.com/arena/status/2139116526678716557"
+        },
+        {
+          "name": "9to5Mac: SpaceX launches Grok 5 beta, here's who can try it now",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "The beta test of Grok 5, the newest Grok model, is growing tenfold. Elon Musk said on Friday that access is \"expanding from 1k to 10k users.\" The change comes about a day after the closed beta opened to a small group of testers."
+        },
+        {
+          "type": "quote",
+          "text": "Grok 5 Beta now expanding from 1k to 10k users. We appreciate all the critical feedback! Bug fixes are landing many times per day. Improvements are in work across the board. Better game graphics and sound landing later this week.",
+          "cite": "Elon Musk, on X"
+        },
+        {
+          "type": "p",
+          "text": "Musk did not say how the new testers would be chosen or when the model would reach all users. His mention of game graphics and sound points to interactive demos built with the model. The post quickly became one of his most-engaged of the evening, drawing thousands of likes within minutes."
+        },
+        {
+          "type": "h2",
+          "text": "What the beta includes"
+        },
+        {
+          "type": "p",
+          "text": "According to 9to5Mac, the Grok 5 beta opened on 31 December for Ultra subscribers, whose plan costs $200 a month on Grok.com, and for invited testers. Others can apply through a beta request page. The outlet reported that the company built Grok 5 for coding and engineering, and tests it with problems engineers faced while designing guidance systems for a reusable rocket."
+        },
+        {
+          "type": "p",
+          "text": "The company puts Grok 5 at 60 on the Artificial Analysis Intelligence Index, according to 9to5Mac. That is up from 34 for Grok 4.7, one point ahead of Google's Gemini 4 Neon and one point behind OpenAI's GPT-6.3 Astra. Anthropic's Claude Opus 5.6 scored 65 on the same index. These figures come from the company, not from an independent evaluation."
+        },
+        {
+          "type": "p",
+          "text": "For developers, the company lists Grok 5 API pricing at $2 per million input tokens and $6 per million output tokens, with a 50% discount during the beta, the report said. It also said the company had used Grok 5 with photos, lidar scans and city data to recreate more than 45,000 Manhattan buildings in a browser demo that includes a working subway."
+        },
+        {
+          "type": "h2",
+          "text": "Independent scores still pending"
+        },
+        {
+          "type": "p",
+          "text": "Outside evaluations have not yet been published. The LMArena leaderboard shared sample generations from Grok 5 on X on Friday and told followers to \"stay tuned for availability and scores,\" a sign the model is being tested on the crowd-sourced comparison platform."
+        },
+        {
+          "type": "p",
+          "text": "When the beta opened, Musk said the new model beat every publicly released frontier model on some internal Tesla and SpaceX engineering benchmarks. The larger tester pool should mean more outside feedback and, soon, independent results to check those claims against."
+        },
+        {
+          "type": "p",
+          "text": "Neural Daily News will update this story when wider availability or third-party benchmark results are announced."
+        }
+      ]
     }
   ];
 })();
