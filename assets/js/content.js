@@ -17520,6 +17520,105 @@
           "text": "With the law now in force, covered developers must have their frameworks and disclosures in place and route incident reports to the new state office. The law is focused on catastrophic risks and does not regulate how consumer chatbots handle users' conversations. How actively the Attorney General enforces the new reporting duties, and whether other states follow New York and California, will shape how the rules play out for the largest AI labs this year."
         }
       ]
+    },
+    /* ---- published 2027-01-01T12:54:50Z ---- */
+    {
+      "slug": "anthropic-glistening-summit-second-claude-tracking-tool-privacy-audit",
+      "title": "Anthropic quietly pulled second hidden Claude tracking tool, Axios finds, as it pledges privacy audit",
+      "dek": "Axios found a second data-collection tool, Glistening Summit, removed from Claude's desktop apps, as Anthropic promised vendor and data audits.",
+      "category": "ai-business",
+      "subcat": "Privacy",
+      "author": "Neural Daily Staff",
+      "authorTitle": "Staff",
+      "location": "SAN FRANCISCO",
+      "dateISO": "2027-01-01T12:54:50Z",
+      "readMins": 2,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Glistening Summit",
+        "Umber Finch",
+        "Sift",
+        "Rahul Patil",
+        "Privacy",
+        "Axios"
+      ],
+      "featured": false,
+      "trending": true,
+      "breaking": false,
+      "sources": [
+        {
+          "name": "Axios on X: Anthropic's data scandal grows as more tracking tools surface",
+          "url": "https://x.com/axios/status/2138971139384774780"
+        },
+        {
+          "name": "Reuters on X: Anthropic to audit data practices, vendor ties after privacy incidents",
+          "url": "https://x.com/Reuters/status/2138958432371646687"
+        },
+        {
+          "name": "Axios: Anthropic's data scandal grows as more tracking tools surface",
+          "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude"
+        },
+        {
+          "name": "Reuters via Moneycontrol: Anthropic to audit data practices, vendor ties after privacy incidents",
+          "url": "https://www.moneycontrol.com/artificial-intelligence/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-article-14114851.html"
+        }
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Anthropic quietly removed a second hidden data-collection tool from the Claude desktop apps for Mac and Windows, Axios reported on Friday, widening a privacy backlash that has led the company to promise audits of its vendors and its own data collection."
+        },
+        {
+          "type": "h2",
+          "text": "A second tool: Glistening Summit"
+        },
+        {
+          "type": "p",
+          "text": "The uproar began earlier in the week when users found an undisclosed tool, internally called Umber Finch, that could inspect a computer's security settings and count keystrokes. Anthropic removed it and described it as a limited test aimed at catching account farms and people reselling Claude access, according to Axios."
+        },
+        {
+          "type": "p",
+          "text": "Two days after pulling Umber Finch, Anthropic removed a second tool called Glistening Summit, Axios said. The outlet reported that the tool was built to send its results to the same Anthropic web address as Umber Finch, and that portions of its code it recovered and ran examined a computer's graphics hardware, looked for signs of automation and created a digital fingerprint based on how the machine drew an image."
+        },
+        {
+          "type": "p",
+          "text": "Axios said its tests of the Claude and ChatGPT desktop apps on Mac and Windows confirmed two additional data-collection tools in Claude. It also found that Claude fingerprints computers using software from the fraud-detection vendor Sift, sending a device ID and other identifying details before sign-in and adding the account ID afterwards. Code Anthropic updated on Thursday replaces real chat titles sent to Sift with the word \"Claude\", Axios found."
+        },
+        {
+          "type": "p",
+          "text": "Users have filed federal class-action lawsuits alleging the company inspected computers without notice or consent, Axios reported."
+        },
+        {
+          "type": "h2",
+          "text": "Anthropic's response"
+        },
+        {
+          "type": "p",
+          "text": "Anthropic's head of engineering, Rahul Patil, apologised in a post shared by the company's X account, saying the company had disclosed two privacy incidents in the past week and had been too slow to communicate with users, Reuters reported."
+        },
+        {
+          "type": "quote",
+          "text": "It's been a tough process, and we've found some mistakes. I feel those deeply as the head of engineering, and I want to personally apologize for them.",
+          "cite": "Rahul Patil, Anthropic, in a post on X"
+        },
+        {
+          "type": "p",
+          "text": "Patil said Anthropic will publish a set of user-privacy principles, is auditing all of its vendor relationships and will report any findings, is auditing its own data collection and removing anything it does not need, and is increasing staffing and infrastructure investment in the area, according to the post as published by Reuters."
+        },
+        {
+          "type": "p",
+          "text": "The episode is a test for a company that has built its reputation on safety and trust. It comes as frontier labs race to stop fake accounts and copycat rivals, and in the same week Google disclosed the theft of code from two of its Gemini models, Reuters noted."
+        },
+        {
+          "type": "h2",
+          "text": "What to watch"
+        },
+        {
+          "type": "p",
+          "text": "The next markers are the publication of Anthropic's privacy principles, the results of its vendor audit and how courts handle the class actions. Anthropic has not said when the audit findings will be released."
+        }
+      ]
     }
   ];
 })();
